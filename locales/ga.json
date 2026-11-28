@@ -3,6 +3,9 @@
     "title": "Tanlas Modul — Ballaí sláintíochta réamhdhéanta, de réir tomhais",
     "description": "Déanann Tanlas Modul i Schaffhausen ballaí sláintíochta réamhdhéanta de réir tomhais don fheistiú inmheánach. Socraítear suíomhanna na bhfearas agus na nasc sa phlean roimh an táirgeadh."
   },
+  "badge": {
+    "swiss": "Déanta san Eilvéis · Ar fáil ar fud an domhain"
+  },
   "lang_selector": {
     "label": "Teanga",
     "search_placeholder": "Cuardaigh teanga…",

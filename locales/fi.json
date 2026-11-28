@@ -3,6 +3,9 @@
     "title": "Tanlas Modul — Esivalmistetut saniteettiseinät mittatilauksena",
     "description": "Schaffhausenilainen Tanlas Modul esivalmistaa mittatilattuja saniteettiseiniä sisävalmistusvaiheeseen. Kalusteiden ja liitäntöjen paikat määritetään suunnitelmassa ennen valmistusta."
   },
+  "badge": {
+    "swiss": "Tehty Sveitsissä · Saatavilla maailmanlaajuisesti"
+  },
   "lang_selector": {
     "label": "Kieli",
     "search_placeholder": "Hae kieltä…",

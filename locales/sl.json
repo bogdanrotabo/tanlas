@@ -3,6 +3,9 @@
     "title": "Tanlas Modul — Predizdelane sanitarne stene po meri",
     "description": "Tanlas Modul iz Schaffhausna predizdeluje sanitarne stene po meri za notranjo ureditev. Položaji sanitarnih elementov in priključkov se določijo v načrtu pred proizvodnjo."
   },
+  "badge": {
+    "swiss": "Narejeno v Švici · Na voljo po vsem svetu"
+  },
   "lang_selector": {
     "label": "Jezik",
     "search_placeholder": "Poišči jezik…",

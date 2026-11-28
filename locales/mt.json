@@ -3,6 +3,9 @@
     "title": "Tanlas Modul — Ħitan sanitarji prefabbrikati, magħmulin apposta",
     "description": "Tanlas Modul f'Schaffhausen tipprefabbrika ħitan sanitarji magħmulin apposta għall-irfinar ta' ġewwa. Il-pożizzjonijiet tal-apparat u tal-konnessjonijiet jiġu stabbiliti fil-pjanta qabel il-produzzjoni."
   },
+  "badge": {
+    "swiss": "Magħmul fl-Isvizzera · Disponibbli mad-dinja kollha"
+  },
   "lang_selector": {
     "label": "Lingwa",
     "search_placeholder": "Fittex lingwa…",

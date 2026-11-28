@@ -333,6 +333,17 @@ html[dir="rtl"] .arrow:hover svg { transform: scaleX(-1) translateX(5px); }
 .wall--hero.is-flowing .w-flow path { opacity: .95; animation: flow 4.2s linear infinite; }
 @keyframes flow { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 
+/* "Swiss made · Available worldwide": the same pill gift.ceo carries, at the
+   top of the hero panel and again in the footer. */
+.swiss {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 5px 13px; margin-bottom: 18px;
+  border: 1px solid var(--line); border-radius: 15px;
+  font-size: .8rem; line-height: 1.35; color: var(--graphite);
+}
+.swiss .flagimg { width: 14px; height: 14px; border: 0; border-radius: 2px; flex: none; }
+.ftr .swiss { margin: 18px 0 0; max-width: none; border-color: rgba(255, 255, 255, .22); color: rgba(255, 255, 255, .82); }
+
 /* ------------------------------------------------------------- hero -- */
 
 .hero { position: relative; overflow: hidden; min-height: clamp(560px, 80vh, 760px); display: flex; align-items: center; }

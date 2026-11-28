@@ -3,6 +3,9 @@
     "title": "Tanlas Modul — Prefabricerade sanitetsväggar efter mått",
     "description": "Tanlas Modul i Schaffhausen prefabricerar måttanpassade sanitetsväggar för invändig inredning. Placeringen av sanitetsutrustning och anslutningar fastställs i planen före produktionen."
   },
+  "badge": {
+    "swiss": "Gjort i Schweiz · Tillgängligt i hela världen"
+  },
   "lang_selector": {
     "label": "Språk",
     "search_placeholder": "Sök språk…",

@@ -3,6 +3,9 @@
     "title": "Tanlas Modul — Præfabrikerede sanitetsvægge efter mål",
     "description": "Tanlas Modul i Schaffhausen præfabrikerer sanitetsvægge efter mål til indvendig aptering. Placeringen af sanitetsudstyr og tilslutninger fastlægges i planen før produktionen."
   },
+  "badge": {
+    "swiss": "Lavet i Schweiz · Tilgængeligt i hele verden"
+  },
   "lang_selector": {
     "label": "Sprog",
     "search_placeholder": "Søg efter sprog…",

@@ -3,6 +3,9 @@
     "title": "Tanlas Modul — Eeltoodetud sanitaarseinad mõõtude järgi",
     "description": "Schaffhausenis asuv Tanlas Modul valmistab mõõtude järgi eeltoodetud sanitaarseinu siseviimistluseks. Sanitaarseadmete ja ühenduste asukohad määratakse plaanis enne tootmist."
   },
+  "badge": {
+    "swiss": "Valmistatud Šveitsis · Saadaval üle maailma"
+  },
   "lang_selector": {
     "label": "Keel",
     "search_placeholder": "Otsi keelt…",

@@ -3,6 +3,9 @@
     "title": "Tanlas Modul — Surenkamosios sanitarinės sienos pagal išmatavimus",
     "description": "Tanlas Modul Šafhauzene gamina pagal išmatavimus surenkamąsias sanitarines sienas vidaus apdailai. Sanitarinių prietaisų ir jungčių vietos nustatomos plane prieš gamybą."
   },
+  "badge": {
+    "swiss": "Pagaminta Šveicarijoje · Prieinama visame pasaulyje"
+  },
   "lang_selector": {
     "label": "Kalba",
     "search_placeholder": "Ieškoti kalbos…",

@@ -3,6 +3,9 @@
     "title": "Tanlas Modul — Előregyártott szaniterfalak méretre",
     "description": "A schaffhauseni Tanlas Modul méretre gyártott szaniterfalakat készít belsőépítészeti munkákhoz. A szaniterek és a csatlakozások helyét a gyártás előtt a terv rögzíti."
   },
+  "badge": {
+    "swiss": "Svájcban készült · Világszerte elérhető"
+  },
   "lang_selector": {
     "label": "Nyelv",
     "search_placeholder": "Nyelv keresése…",
