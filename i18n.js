@@ -6,8 +6,10 @@
  * data-i18n, a menu with a search box that becomes a bottom sheet on a
  * phone, and Arabic turning the whole document right-to-left.
  *
- * English is written into the markup, so the page reads correctly before
- * any dictionary has arrived and still reads correctly if one never does.
+ * German is written into the markup -- it is the language every visit opens
+ * in -- so the page reads correctly before any dictionary has arrived, still
+ * reads correctly if one never does, and a link preview (which runs no
+ * script) shows German. scripts/apply-german.py writes it in from de.json.
  */
 (function () {
   // flag: the two-letter country whose picture stands for the language in
@@ -28,7 +30,7 @@
     { code: "zh", name: "中文",         flag: "cn" }, { code: "ar", name: "العربية",     flag: "sa" }
   ];
   var RTL_LANGS = ["ar"];
-  var STORAGE_KEY = (window.TanlasLang && window.TanlasLang.STORAGE_KEY) || "tanlas_lang";
+  var DEFAULT = (window.TanlasLang && window.TanlasLang.DEFAULT) || "de";
   var VERSION = "1";
   var cache = {};
 
@@ -83,7 +85,7 @@
   }
 
   function setLangUI(code) {
-    var lang = LANGS.find(function (l) { return l.code === code; }) || LANGS[1];
+    var lang = LANGS.find(function (l) { return l.code === code; }) || LANGS[0];
     var flag = document.getElementById("langBtnFlag");
     if (flag) flag.innerHTML = flagImg(lang, "");
     var label = document.getElementById("langBtnLabel");
@@ -135,14 +137,15 @@
       })
       .catch(function (err) {
         console.error("i18n:", err);
-        if (seq === loadSeq && code !== "en") return loadLang("en");
+        // The markup is already German, so a dictionary that fails to arrive
+        // leaves the page in German rather than half in another language.
+        if (seq === loadSeq && code !== DEFAULT) return loadLang(DEFAULT);
       });
   }
 
+  // A pick from the menu applies to the page being read and is not stored:
+  // the next visit opens in German again, as every visit does.
   function selectLang(code) {
-    // Storage can be denied outright (cookies blocked, private mode); the
-    // choice must still apply to this page.
-    try { localStorage.setItem(STORAGE_KEY, code); } catch (e) {}
     loadLang(code);
     closePanel();
   }

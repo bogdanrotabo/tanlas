@@ -64,10 +64,10 @@ const og = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" vi
   <rect width="1200" height="630" fill="url(#grid)"/>
   <rect x="64" y="64" width="6" height="150" fill="#01beb8"/>
   <text x="96" y="124" font-family="${FONT}" font-size="60" font-weight="800" letter-spacing="2"><tspan fill="#01beb8">TANLAS</tspan><tspan fill="#ffffff" dx="16">MODUL</tspan></text>
-  <text x="96" y="176" font-family="${FONT}" font-size="26" font-weight="600" fill="#ffffff" fill-opacity=".72" letter-spacing="4">SCHAFFHAUSEN / SWITZERLAND</text>
-  <text x="96" y="470" font-family="${FONT}" font-size="46" font-weight="800" fill="#ffffff" letter-spacing="1">PREFABRICATED</text>
-  <text x="96" y="524" font-family="${FONT}" font-size="46" font-weight="800" fill="#ffffff" letter-spacing="1">SANITARY WALLS</text>
-  <text x="96" y="574" font-family="${FONT}" font-size="34" font-weight="300" fill="#ffffff" letter-spacing="1">MADE TO MEASURE</text>
+  <text x="96" y="176" font-family="${FONT}" font-size="26" font-weight="600" fill="#ffffff" fill-opacity=".72" letter-spacing="4">SCHAFFHAUSEN / SCHWEIZ</text>
+  <text x="96" y="470" font-family="${FONT}" font-size="46" font-weight="800" fill="#ffffff" letter-spacing="1">VORGEFERTIGTE</text>
+  <text x="96" y="524" font-family="${FONT}" font-size="46" font-weight="800" fill="#ffffff" letter-spacing="1">SANITÄRWÄNDE</text>
+  <text x="96" y="574" font-family="${FONT}" font-size="34" font-weight="300" fill="#ffffff" letter-spacing="1">NACH MASS</text>
   <g transform="translate(648 40) scale(.76)">${wall.replace(/id="wallArt"/, "")}</g>
 </svg>`;
 

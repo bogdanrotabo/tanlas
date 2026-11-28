@@ -8,9 +8,9 @@ Served by GitHub Pages from `main`, behind Cloudflare.
 
 | File | What it is |
 | --- | --- |
-| `index.html` | The page. English is written into the markup. |
+| `index.html` | The page. German is written into the markup (see below). |
 | `styles.css` | All styling. Logical properties throughout, so Arabic mirrors the layout. |
-| `lang.js` | Which language the page opens in: `?lang=xx`, then a saved choice, then the browser, then English. |
+| `lang.js` | Which language the page opens in: always German, unless the address carries `?lang=xx`. A pick from the menu lasts for that visit only. |
 | `i18n.js` | Loads `locales/<code>.json`, fills every `data-i18n` element, runs the language menu. |
 | `app.js` | The drawings, the wall explorer, the menu, the reveal on scroll. |
 | `locales/` | 26 dictionaries: the 24 EU languages, Chinese and Arabic. |
@@ -23,8 +23,15 @@ all five pictures change.
 
 ## Changing a text
 
-1. Edit the English in `index.html` **and** in `locales/en.json` (same key).
-2. Edit the same key in the other 25 files under `locales/`.
+1. Edit the key in `locales/de.json`, `locales/en.json` and the other 24 files
+   under `locales/`. The dictionaries are the source; never edit a text in
+   `index.html` by hand.
+2. Write the German into the pages, so the page opens in it:
+
+   ```
+   python scripts/apply-german.py
+   ```
+
 3. Run the check:
 
    ```
