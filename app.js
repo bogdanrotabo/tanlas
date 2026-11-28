@@ -265,13 +265,91 @@
     setTimeout(showAll, 6000);
   }
 
-  /* ----------------------------------------------- the mail link -- */
+  /* ------------------------------------------- sending documents -- */
+
+  var MAIL = "info@tanlas.ch";
+
+  // Subject and body in the language being read. The body is the four
+  // details the quote needs, each followed by a colon to write after.
+  function letter() {
+    var subject = say("@quote.mail_subject") || "Quote request";
+    var body = ["d1", "d2", "d3", "d4"].map(function (k) { return say("@quote." + k) + ": "; }).join("\n") + "\n\n";
+    return { subject: subject, body: body };
+  }
 
   function refreshMail() {
+    var l = letter();
+    var s = encodeURIComponent(l.subject), b = encodeURIComponent(l.body), to = encodeURIComponent(MAIL);
+    var mailto = "mailto:" + MAIL + "?subject=" + s + "&body=" + b;
+    var set = function (id, href) { var el = doc.getElementById(id); if (el) el.setAttribute("href", href); };
+    set("mailBtn", mailto);
+    set("sendMailApp", mailto);
+    set("sendGmail", "https://mail.google.com/mail/?view=cm&fs=1&to=" + to + "&su=" + s + "&body=" + b);
+    set("sendOutlook", "https://outlook.live.com/mail/0/deeplink/compose?to=" + to + "&subject=" + s + "&body=" + b);
+  }
+
+  // The clipboard API first; if the browser has none, or refuses it (some
+  // do, inside a modal or without a permission), the older copy command.
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text).catch(function () { return copyOld(text); });
+    }
+    return copyOld(text);
+  }
+
+  // A selected, off-screen field and the copy command. It is placed inside
+  // the open dialog: a modal dialog makes the rest of the page inert, and a
+  // field outside it cannot be selected.
+  function copyOld(text) {
+    return new Promise(function (resolve, reject) {
+      var t = doc.createElement("textarea");
+      t.value = text;
+      t.setAttribute("readonly", "");
+      t.className = "offscreen";
+      var host = doc.getElementById("sendDlg") || doc.body;
+      host.appendChild(t);
+      t.select();
+      var ok = false;
+      try { ok = doc.execCommand("copy"); } catch (e) { ok = false; }
+      host.removeChild(t);
+      ok ? resolve() : reject(new Error("copy failed"));
+    });
+  }
+
+  function wireSend() {
     var btn = doc.getElementById("mailBtn");
-    if (!btn) return;
-    var subject = say("@quote.mail_subject") || "Quote request";
-    btn.setAttribute("href", "mailto:info@tanlas.ch?subject=" + encodeURIComponent(subject));
+    var dlg = doc.getElementById("sendDlg");
+    // Without <dialog> support the button simply stays a mailto: link.
+    if (!btn || !dlg || typeof dlg.showModal !== "function") return;
+
+    var done = doc.getElementById("sendCopied");
+    // Every mail link on the page opens the choice -- the quote button and
+    // the address in the contact card and the footer alike -- except the
+    // one inside the choice, which is the mail program itself.
+    $$('a[href^="mailto:"]').forEach(function (a) {
+      if (dlg.contains(a)) return;
+      a.setAttribute("aria-haspopup", "dialog");
+      a.addEventListener("click", function (e) {
+        e.preventDefault();
+        refreshMail();
+        if (done) done.textContent = "";
+        dlg.showModal();
+      });
+    });
+    doc.getElementById("sendClose").addEventListener("click", function () { dlg.close(); });
+    // A click on the dimmed backdrop lands on the dialog element itself.
+    dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+    // Choosing a way to write is the end of the choice.
+    $$(".send__opt[href]", dlg).forEach(function (a) {
+      a.addEventListener("click", function () { setTimeout(function () { dlg.close(); }, 50); });
+    });
+    doc.getElementById("sendCopy").addEventListener("click", function () {
+      copyText(MAIL).then(function () {
+        if (done) done.textContent = say("@send.copied") || "Copied";
+      }, function () {
+        if (done) done.textContent = MAIL;
+      });
+    });
   }
 
   /* -------------------------------------------------------- start -- */
@@ -283,6 +361,7 @@
     wireHeader();
     wireReveal();
     refreshMail();
+    wireSend();
   }
 
   // A new language repaints the explorer's text, which is written here

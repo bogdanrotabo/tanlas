@@ -123,6 +123,14 @@
     "cta": "Send dine dokumenter",
     "mail_subject": "Tilbudsforespørgsel — præfabrikeret sanitetsvæg"
   },
+  "send": {
+    "intro": "Vælg, hvordan du vil skrive til os. Modtager, emne og de fire oplysninger er allerede udfyldt.",
+    "mail_app": "Mailprogram på denne enhed",
+    "copy": "Kopiér adressen",
+    "copied": "Adressen er kopieret",
+    "call": "Ring",
+    "attach": "Vedhæft venligst den målsatte plantegning til e-mailen."
+  },
   "about": {
     "eyebrow": "Om os",
     "title_light": "Schaffhausen, Schweiz",

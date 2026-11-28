@@ -123,6 +123,14 @@
     "cta": "Saada dokumendid",
     "mail_subject": "Pakkumise päring — eeltoodetud sanitaarsein"
   },
+  "send": {
+    "intro": "Valige, kuidas soovite meile kirjutada. Saaja, teema ja neli andmet on juba täidetud.",
+    "mail_app": "Selle seadme e-posti programm",
+    "copy": "Kopeeri aadress",
+    "copied": "Aadress kopeeritud",
+    "call": "Helista",
+    "attach": "Lisage e-kirjale mõõtudega põhiplaan."
+  },
   "about": {
     "eyebrow": "Meist",
     "title_light": "Schaffhausen, Šveits",

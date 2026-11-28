@@ -123,6 +123,14 @@
     "cta": "Unterlagen senden",
     "mail_subject": "Offertanfrage — vorgefertigte Sanitärwand"
   },
+  "send": {
+    "intro": "Wählen Sie, wie Sie uns schreiben möchten. Empfänger, Betreff und die vier Angaben sind bereits ausgefüllt.",
+    "mail_app": "E-Mail-Programm auf diesem Gerät",
+    "copy": "Adresse kopieren",
+    "copied": "Adresse kopiert",
+    "call": "Anrufen",
+    "attach": "Bitte hängen Sie den vermassten Grundriss an die E-Mail an."
+  },
   "about": {
     "eyebrow": "Über uns",
     "title_light": "Schaffhausen, Schweiz",

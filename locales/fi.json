@@ -123,6 +123,14 @@
     "cta": "Lähetä asiakirjat",
     "mail_subject": "Tarjouspyyntö — esivalmistettu saniteettiseinä"
   },
+  "send": {
+    "intro": "Valitse, miten haluat kirjoittaa meille. Vastaanottaja, aihe ja neljä tietoa on jo täytetty.",
+    "mail_app": "Tämän laitteen sähköpostiohjelma",
+    "copy": "Kopioi osoite",
+    "copied": "Osoite kopioitu",
+    "call": "Soita",
+    "attach": "Liitä sähköpostiin mitoitettu pohjapiirros."
+  },
   "about": {
     "eyebrow": "Meistä",
     "title_light": "Schaffhausen, Sveitsi",

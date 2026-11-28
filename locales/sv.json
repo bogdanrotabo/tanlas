@@ -123,6 +123,14 @@
     "cta": "Skicka ditt underlag",
     "mail_subject": "Offertförfrågan — prefabricerad sanitetsvägg"
   },
+  "send": {
+    "intro": "Välj hur du vill skriva till oss. Mottagare, ämne och de fyra uppgifterna är redan ifyllda.",
+    "mail_app": "E-postprogram på den här enheten",
+    "copy": "Kopiera adressen",
+    "copied": "Adressen kopierad",
+    "call": "Ring",
+    "attach": "Bifoga den måttsatta planritningen i e-postmeddelandet."
+  },
   "about": {
     "eyebrow": "Om oss",
     "title_light": "Schaffhausen, Schweiz",

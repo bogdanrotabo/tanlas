@@ -123,6 +123,14 @@
     "cta": "Invia i documenti",
     "mail_subject": "Richiesta di preventivo — parete sanitaria prefabbricata"
   },
+  "send": {
+    "intro": "Scegliete come scriverci. Destinatario, oggetto e i quattro dati sono già compilati.",
+    "mail_app": "Programma di posta di questo dispositivo",
+    "copy": "Copia l'indirizzo",
+    "copied": "Indirizzo copiato",
+    "call": "Chiama",
+    "attach": "Allegate all'e-mail la pianta quotata."
+  },
   "about": {
     "eyebrow": "Chi siamo",
     "title_light": "Sciaffusa, Svizzera",

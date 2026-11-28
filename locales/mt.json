@@ -123,6 +123,14 @@
     "cta": "Ibgħat id-dokumenti tiegħek",
     "mail_subject": "Talba għal kwotazzjoni — ħajt sanitarju prefabbrikat"
   },
+  "send": {
+    "intro": "Agħżel kif trid tiktbilna. Id-destinatarju, is-suġġett u l-erba' dettalji huma diġà mimlija.",
+    "mail_app": "Programm tal-email fuq dan l-apparat",
+    "copy": "Ikkopja l-indirizz",
+    "copied": "Indirizz ikkupjat",
+    "call": "Ċempel",
+    "attach": "Jekk jogħġbok waħħal mal-email il-pjanta tal-art bil-qisien."
+  },
   "about": {
     "eyebrow": "Dwarna",
     "title_light": "Schaffhausen, l-Iżvizzera",

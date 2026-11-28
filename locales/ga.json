@@ -123,6 +123,14 @@
     "cta": "Seol do dhoiciméid",
     "mail_subject": "Iarratas ar mheastachán — balla sláintíochta réamhdhéanta"
   },
+  "send": {
+    "intro": "Roghnaigh conas is mian leat scríobh chugainn. Tá an faighteoir, an t-ábhar agus na ceithre shonra líonta cheana féin.",
+    "mail_app": "Ríomhchlár ríomhphoist ar an ngléas seo",
+    "copy": "Cóipeáil an seoladh",
+    "copied": "Cóipeáladh an seoladh",
+    "call": "Glaoigh",
+    "attach": "Cuir an plean urláir le toisí leis an ríomhphost mar cheangaltán."
+  },
   "about": {
     "eyebrow": "Fúinn",
     "title_light": "Schaffhausen, an Eilvéis",

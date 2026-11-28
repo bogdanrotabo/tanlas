@@ -123,6 +123,14 @@
     "cta": "Odoslať podklady",
     "mail_subject": "Dopyt — prefabrikovaná sanitárna stena"
   },
+  "send": {
+    "intro": "Vyberte, ako nám chcete napísať. Príjemca, predmet a štyri údaje sú už vyplnené.",
+    "mail_app": "E-mailový program v tomto zariadení",
+    "copy": "Skopírovať adresu",
+    "copied": "Adresa skopírovaná",
+    "call": "Zavolať",
+    "attach": "K e-mailu prosím priložte okótovaný pôdorys."
+  },
   "about": {
     "eyebrow": "O nás",
     "title_light": "Schaffhausen, Švajčiarsko",

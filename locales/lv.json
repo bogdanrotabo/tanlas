@@ -123,6 +123,14 @@
     "cta": "Nosūtīt dokumentus",
     "mail_subject": "Piedāvājuma pieprasījums — rūpnieciski izgatavota sanitārā siena"
   },
+  "send": {
+    "intro": "Izvēlieties, kā vēlaties mums rakstīt. Saņēmējs, temats un četri dati jau ir aizpildīti.",
+    "mail_app": "Šīs ierīces e-pasta programma",
+    "copy": "Kopēt adresi",
+    "copied": "Adrese nokopēta",
+    "call": "Zvanīt",
+    "attach": "Lūdzu, pievienojiet e-pastam telpas plānu ar izmēriem."
+  },
   "about": {
     "eyebrow": "Par mums",
     "title_light": "Šafhauzene, Šveice",

@@ -123,6 +123,14 @@
     "cta": "Siųsti dokumentus",
     "mail_subject": "Pasiūlymo užklausa — surenkamoji sanitarinė siena"
   },
+  "send": {
+    "intro": "Pasirinkite, kaip norite mums parašyti. Gavėjas, tema ir keturi duomenys jau užpildyti.",
+    "mail_app": "Šio įrenginio el. pašto programa",
+    "copy": "Kopijuoti adresą",
+    "copied": "Adresas nukopijuotas",
+    "call": "Skambinti",
+    "attach": "Prie el. laiško pridėkite patalpos planą su matmenimis."
+  },
   "about": {
     "eyebrow": "Apie mus",
     "title_light": "Šafhauzenas, Šveicarija",

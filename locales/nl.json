@@ -123,6 +123,14 @@
     "cta": "Documenten versturen",
     "mail_subject": "Offerteaanvraag — geprefabriceerde sanitairwand"
   },
+  "send": {
+    "intro": "Kies hoe u ons wilt schrijven. Ontvanger, onderwerp en de vier gegevens zijn al ingevuld.",
+    "mail_app": "E-mailprogramma op dit apparaat",
+    "copy": "Adres kopiëren",
+    "copied": "Adres gekopieerd",
+    "call": "Bellen",
+    "attach": "Voeg de plattegrond met maten als bijlage toe aan de e-mail."
+  },
   "about": {
     "eyebrow": "Over ons",
     "title_light": "Schaffhausen, Zwitserland",

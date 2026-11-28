@@ -123,6 +123,14 @@
     "cta": "Pošaljite dokumentaciju",
     "mail_subject": "Upit za ponudu — predgotovljeni sanitarni zid"
   },
+  "send": {
+    "intro": "Odaberite kako nam želite pisati. Primatelj, predmet i četiri podatka već su ispunjeni.",
+    "mail_app": "Program za e-poštu na ovom uređaju",
+    "copy": "Kopiraj adresu",
+    "copied": "Adresa kopirana",
+    "call": "Nazovite",
+    "attach": "Molimo priložite e-poruci kotirani tlocrt."
+  },
   "about": {
     "eyebrow": "O nama",
     "title_light": "Schaffhausen, Švicarska",

@@ -123,6 +123,14 @@
     "cta": "Enviar os documentos",
     "mail_subject": "Pedido de orçamento — parede sanitária pré-fabricada"
   },
+  "send": {
+    "intro": "Escolha como nos quer escrever. O destinatário, o assunto e os quatro dados já estão preenchidos.",
+    "mail_app": "Programa de e-mail deste dispositivo",
+    "copy": "Copiar o endereço",
+    "copied": "Endereço copiado",
+    "call": "Ligar",
+    "attach": "Anexe ao e-mail a planta cotada."
+  },
   "about": {
     "eyebrow": "Sobre nós",
     "title_light": "Schaffhausen, Suíça",

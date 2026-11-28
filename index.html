@@ -501,7 +501,7 @@
         <li data-i18n="quote.d3">Vorgesehene Apparate</li>
         <li data-i18n="quote.d4">Montagetermin</li>
       </ul>
-      <a class="btn btn--tq quote__btn" id="mailBtn" href="mailto:info@tanlas.ch">
+      <a class="btn btn--tq quote__btn" id="mailBtn" href="mailto:info@tanlas.ch" aria-haspopup="dialog">
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/></svg>
         <span data-i18n="quote.cta">Unterlagen senden</span>
       </a>
@@ -509,6 +509,37 @@
       <a class="quote__mail" href="tel:+41774949943" dir="ltr">+41 77 494 99 43</a>
     </div>
   </div>
+
+  <!-- A mailto: link does nothing on a computer with no mail program set up,
+       which is most people who write from Gmail or Outlook in the browser.
+       So the button opens this choice instead; without JavaScript it stays
+       a plain mailto: link. app.js fills in the subject and the body. -->
+  <dialog class="send" id="sendDlg" aria-labelledby="sendTitle">
+    <button type="button" class="send__close" id="sendClose" data-i18n-label="nav.close" aria-label="Schliessen">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <h2 class="send__title" id="sendTitle" data-i18n="quote.cta">Unterlagen senden</h2>
+    <p class="send__intro" data-i18n="send.intro">Wählen Sie, wie Sie uns schreiben möchten. Empfänger, Betreff und die vier Angaben sind bereits ausgefüllt.</p>
+    <ul class="send__opts">
+      <li><a class="send__opt" id="sendMailApp" href="mailto:info@tanlas.ch">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/></svg>
+        <span data-i18n="send.mail_app">E-Mail-Programm auf diesem Gerät</span></a></li>
+      <li><a class="send__opt" id="sendGmail" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=info%40tanlas.ch" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 18V7l9 6 9-6v11"/><path d="M3 7l9 6 9-6"/></svg>
+        <span>Gmail</span></a></li>
+      <li><a class="send__opt" id="sendOutlook" href="https://outlook.live.com/mail/0/deeplink/compose?to=info%40tanlas.ch" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="12" r="3"/></svg>
+        <span>Outlook</span></a></li>
+      <li><button type="button" class="send__opt" id="sendCopy">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="1"/><path d="M16 8V4H4v12h4"/></svg>
+        <span><span id="sendCopyLabel" data-i18n="send.copy">Adresse kopieren</span> <bdi class="send__addr">info@tanlas.ch</bdi></span></button></li>
+      <li><a class="send__opt" href="tel:+41774949943">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a1 1 0 01-1 1A16 16 0 014 5a1 1 0 011-1z"/></svg>
+        <span><span data-i18n="send.call">Anrufen</span> <bdi class="send__addr">+41 77 494 99 43</bdi></span></a></li>
+    </ul>
+    <p class="send__note" data-i18n="send.attach">Bitte hängen Sie den vermassten Grundriss an die E-Mail an.</p>
+    <p class="send__done" id="sendCopied" role="status" aria-live="polite"></p>
+  </dialog>
 </section>
 
 <!-- ====================================================== about ===== -->

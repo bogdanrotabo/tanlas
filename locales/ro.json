@@ -123,6 +123,14 @@
     "cta": "Trimiteți documentele",
     "mail_subject": "Cerere de ofertă — perete sanitar prefabricat"
   },
+  "send": {
+    "intro": "Alegeți cum vreți să ne scrieți. Destinatarul, subiectul și cele patru informații sunt deja completate.",
+    "mail_app": "Programul de e-mail de pe acest dispozitiv",
+    "copy": "Copiază adresa",
+    "copied": "Adresă copiată",
+    "call": "Sunați",
+    "attach": "Atașați la e-mail planul cotat."
+  },
   "about": {
     "eyebrow": "Despre noi",
     "title_light": "Schaffhausen, Elveția",

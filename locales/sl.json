@@ -123,6 +123,14 @@
     "cta": "Pošljite dokumentacijo",
     "mail_subject": "Povpraševanje — predizdelana sanitarna stena"
   },
+  "send": {
+    "intro": "Izberite, kako nam želite pisati. Prejemnik, zadeva in štirje podatki so že izpolnjeni.",
+    "mail_app": "E-poštni program v tej napravi",
+    "copy": "Kopiraj naslov",
+    "copied": "Naslov kopiran",
+    "call": "Pokličite",
+    "attach": "E-pošti priložite kotiran tloris."
+  },
   "about": {
     "eyebrow": "O nas",
     "title_light": "Schaffhausen, Švica",

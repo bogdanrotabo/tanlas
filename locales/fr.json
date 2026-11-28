@@ -123,6 +123,14 @@
     "cta": "Envoyer vos documents",
     "mail_subject": "Demande d'offre — paroi sanitaire préfabriquée"
   },
+  "send": {
+    "intro": "Choisissez comment vous souhaitez nous écrire. Le destinataire, l'objet et les quatre informations sont déjà remplis.",
+    "mail_app": "Programme de messagerie de cet appareil",
+    "copy": "Copier l'adresse",
+    "copied": "Adresse copiée",
+    "call": "Appeler",
+    "attach": "Veuillez joindre le plan coté à l'e-mail."
+  },
   "about": {
     "eyebrow": "À propos",
     "title_light": "Schaffhouse, Suisse",

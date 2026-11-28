@@ -123,6 +123,14 @@
     "cta": "Wyślij dokumenty",
     "mail_subject": "Zapytanie ofertowe — prefabrykowana ściana sanitarna"
   },
+  "send": {
+    "intro": "Wybierz, jak chcesz do nas napisać. Odbiorca, temat i cztery informacje są już uzupełnione.",
+    "mail_app": "Program pocztowy na tym urządzeniu",
+    "copy": "Kopiuj adres",
+    "copied": "Adres skopiowany",
+    "call": "Zadzwoń",
+    "attach": "Prosimy dołączyć do e-maila zwymiarowany rzut."
+  },
   "about": {
     "eyebrow": "O nas",
     "title_light": "Szafuza, Szwajcaria",

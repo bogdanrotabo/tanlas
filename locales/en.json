@@ -123,6 +123,14 @@
     "cta": "Send your documents",
     "mail_subject": "Quote request — prefabricated sanitary wall"
   },
+  "send": {
+    "intro": "Choose how you want to write to us. Recipient, subject and the four details are already filled in.",
+    "mail_app": "Mail program on this device",
+    "copy": "Copy the address",
+    "copied": "Address copied",
+    "call": "Call",
+    "attach": "Please attach the dimensioned floor plan to the e-mail."
+  },
   "about": {
     "eyebrow": "About us",
     "title_light": "Schaffhausen, Switzerland",

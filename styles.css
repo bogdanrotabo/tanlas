@@ -497,6 +497,41 @@ html[dir="rtl"] .checks li::before { transform: rotate(45deg); }
 .quote__mail:hover { color: var(--tq); }
 .quote__mail + .quote__mail { margin-top: 6px; }
 
+/* sending documents: the choice the quote button opens */
+.send {
+  width: min(480px, calc(100vw - 32px)); max-height: calc(100vh - 32px);
+  padding: 32px clamp(20px, 4vw, 36px) 26px;
+  border: 0; border-top: 5px solid var(--tq);
+  background: var(--paper); color: var(--ink);
+  box-shadow: 0 40px 100px rgba(0, 0, 0, .45);
+}
+.send::backdrop { background: rgba(7, 28, 32, .72); }
+.send[open] { animation: sendIn .25s ease; }
+@keyframes sendIn { from { opacity: 0; transform: translateY(12px); } }
+.send__close {
+  position: absolute; top: 10px; inset-inline-end: 10px;
+  width: 44px; height: 44px; display: grid; place-items: center;
+  background: none; border: 0; cursor: pointer; color: var(--graphite);
+}
+.send__close:hover { color: var(--ink); background: var(--mist); }
+.send__close svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.send__title { font-size: 1.35rem; font-weight: 800; text-transform: uppercase; letter-spacing: .01em; padding-inline-end: 40px; }
+.send__intro { margin-top: 10px; color: var(--graphite); font-size: .98rem; }
+.send__opts { list-style: none; padding: 0; margin-top: 20px; border-top: 1px solid var(--line); }
+.send__opts li { border-bottom: 1px solid var(--line); }
+.send__opt {
+  display: flex; align-items: center; gap: 14px; width: 100%; min-height: 56px; padding: 10px 6px;
+  background: none; border: 0; cursor: pointer; text-align: start; text-decoration: none;
+  font: inherit; font-weight: 600; color: var(--ink);
+  transition: background-color .15s;
+}
+.send__opt:hover, .send__opt:focus-visible { background: var(--tq-soft); }
+.send__opt svg { width: 24px; height: 24px; flex: none; fill: none; stroke: var(--tq-ink); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.send__addr { font-weight: 400; color: var(--graphite); }
+.send__note { margin-top: 16px; font-size: .92rem; color: var(--graphite); }
+.send__done { margin-top: 8px; min-height: 1.4em; font-weight: 700; color: var(--tq-ink); }
+.offscreen { position: fixed; top: -1000px; inset-inline-start: -1000px; opacity: 0; }
+
 /* about */
 .split--about { grid-template-columns: minmax(200px, 380px) 1fr; align-items: center; }
 .about__logo { display: block; width: 100%; height: auto; }

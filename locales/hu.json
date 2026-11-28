@@ -123,6 +123,14 @@
     "cta": "Dokumentumok küldése",
     "mail_subject": "Ajánlatkérés — előregyártott szaniterfal"
   },
+  "send": {
+    "intro": "Válassza ki, hogyan szeretne írni nekünk. A címzett, a tárgy és a négy adat már ki van töltve.",
+    "mail_app": "Levelezőprogram ezen az eszközön",
+    "copy": "Cím másolása",
+    "copied": "Cím kimásolva",
+    "call": "Hívás",
+    "attach": "Kérjük, csatolja az e-mailhez a méretezett alaprajzot."
+  },
   "about": {
     "eyebrow": "Rólunk",
     "title_light": "Schaffhausen, Svájc",
