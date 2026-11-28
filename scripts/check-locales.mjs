@@ -66,7 +66,8 @@ for (const l of fromMenu) if (!existsSync(join(root, "flags", l.flag + ".png")))
 
 for (const page of ["index.html", "404.html"]) {
   const html = read(page);
-  for (const m of html.matchAll(/data-i18n(?:-html|-placeholder|-label)?="([^"]+)"/g)) {
+  if (html.includes("data-i18n-html")) bad.push(`${page} uses data-i18n-html, which i18n.js deliberately does not support`);
+  for (const m of html.matchAll(/data-i18n(?:-placeholder|-label)?="([^"]+)"/g)) {
     if (!(m[1] in en)) bad.push(`${page} asks for ${m[1]}, which no dictionary has`);
   }
 }

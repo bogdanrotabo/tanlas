@@ -104,7 +104,7 @@
          note: ["@planning.c3_shower", "@planning.c3_shower", "@planning.c3_shower"] }
   };
 
-  // English, for the moment before a dictionary has arrived: read from the
+  // German, for the moment before a dictionary has arrived: read from the
   // markup itself, which carries every one of these strings somewhere.
   function fromMarkup(path) {
     var el = $('[data-i18n="' + path + '"]');
@@ -128,8 +128,12 @@
       xSvg.setAttribute("data-line", state.line);
       xSvg.setAttribute("data-spot", state.spot);
     }
+    // A radio group is one stop for the Tab key: only the chosen line is in
+    // the tab order, and the arrow keys move between the three.
     $$(".seg button").forEach(function (b) {
-      b.setAttribute("aria-checked", b.getAttribute("data-line") === state.line ? "true" : "false");
+      var on = b.getAttribute("data-line") === state.line;
+      b.setAttribute("aria-checked", on ? "true" : "false");
+      b.setAttribute("tabindex", on ? "0" : "-1");
     });
     $$(".x-item").forEach(function (btn) {
       var n = +btn.getAttribute("data-spot");

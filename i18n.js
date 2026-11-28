@@ -60,10 +60,8 @@
       var val = getPath(dict, el.getAttribute("data-i18n"));
       if (val !== undefined) el.textContent = val;
     });
-    document.querySelectorAll("[data-i18n-html]").forEach(function (el) {
-      var val = getPath(dict, el.getAttribute("data-i18n-html"));
-      if (val !== undefined) el.innerHTML = val;
-    });
+    // Text only, never markup: there is deliberately no data-i18n-html here,
+    // so nothing in a dictionary can ever become HTML on the page.
     document.querySelectorAll("[data-i18n-placeholder]").forEach(function (el) {
       var val = getPath(dict, el.getAttribute("data-i18n-placeholder"));
       if (val !== undefined) el.setAttribute("placeholder", val);

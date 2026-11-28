@@ -1,0 +1,6 @@
+# GitHub Pages builds this site with Jekyll. Only the site itself is published:
+# the maintenance scripts and the README stay in the repository.
+exclude:
+  - scripts
+  - README.md
+  - .gitignore
