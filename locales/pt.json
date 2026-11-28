@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "Tanlas Modul — Paredes sanitárias pré-fabricadas à medida",
+    "description": "A Tanlas Modul, em Schaffhausen, pré-fabrica paredes sanitárias à medida para obras de interior. As posições dos aparelhos e das ligações são fixadas no plano antes do fabrico."
+  },
+  "lang_selector": {
+    "label": "Idioma",
+    "search_placeholder": "Procurar idioma…",
+    "no_matches": "Sem resultados"
+  },
+  "nav": {
+    "skip": "Ir para o conteúdo",
+    "menu": "Menu",
+    "close": "Fechar",
+    "modules": "Módulos",
+    "explore": "Dentro da parede",
+    "compare": "Comparação",
+    "planning": "Planeamento",
+    "process": "Processo",
+    "about": "Sobre nós",
+    "contact": "Contacto",
+    "quote": "Pedir orçamento",
+    "top": "Voltar ao topo"
+  },
+  "hero": {
+    "place": "Schaffhausen / Suíça",
+    "title_strong": "Paredes sanitárias pré-fabricadas",
+    "title_light": "À medida para obras de interior",
+    "lede": "As posições dos aparelhos sanitários e das ligações são fixadas no plano antes da pré-fabricação. Em obra, o canalizador e o instalador de gesso cartonado trabalham com as mesmas cotas de montagem.",
+    "cta_modules": "Descobrir os módulos",
+    "caption": "Exemplo de parede. O equipamento depende do projeto.",
+    "dim": "à medida"
+  },
+  "principle": {
+    "eyebrow": "O princípio",
+    "title_strong": "Um só plano.",
+    "title_light": "As mesmas cotas para todas as especialidades.",
+    "body": "Antes de se construir, o plano fixa onde fica cada aparelho e cada ligação. A parede é depois pré-fabricada exatamente com essas cotas.",
+    "p1_title": "Fixado no plano",
+    "p1_text": "As posições dos aparelhos, as cotas de fixação e os pontos de ligação são acordados antes do fabrico.",
+    "p2_title": "Feita à medida",
+    "p2_text": "Cada parede é feita para o seu projeto. O equipamento depende do projeto.",
+    "p3_title": "Testada como acordado",
+    "p3_text": "O orçamento indica os circuitos de tubagem testados em oficina e as verificações das ligações feitas em obra."
+  },
+  "modules": {
+    "eyebrow": "Módulos",
+    "title_strong": "Três linhas de equipamento",
+    "title_light": "De uma só sanita à casa de banho completa",
+    "basic_title": "Parede para sanita suspensa",
+    "basic_text": "Para remodelações da sanita em que a restante instalação da casa de banho se mantém. O elemento inclui o autoclismo de encastrar, a ligação de água e o esgoto.",
+    "complete_title": "Parede de instalação para a casa de banho",
+    "complete_text": "Para sanita, lavatório e duche numa só parede de instalação. As posições das torneiras e dos esgotos são coordenadas no plano.",
+    "premium_title": "Parede de instalação com aquecimento de parede",
+    "premium_text": "Acrescenta à COMPLETE um circuito de aquecimento na parede, tubagens de esgoto com isolamento acústico e a preparação para uma sanita com duche.",
+    "link": "Ver o equipamento"
+  },
+  "explore": {
+    "eyebrow": "Dentro da parede",
+    "title_strong": "O que cada linha contém",
+    "title_light": "Escolha uma linha e depois um número",
+    "frame": "Estrutura",
+    "line_label": "Linha de equipamento"
+  },
+  "compare": {
+    "eyebrow": "Comparação",
+    "title_strong": "Comparação de equipamento",
+    "note": "A tabela mostra a configuração de base. O âmbito do fornecimento é definido pelo orçamento e pelo plano aprovado.",
+    "col_feature": "Equipamento",
+    "row_appliances": "Aparelhos sanitários",
+    "appliances_basic": "Sanita",
+    "appliances_full": "Sanita, lavatório e duche",
+    "row_water": "Água potável",
+    "water_basic": "Mepla, ligação da sanita",
+    "water_complete": "Mepla ou FlowFit",
+    "row_waste": "Águas residuais",
+    "row_sound": "Isolamento e proteção acústica",
+    "sound_basic": "A prever em obra",
+    "sound_complete": "Isolamento padrão de acordo com o projeto",
+    "sound_premium": "Medidas de proteção acústica de acordo com o projeto",
+    "row_heating": "Aquecimento de parede",
+    "heating_none": "Sem",
+    "heating_premium": "Circuito de aquecimento em PEX-Al-PEX",
+    "row_aquaclean": "Sanita com duche AquaClean",
+    "aquaclean_request": "Preparação a pedido",
+    "aquaclean_included": "Preparação incluída"
+  },
+  "planning": {
+    "eyebrow": "Planeamento",
+    "title_strong": "A esclarecer antes do fabrico",
+    "title_light": "Três pontos que definimos consigo",
+    "c1_title": "Estrutura e ligações",
+    "c1_text": "O plano do projeto indica o sistema de estrutura Geberit GIS ou Duofix, as cotas de fixação e os pontos de ligação.",
+    "c2_title": "Ensaios e montagem",
+    "c2_text": "O orçamento indica os circuitos de tubagem a testar em oficina e as verificações das ligações feitas em obra.",
+    "c3_title": "Aquecimento e sanita com duche",
+    "c3_heating": "Para o aquecimento de parede, acordam-se a superfície de aquecimento e a potência de projeto.",
+    "c3_shower": "Para a sanita com duche, definem-se as ligações de água e de eletricidade."
+  },
+  "process": {
+    "eyebrow": "Processo",
+    "title_strong": "Da planta",
+    "title_light": "à parede concluída",
+    "s1_title": "Documentos",
+    "s1_text": "Envia-nos a planta cotada e os dados essenciais do seu projeto.",
+    "s2_title": "Orçamento e plano",
+    "s2_text": "O orçamento e o plano definem as posições, o equipamento e o âmbito do fornecimento.",
+    "s3_title": "Aprovação",
+    "s3_text": "O fabrico começa depois de aprovar o plano.",
+    "s4_title": "Pré-fabricação",
+    "s4_text": "A parede é construída à medida e os circuitos acordados são testados em oficina.",
+    "s5_title": "Em obra",
+    "s5_text": "O transporte, a montagem, as ligações e o revestimento são feitos como acordado no orçamento."
+  },
+  "quote": {
+    "eyebrow": "Orçamento",
+    "title_strong": "Documentos para o seu orçamento",
+    "lede": "Envie-nos estes quatro dados e indique quem trata do transporte, da montagem, das ligações e do revestimento.",
+    "d1": "Planta cotada",
+    "d2": "Número de casas de banho",
+    "d3": "Aparelhos previstos",
+    "d4": "Data de montagem",
+    "cta": "Enviar os documentos",
+    "mail_subject": "Pedido de orçamento — parede sanitária pré-fabricada"
+  },
+  "about": {
+    "eyebrow": "Sobre nós",
+    "title_light": "Schaffhausen, Suíça",
+    "text": "Pré-fabricamos paredes sanitárias à medida para obras de interior — da parede para uma só sanita à parede de instalação com aquecimento de parede. Cada parede é construída de acordo com o plano aprovado do seu projeto."
+  },
+  "footer": {
+    "tagline": "Paredes sanitárias pré-fabricadas, à medida.",
+    "col_company": "Empresa",
+    "rights": "Tanlas Modul · Schaffhausen, Suíça",
+    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 e AquaClean são marcas dos respetivos titulares. A Tanlas Modul é uma empresa independente."
+  },
+  "notfound": {
+    "title": "Página não encontrada",
+    "text": "A página que procura não existe ou foi movida.",
+    "home": "Voltar à página inicial"
+  }
+}

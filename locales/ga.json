@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "Tanlas Modul — Ballaí sláintíochta réamhdhéanta, de réir tomhais",
+    "description": "Déanann Tanlas Modul i Schaffhausen ballaí sláintíochta réamhdhéanta de réir tomhais don fheistiú inmheánach. Socraítear suíomhanna na bhfearas agus na nasc sa phlean roimh an táirgeadh."
+  },
+  "lang_selector": {
+    "label": "Teanga",
+    "search_placeholder": "Cuardaigh teanga…",
+    "no_matches": "Gan torthaí"
+  },
+  "nav": {
+    "skip": "Téigh go dtí an t-ábhar",
+    "menu": "Roghchlár",
+    "close": "Dún",
+    "modules": "Modúil",
+    "explore": "Laistigh den bhalla",
+    "compare": "Comparáid",
+    "planning": "Pleanáil",
+    "process": "Próiseas",
+    "about": "Fúinn",
+    "contact": "Teagmháil",
+    "quote": "Iarr meastachán",
+    "top": "Ar ais go barr"
+  },
+  "hero": {
+    "place": "Schaffhausen / An Eilvéis",
+    "title_strong": "Ballaí sláintíochta réamhdhéanta",
+    "title_light": "Déanta de réir tomhais don fheistiú inmheánach",
+    "lede": "Socraítear suíomhanna na bhfearas sláintíochta agus na nasc sa phlean roimh an réamhdhéanamh. Ar an láithreán, oibríonn an pluiméir agus an suiteálaí balla thirim leis na toisí suiteála céanna.",
+    "cta_modules": "Féach ar na modúil",
+    "caption": "Sampla de bhalla. Braitheann an trealamh ar an tionscadal.",
+    "dim": "de réir tomhais"
+  },
+  "principle": {
+    "eyebrow": "An prionsabal",
+    "title_strong": "Plean amháin.",
+    "title_light": "Na toisí céanna do gach ceird.",
+    "body": "Sula dtógtar aon rud, socraíonn an plean cá mbeidh gach fearas agus gach nasc. Ansin déantar an balla go beacht de réir na dtoisí sin.",
+    "p1_title": "Socraithe sa phlean",
+    "p1_text": "Comhaontaítear suíomhanna na bhfearas, na toisí daingnithe agus na pointí nasctha roimh an táirgeadh.",
+    "p2_title": "Tógtha de réir tomhais",
+    "p2_text": "Déantar gach balla dá thionscadal féin. Braitheann an trealamh ar an tionscadal.",
+    "p3_title": "Tástáilte mar a comhaontaíodh",
+    "p3_text": "Ainmníonn an meastachán na ciorcaid phíopaí a thástáiltear sa cheardlann agus na seiceálacha ar na naisc a dhéantar ar an láithreán."
+  },
+  "modules": {
+    "eyebrow": "Modúil",
+    "title_strong": "Trí líne trealaimh",
+    "title_light": "Ó leithreas amháin go dtí an seomra folctha iomlán",
+    "basic_title": "Balla do leithreas balla-chrochta",
+    "basic_text": "D'athchóiriú leithris nuair a fhanann an chuid eile de shuiteáil an tseomra folctha mar atá. Cuimsíonn an eilimint an sistéal folaithe, an nasc uisce agus an draein.",
+    "complete_title": "Balla suiteála don seomra folctha",
+    "complete_text": "Don leithreas, don bháisín níocháin agus don chith ar aon bhalla suiteála amháin. Comhordaítear suíomhanna na sconnaí agus na ndraenacha sa phlean.",
+    "premium_title": "Balla suiteála le téamh balla",
+    "premium_text": "Cuireann sé le COMPLETE ciorcad téimh sa bhalla, píopaí dramhuisce fuaim-inslithe agus an t-ullmhúchán do leithreas cithfholctha.",
+    "link": "Féach ar an trealamh"
+  },
+  "explore": {
+    "eyebrow": "Laistigh den bhalla",
+    "title_strong": "A bhfuil i ngach líne",
+    "title_light": "Roghnaigh líne, ansin uimhir",
+    "frame": "Fráma",
+    "line_label": "Líne trealaimh"
+  },
+  "compare": {
+    "eyebrow": "Comparáid",
+    "title_strong": "Comparáid trealaimh",
+    "note": "Taispeánann an tábla an bunchumraíocht. Sainítear raon an tseachadta sa mheastachán agus sa phlean ceadaithe.",
+    "col_feature": "Trealamh",
+    "row_appliances": "Fearais sláintíochta",
+    "appliances_basic": "Leithreas",
+    "appliances_full": "Leithreas, báisín níocháin agus cith",
+    "row_water": "Uisce óil",
+    "water_basic": "Mepla, nasc leithris",
+    "water_complete": "Mepla nó FlowFit",
+    "row_waste": "Dramhuisce",
+    "row_sound": "Insliú agus cosaint ar fhuaim",
+    "sound_basic": "Le soláthar ar an láithreán",
+    "sound_complete": "Insliú caighdeánach de réir an tionscadail",
+    "sound_premium": "Bearta cosanta ar fhuaim de réir an tionscadail",
+    "row_heating": "Téamh balla",
+    "heating_none": "Níl",
+    "heating_premium": "Ciorcad téimh PEX-Al-PEX",
+    "row_aquaclean": "Leithreas cithfholctha AquaClean",
+    "aquaclean_request": "Ullmhúchán ar iarratas",
+    "aquaclean_included": "Ullmhúchán san áireamh"
+  },
+  "planning": {
+    "eyebrow": "Pleanáil",
+    "title_strong": "Le soiléiriú roimh an táirgeadh",
+    "title_light": "Trí phointe a shocraímid leat",
+    "c1_title": "Fráma agus naisc",
+    "c1_text": "Sonraíonn plean an tionscadail an córas fráma Geberit GIS nó Duofix, na toisí daingnithe agus na pointí nasctha.",
+    "c2_title": "Tástáil agus suiteáil",
+    "c2_text": "Ainmníonn an meastachán na ciorcaid phíopaí atá le tástáil sa cheardlann agus na seiceálacha ar na naisc a dhéantar ar an láithreán.",
+    "c3_title": "Téamh agus leithreas cithfholctha",
+    "c3_heating": "Don téamh balla, comhaontaítear an dromchla téimh agus an t-aschur deartha.",
+    "c3_shower": "Don leithreas cithfholctha, sonraítear na naisc uisce agus leictreachais."
+  },
+  "process": {
+    "eyebrow": "Próiseas",
+    "title_strong": "Ón bplean urláir",
+    "title_light": "go dtí an balla críochnaithe",
+    "s1_title": "Doiciméid",
+    "s1_text": "Seolann tú chugainn an plean urláir le toisí agus príomhshonraí do thionscadail.",
+    "s2_title": "Meastachán agus plean",
+    "s2_text": "Sainíonn an meastachán agus an plean na suíomhanna, an trealamh agus raon an tseachadta.",
+    "s3_title": "Ceadú",
+    "s3_text": "Tosaíonn an táirgeadh a luaithe a cheadaíonn tú an plean.",
+    "s4_title": "Réamhdhéanamh",
+    "s4_text": "Tógtar an balla de réir tomhais agus tástáiltear na ciorcaid phíopaí chomhaontaithe sa cheardlann.",
+    "s5_title": "Ar an láithreán",
+    "s5_text": "Déantar an t-iompar, an tsuiteáil, na naisc agus an cumhdach mar a comhaontaíodh sa mheastachán."
+  },
+  "quote": {
+    "eyebrow": "Meastachán",
+    "title_strong": "Doiciméid do do mheastachán",
+    "lede": "Seol chugainn na ceithre shonra seo agus inis dúinn cé a thabharfaidh aire don iompar, don tsuiteáil, do na naisc agus don chumhdach.",
+    "d1": "Plean urláir le toisí",
+    "d2": "Líon na seomraí folctha",
+    "d3": "Fearais atá beartaithe",
+    "d4": "Dáta suiteála",
+    "cta": "Seol do dhoiciméid",
+    "mail_subject": "Iarratas ar mheastachán — balla sláintíochta réamhdhéanta"
+  },
+  "about": {
+    "eyebrow": "Fúinn",
+    "title_light": "Schaffhausen, an Eilvéis",
+    "text": "Déanaimid ballaí sláintíochta réamhdhéanta de réir tomhais don fheistiú inmheánach — ón mballa do leithreas amháin go dtí an balla suiteála le téamh balla. Tógtar gach balla de réir phlean ceadaithe a thionscadail."
+  },
+  "footer": {
+    "tagline": "Ballaí sláintíochta réamhdhéanta, de réir tomhais.",
+    "col_company": "Cuideachta",
+    "rights": "Tanlas Modul · Schaffhausen, an Eilvéis",
+    "trademarks": "Is trádmharcanna dá n-úinéirí faoi seach iad Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 agus AquaClean. Is cuideachta neamhspleách é Tanlas Modul."
+  },
+  "notfound": {
+    "title": "Níor aimsíodh an leathanach",
+    "text": "Níl an leathanach atá á lorg agat ann nó bogadh é.",
+    "home": "Ar ais go dtí an leathanach baile"
+  }
+}

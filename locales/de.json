@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "Tanlas Modul — Vorgefertigte Sanitärwände nach Mass",
+    "description": "Tanlas Modul in Schaffhausen fertigt massgefertigte Sanitärwände für den Innenausbau vor. Die Positionen der Apparate und Anschlüsse werden vor der Fertigung im Plan festgelegt."
+  },
+  "lang_selector": {
+    "label": "Sprache",
+    "search_placeholder": "Sprache suchen…",
+    "no_matches": "Keine Treffer"
+  },
+  "nav": {
+    "skip": "Zum Inhalt springen",
+    "menu": "Menü",
+    "close": "Schliessen",
+    "modules": "Module",
+    "explore": "In der Wand",
+    "compare": "Vergleich",
+    "planning": "Planung",
+    "process": "Ablauf",
+    "about": "Über uns",
+    "contact": "Kontakt",
+    "quote": "Offerte anfragen",
+    "top": "Nach oben"
+  },
+  "hero": {
+    "place": "Schaffhausen / Schweiz",
+    "title_strong": "Vorgefertigte Sanitärwände",
+    "title_light": "Massgefertigte Vorwände für den Innenausbau",
+    "lede": "Die Positionen der Sanitärapparate und Anschlüsse werden vor der Vorfertigung im Plan festgelegt. Sanitärinstallateur und Trockenbauer arbeiten auf der Baustelle mit denselben Einbaumassen.",
+    "cta_modules": "Module entdecken",
+    "caption": "Beispiel einer Vorwand. Die Ausstattung richtet sich nach dem Projekt.",
+    "dim": "nach Mass"
+  },
+  "principle": {
+    "eyebrow": "Das Prinzip",
+    "title_strong": "Ein Plan.",
+    "title_light": "Dieselben Masse für alle Gewerke.",
+    "body": "Bevor gebaut wird, legt der Plan fest, wo jeder Apparat und jeder Anschluss sitzt. Die Wand wird danach genau auf diese Masse vorgefertigt.",
+    "p1_title": "Im Plan festgelegt",
+    "p1_text": "Apparatepositionen, Befestigungsmasse und Anschlusspunkte werden vor der Fertigung abgestimmt.",
+    "p2_title": "Auf Mass gefertigt",
+    "p2_text": "Jede Wand entsteht für ihr Projekt. Die Ausstattung richtet sich nach dem Projekt.",
+    "p3_title": "Geprüft wie vereinbart",
+    "p3_text": "Die Offerte benennt die im Werk geprüften Leitungskreise und die Kontrollen an den bauseitigen Verbindungen."
+  },
+  "modules": {
+    "eyebrow": "Module",
+    "title_strong": "Drei Ausstattungslinien",
+    "title_light": "Vom einzelnen WC bis zum kompletten Bad",
+    "basic_title": "Vorwand für ein Wand-WC",
+    "basic_text": "Für WC-Umbauten, bei denen die übrige Badinstallation bestehen bleibt. Das Element umfasst Unterputzspülkasten, Wasseranschluss und Ablauf.",
+    "complete_title": "Installationswand für das Bad",
+    "complete_text": "Für WC, Waschtisch und Dusche an einer Installationswand. Die Positionen von Armaturen und Abläufen werden im Plan abgestimmt.",
+    "premium_title": "Installationswand mit Wandheizung",
+    "premium_text": "Ergänzt COMPLETE um einen Heizkreis in der Wand, schallgedämmte Abwasserleitungen und die Vorbereitung für ein Dusch-WC.",
+    "link": "Ausstattung ansehen"
+  },
+  "explore": {
+    "eyebrow": "In der Wand",
+    "title_strong": "Was jede Linie enthält",
+    "title_light": "Linie wählen, dann eine Nummer",
+    "frame": "Rahmen",
+    "line_label": "Ausstattungslinie"
+  },
+  "compare": {
+    "eyebrow": "Vergleich",
+    "title_strong": "Ausstattung im Vergleich",
+    "note": "Die Tabelle zeigt die Grundkonfiguration. Den Lieferumfang legen die Offerte und der freigegebene Plan fest.",
+    "col_feature": "Ausstattung",
+    "row_appliances": "Sanitärapparate",
+    "appliances_basic": "WC",
+    "appliances_full": "WC, Waschtisch und Dusche",
+    "row_water": "Trinkwasser",
+    "water_basic": "Mepla, WC-Anschluss",
+    "water_complete": "Mepla oder FlowFit",
+    "row_waste": "Abwasser",
+    "row_sound": "Dämmung und Schallschutz",
+    "sound_basic": "Bauseits vorzusehen",
+    "sound_complete": "Standarddämmung gemäss Projekt",
+    "sound_premium": "Schallschutzmassnahmen gemäss Projekt",
+    "row_heating": "Wandheizung",
+    "heating_none": "Ohne",
+    "heating_premium": "Heizkreis aus PEX-Al-PEX",
+    "row_aquaclean": "Dusch-WC AquaClean",
+    "aquaclean_request": "Vorbereitung auf Anfrage",
+    "aquaclean_included": "Vorbereitung inbegriffen"
+  },
+  "planning": {
+    "eyebrow": "Planung",
+    "title_strong": "Vor der Fertigung abklären",
+    "title_light": "Drei Punkte, die wir mit Ihnen festlegen",
+    "c1_title": "Rahmen und Anschlüsse",
+    "c1_text": "Der Projektplan hält das Rahmensystem Geberit GIS oder Duofix, die Befestigungsmasse und die Anschlusspunkte fest.",
+    "c2_title": "Prüfung und Montage",
+    "c2_text": "Die Offerte benennt die im Werk zu prüfenden Leitungskreise und die Kontrollen an den bauseitigen Verbindungen.",
+    "c3_title": "Heizung und Dusch-WC",
+    "c3_heating": "Für die Wandheizung werden Heizfläche und Auslegungsleistung vereinbart.",
+    "c3_shower": "Beim Dusch-WC werden Wasser- und Stromanschluss festgelegt."
+  },
+  "process": {
+    "eyebrow": "Ablauf",
+    "title_strong": "Vom Grundriss",
+    "title_light": "zur fertigen Wand",
+    "s1_title": "Unterlagen",
+    "s1_text": "Sie senden uns den vermassten Grundriss und die Eckdaten Ihres Projekts.",
+    "s2_title": "Offerte und Plan",
+    "s2_text": "Offerte und Plan legen Positionen, Ausstattung und Lieferumfang fest.",
+    "s3_title": "Freigabe",
+    "s3_text": "Die Fertigung beginnt, sobald Sie den Plan freigegeben haben.",
+    "s4_title": "Vorfertigung",
+    "s4_text": "Die Wand wird auf Mass gebaut, die vereinbarten Leitungskreise werden im Werk geprüft.",
+    "s5_title": "Auf der Baustelle",
+    "s5_text": "Transport, Montage, Anschlüsse und Beplankung erfolgen wie in der Offerte vereinbart."
+  },
+  "quote": {
+    "eyebrow": "Offerte",
+    "title_strong": "Unterlagen für Ihre Offerte",
+    "lede": "Senden Sie uns diese vier Angaben und geben Sie an, wer Transport, Montage, Anschlüsse und Beplankung übernimmt.",
+    "d1": "Vermasster Grundriss",
+    "d2": "Anzahl Bäder",
+    "d3": "Vorgesehene Apparate",
+    "d4": "Montagetermin",
+    "cta": "Unterlagen senden",
+    "mail_subject": "Offertanfrage — vorgefertigte Sanitärwand"
+  },
+  "about": {
+    "eyebrow": "Über uns",
+    "title_light": "Schaffhausen, Schweiz",
+    "text": "Wir fertigen massgefertigte Sanitärwände für den Innenausbau vor — von der Vorwand für ein einzelnes WC bis zur Installationswand mit Wandheizung. Jede Wand entsteht nach dem freigegebenen Plan ihres Projekts."
+  },
+  "footer": {
+    "tagline": "Vorgefertigte Sanitärwände nach Mass.",
+    "col_company": "Unternehmen",
+    "rights": "Tanlas Modul · Schaffhausen, Schweiz",
+    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 und AquaClean sind Marken ihrer jeweiligen Inhaber. Tanlas Modul ist ein unabhängiges Unternehmen."
+  },
+  "notfound": {
+    "title": "Seite nicht gefunden",
+    "text": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+    "home": "Zur Startseite"
+  }
+}

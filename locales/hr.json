@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "Tanlas Modul — Predgotovljeni sanitarni zidovi po mjeri",
+    "description": "Tanlas Modul iz Schaffhausena predgotovljava sanitarne zidove po mjeri za unutarnje uređenje. Položaji sanitarnih uređaja i priključaka određuju se u nacrtu prije proizvodnje."
+  },
+  "lang_selector": {
+    "label": "Jezik",
+    "search_placeholder": "Pretraži jezik…",
+    "no_matches": "Nema rezultata"
+  },
+  "nav": {
+    "skip": "Preskoči na sadržaj",
+    "menu": "Izbornik",
+    "close": "Zatvori",
+    "modules": "Moduli",
+    "explore": "Unutar zida",
+    "compare": "Usporedba",
+    "planning": "Planiranje",
+    "process": "Tijek",
+    "about": "O nama",
+    "contact": "Kontakt",
+    "quote": "Zatražite ponudu",
+    "top": "Natrag na vrh"
+  },
+  "hero": {
+    "place": "Schaffhausen / Švicarska",
+    "title_strong": "Predgotovljeni sanitarni zidovi",
+    "title_light": "Po mjeri za unutarnje uređenje",
+    "lede": "Položaji sanitarnih uređaja i priključaka određuju se u nacrtu prije predgotovljavanja. Na gradilištu vodoinstalater i monter suhe gradnje rade s istim ugradbenim mjerama.",
+    "cta_modules": "Pogledajte module",
+    "caption": "Primjer predzida. Oprema ovisi o projektu.",
+    "dim": "po mjeri"
+  },
+  "principle": {
+    "eyebrow": "Načelo",
+    "title_strong": "Jedan nacrt.",
+    "title_light": "Iste mjere za sve struke.",
+    "body": "Prije nego što se išta izgradi, nacrt određuje gdje dolazi svaki uređaj i svaki priključak. Zid se zatim predgotovljava točno prema tim mjerama.",
+    "p1_title": "Određeno u nacrtu",
+    "p1_text": "Položaji uređaja, mjere pričvršćenja i priključne točke dogovaraju se prije proizvodnje.",
+    "p2_title": "Izrađeno po mjeri",
+    "p2_text": "Svaki zid izrađuje se za svoj projekt. Oprema ovisi o projektu.",
+    "p3_title": "Ispitano prema dogovoru",
+    "p3_text": "Ponuda navodi cijevne krugove ispitane u radionici i provjere spojeva izvedenih na gradilištu."
+  },
+  "modules": {
+    "eyebrow": "Moduli",
+    "title_strong": "Tri linije opreme",
+    "title_light": "Od jednog WC-a do kompletne kupaonice",
+    "basic_title": "Predzid za viseći WC",
+    "basic_text": "Za preuređenja WC-a kod kojih ostatak kupaonske instalacije ostaje. Element obuhvaća ugradbeni vodokotlić, priključak vode i odvod.",
+    "complete_title": "Instalacijski zid za kupaonicu",
+    "complete_text": "Za WC, umivaonik i tuš na jednom instalacijskom zidu. Položaji armatura i odvoda usklađuju se u nacrtu.",
+    "premium_title": "Instalacijski zid sa zidnim grijanjem",
+    "premium_text": "Dopunjuje COMPLETE krugom grijanja u zidu, zvučno izoliranim odvodnim cijevima i pripremom za tuš-WC.",
+    "link": "Pogledajte opremu"
+  },
+  "explore": {
+    "eyebrow": "Unutar zida",
+    "title_strong": "Što sadrži svaka linija",
+    "title_light": "Odaberite liniju, zatim broj",
+    "frame": "Okvir",
+    "line_label": "Linija opreme"
+  },
+  "compare": {
+    "eyebrow": "Usporedba",
+    "title_strong": "Usporedba opreme",
+    "note": "Tablica prikazuje osnovnu konfiguraciju. Opseg isporuke određuju ponuda i odobreni nacrt.",
+    "col_feature": "Oprema",
+    "row_appliances": "Sanitarni uređaji",
+    "appliances_basic": "WC",
+    "appliances_full": "WC, umivaonik i tuš",
+    "row_water": "Pitka voda",
+    "water_basic": "Mepla, priključak WC-a",
+    "water_complete": "Mepla ili FlowFit",
+    "row_waste": "Otpadna voda",
+    "row_sound": "Izolacija i zaštita od buke",
+    "sound_basic": "Predvidjeti na gradilištu",
+    "sound_complete": "Standardna izolacija prema projektu",
+    "sound_premium": "Mjere zaštite od buke prema projektu",
+    "row_heating": "Zidno grijanje",
+    "heating_none": "Bez",
+    "heating_premium": "Krug grijanja od PEX-Al-PEX",
+    "row_aquaclean": "Tuš-WC AquaClean",
+    "aquaclean_request": "Priprema na upit",
+    "aquaclean_included": "Priprema uključena"
+  },
+  "planning": {
+    "eyebrow": "Planiranje",
+    "title_strong": "Razjasniti prije proizvodnje",
+    "title_light": "Tri točke koje utvrđujemo s vama",
+    "c1_title": "Okvir i priključci",
+    "c1_text": "Projektni nacrt određuje okvirni sustav Geberit GIS ili Duofix, mjere pričvršćenja i priključne točke.",
+    "c2_title": "Ispitivanje i montaža",
+    "c2_text": "Ponuda navodi cijevne krugove koji se ispituju u radionici i provjere spojeva izvedenih na gradilištu.",
+    "c3_title": "Grijanje i tuš-WC",
+    "c3_heating": "Za zidno grijanje dogovaraju se ogrjevna površina i projektna snaga.",
+    "c3_shower": "Za tuš-WC određuju se priključak vode i struje."
+  },
+  "process": {
+    "eyebrow": "Tijek",
+    "title_strong": "Od tlocrta",
+    "title_light": "do gotovog zida",
+    "s1_title": "Dokumentacija",
+    "s1_text": "Šaljete nam kotirani tlocrt i ključne podatke o projektu.",
+    "s2_title": "Ponuda i nacrt",
+    "s2_text": "Ponuda i nacrt određuju položaje, opremu i opseg isporuke.",
+    "s3_title": "Odobrenje",
+    "s3_text": "Proizvodnja počinje nakon što odobrite nacrt.",
+    "s4_title": "Predgotovljavanje",
+    "s4_text": "Zid se izrađuje po mjeri, a dogovoreni cijevni krugovi ispituju se u radionici.",
+    "s5_title": "Na gradilištu",
+    "s5_text": "Prijevoz, montaža, priključci i oblaganje izvode se kako je dogovoreno u ponudi."
+  },
+  "quote": {
+    "eyebrow": "Ponuda",
+    "title_strong": "Dokumentacija za vašu ponudu",
+    "lede": "Pošaljite nam ova četiri podatka i navedite tko preuzima prijevoz, montažu, priključke i oblaganje.",
+    "d1": "Kotirani tlocrt",
+    "d2": "Broj kupaonica",
+    "d3": "Predviđeni uređaji",
+    "d4": "Termin montaže",
+    "cta": "Pošaljite dokumentaciju",
+    "mail_subject": "Upit za ponudu — predgotovljeni sanitarni zid"
+  },
+  "about": {
+    "eyebrow": "O nama",
+    "title_light": "Schaffhausen, Švicarska",
+    "text": "Predgotovljavamo sanitarne zidove po mjeri za unutarnje uređenje — od predzida za jedan WC do instalacijskog zida sa zidnim grijanjem. Svaki zid izrađuje se prema odobrenom nacrtu svojeg projekta."
+  },
+  "footer": {
+    "tagline": "Predgotovljeni sanitarni zidovi, po mjeri.",
+    "col_company": "Tvrtka",
+    "rights": "Tanlas Modul · Schaffhausen, Švicarska",
+    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 i AquaClean zaštitni su znakovi svojih vlasnika. Tanlas Modul neovisna je tvrtka."
+  },
+  "notfound": {
+    "title": "Stranica nije pronađena",
+    "text": "Stranica koju tražite ne postoji ili je premještena.",
+    "home": "Natrag na početnu stranicu"
+  }
+}

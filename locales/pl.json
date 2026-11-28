@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "Tanlas Modul — Prefabrykowane ściany sanitarne na wymiar",
+    "description": "Tanlas Modul z Szafuzy prefabrykuje ściany sanitarne na wymiar do wykończenia wnętrz. Położenie urządzeń i przyłączy ustala się na planie przed produkcją."
+  },
+  "lang_selector": {
+    "label": "Język",
+    "search_placeholder": "Szukaj języka…",
+    "no_matches": "Brak wyników"
+  },
+  "nav": {
+    "skip": "Przejdź do treści",
+    "menu": "Menu",
+    "close": "Zamknij",
+    "modules": "Moduły",
+    "explore": "Wnętrze ściany",
+    "compare": "Porównanie",
+    "planning": "Planowanie",
+    "process": "Przebieg",
+    "about": "O nas",
+    "contact": "Kontakt",
+    "quote": "Zapytaj o ofertę",
+    "top": "Do góry"
+  },
+  "hero": {
+    "place": "Szafuza / Szwajcaria",
+    "title_strong": "Prefabrykowane ściany sanitarne",
+    "title_light": "Na wymiar do wykończenia wnętrz",
+    "lede": "Położenie urządzeń sanitarnych i przyłączy ustala się na planie przed prefabrykacją. Na budowie instalator sanitarny i monter suchej zabudowy pracują na tych samych wymiarach montażowych.",
+    "cta_modules": "Poznaj moduły",
+    "caption": "Przykład ściany. Wyposażenie zależy od projektu.",
+    "dim": "na wymiar"
+  },
+  "principle": {
+    "eyebrow": "Zasada",
+    "title_strong": "Jeden plan.",
+    "title_light": "Te same wymiary dla każdej branży.",
+    "body": "Zanim cokolwiek powstanie, plan ustala, gdzie znajdzie się każde urządzenie i każde przyłącze. Następnie ściana jest prefabrykowana dokładnie na te wymiary.",
+    "p1_title": "Ustalone na planie",
+    "p1_text": "Położenie urządzeń, wymiary mocowania i punkty przyłączeniowe uzgadnia się przed produkcją.",
+    "p2_title": "Wykonana na wymiar",
+    "p2_text": "Każda ściana powstaje dla swojego projektu. Wyposażenie zależy od projektu.",
+    "p3_title": "Sprawdzona zgodnie z ustaleniami",
+    "p3_text": "Oferta wskazuje obiegi rurowe sprawdzane w warsztacie oraz kontrole połączeń wykonywanych na budowie."
+  },
+  "modules": {
+    "eyebrow": "Moduły",
+    "title_strong": "Trzy linie wyposażenia",
+    "title_light": "Od pojedynczego WC po kompletną łazienkę",
+    "basic_title": "Ściana do WC wiszącego",
+    "basic_text": "Do przebudowy WC, gdy pozostała instalacja łazienki zostaje bez zmian. Element obejmuje spłuczkę podtynkową, przyłącze wody i odpływ.",
+    "complete_title": "Ściana instalacyjna do łazienki",
+    "complete_text": "Do WC, umywalki i prysznica na jednej ścianie instalacyjnej. Położenie armatury i odpływów uzgadnia się na planie.",
+    "premium_title": "Ściana instalacyjna z ogrzewaniem ściennym",
+    "premium_text": "Uzupełnia COMPLETE o obieg grzewczy w ścianie, wyciszone rury kanalizacyjne i przygotowanie pod toaletę myjącą.",
+    "link": "Zobacz wyposażenie"
+  },
+  "explore": {
+    "eyebrow": "Wnętrze ściany",
+    "title_strong": "Co zawiera każda linia",
+    "title_light": "Wybierz linię, potem numer",
+    "frame": "Rama",
+    "line_label": "Linia wyposażenia"
+  },
+  "compare": {
+    "eyebrow": "Porównanie",
+    "title_strong": "Porównanie wyposażenia",
+    "note": "Tabela pokazuje konfigurację podstawową. Zakres dostawy określają oferta i zatwierdzony plan.",
+    "col_feature": "Wyposażenie",
+    "row_appliances": "Urządzenia sanitarne",
+    "appliances_basic": "WC",
+    "appliances_full": "WC, umywalka i prysznic",
+    "row_water": "Woda pitna",
+    "water_basic": "Mepla, przyłącze WC",
+    "water_complete": "Mepla lub FlowFit",
+    "row_waste": "Kanalizacja",
+    "row_sound": "Izolacja i ochrona akustyczna",
+    "sound_basic": "Do wykonania na budowie",
+    "sound_complete": "Izolacja standardowa zgodnie z projektem",
+    "sound_premium": "Środki ochrony akustycznej zgodnie z projektem",
+    "row_heating": "Ogrzewanie ścienne",
+    "heating_none": "Brak",
+    "heating_premium": "Obieg grzewczy z PEX-Al-PEX",
+    "row_aquaclean": "Toaleta myjąca AquaClean",
+    "aquaclean_request": "Przygotowanie na życzenie",
+    "aquaclean_included": "Przygotowanie w zestawie"
+  },
+  "planning": {
+    "eyebrow": "Planowanie",
+    "title_strong": "Do ustalenia przed produkcją",
+    "title_light": "Trzy kwestie, które ustalamy z Państwem",
+    "c1_title": "Rama i przyłącza",
+    "c1_text": "Plan projektu określa system ram Geberit GIS lub Duofix, wymiary mocowania i punkty przyłączeniowe.",
+    "c2_title": "Próby i montaż",
+    "c2_text": "Oferta wskazuje obiegi rurowe sprawdzane w warsztacie oraz kontrole połączeń wykonywanych na budowie.",
+    "c3_title": "Ogrzewanie i toaleta myjąca",
+    "c3_heating": "Dla ogrzewania ściennego uzgadnia się powierzchnię grzewczą i moc projektową.",
+    "c3_shower": "Dla toalety myjącej określa się przyłącze wody i prądu."
+  },
+  "process": {
+    "eyebrow": "Przebieg",
+    "title_strong": "Od rzutu",
+    "title_light": "do gotowej ściany",
+    "s1_title": "Dokumenty",
+    "s1_text": "Przesyłają nam Państwo zwymiarowany rzut i najważniejsze dane projektu.",
+    "s2_title": "Oferta i plan",
+    "s2_text": "Oferta i plan określają położenia, wyposażenie i zakres dostawy.",
+    "s3_title": "Zatwierdzenie",
+    "s3_text": "Produkcja rozpoczyna się po zatwierdzeniu planu przez Państwa.",
+    "s4_title": "Prefabrykacja",
+    "s4_text": "Ściana powstaje na wymiar, a uzgodnione obiegi rurowe są sprawdzane w warsztacie.",
+    "s5_title": "Na budowie",
+    "s5_text": "Transport, montaż, przyłącza i poszycie realizowane są zgodnie z ustaleniami oferty."
+  },
+  "quote": {
+    "eyebrow": "Oferta",
+    "title_strong": "Dokumenty do oferty",
+    "lede": "Prosimy o przesłanie tych czterech informacji i wskazanie, kto zajmie się transportem, montażem, przyłączami i poszyciem.",
+    "d1": "Zwymiarowany rzut",
+    "d2": "Liczba łazienek",
+    "d3": "Planowane urządzenia",
+    "d4": "Termin montażu",
+    "cta": "Wyślij dokumenty",
+    "mail_subject": "Zapytanie ofertowe — prefabrykowana ściana sanitarna"
+  },
+  "about": {
+    "eyebrow": "O nas",
+    "title_light": "Szafuza, Szwajcaria",
+    "text": "Prefabrykujemy ściany sanitarne na wymiar do wykończenia wnętrz — od ściany do pojedynczego WC po ścianę instalacyjną z ogrzewaniem ściennym. Każda ściana powstaje według zatwierdzonego planu swojego projektu."
+  },
+  "footer": {
+    "tagline": "Prefabrykowane ściany sanitarne, na wymiar.",
+    "col_company": "Firma",
+    "rights": "Tanlas Modul · Szafuza, Szwajcaria",
+    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 i AquaClean są znakami towarowymi ich właścicieli. Tanlas Modul jest niezależną firmą."
+  },
+  "notfound": {
+    "title": "Nie znaleziono strony",
+    "text": "Strona, której szukasz, nie istnieje lub została przeniesiona.",
+    "home": "Wróć na stronę główną"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "Tanlas Modul — Előregyártott szaniterfalak méretre",
+    "description": "A schaffhauseni Tanlas Modul méretre gyártott szaniterfalakat készít belsőépítészeti munkákhoz. A szaniterek és a csatlakozások helyét a gyártás előtt a terv rögzíti."
+  },
+  "lang_selector": {
+    "label": "Nyelv",
+    "search_placeholder": "Nyelv keresése…",
+    "no_matches": "Nincs találat"
+  },
+  "nav": {
+    "skip": "Ugrás a tartalomra",
+    "menu": "Menü",
+    "close": "Bezárás",
+    "modules": "Modulok",
+    "explore": "A fal belseje",
+    "compare": "Összehasonlítás",
+    "planning": "Tervezés",
+    "process": "Folyamat",
+    "about": "Rólunk",
+    "contact": "Kapcsolat",
+    "quote": "Ajánlatkérés",
+    "top": "Vissza a tetejére"
+  },
+  "hero": {
+    "place": "Schaffhausen / Svájc",
+    "title_strong": "Előregyártott szaniterfalak",
+    "title_light": "Méretre készítve a belsőépítéshez",
+    "lede": "A szaniterek és a csatlakozások helyét az előregyártás előtt a terv rögzíti. A helyszínen a vízszerelő és a szárazépítő ugyanazokkal a beépítési méretekkel dolgozik.",
+    "cta_modules": "Modulok megtekintése",
+    "caption": "Példa egy előtétfalra. A felszereltség a projekttől függ.",
+    "dim": "méretre"
+  },
+  "principle": {
+    "eyebrow": "Az elv",
+    "title_strong": "Egy terv.",
+    "title_light": "Ugyanazok a méretek minden szakmának.",
+    "body": "Mielőtt bármi megépülne, a terv rögzíti, hová kerül minden szaniter és minden csatlakozás. A fal ezután pontosan ezekre a méretekre készül el.",
+    "p1_title": "A tervben rögzítve",
+    "p1_text": "A szaniterek helyét, a rögzítési méreteket és a csatlakozási pontokat a gyártás előtt egyeztetjük.",
+    "p2_title": "Méretre gyártva",
+    "p2_text": "Minden fal a saját projektjéhez készül. A felszereltség a projekttől függ.",
+    "p3_title": "A megállapodás szerint ellenőrizve",
+    "p3_text": "Az ajánlat megnevezi a műhelyben ellenőrzött csőköröket és a helyszíni kötések ellenőrzéseit."
+  },
+  "modules": {
+    "eyebrow": "Modulok",
+    "title_strong": "Három felszereltségi szint",
+    "title_light": "Az egyetlen WC-től a teljes fürdőszobáig",
+    "basic_title": "Előtétfal fali WC-hez",
+    "basic_text": "WC-átalakításokhoz, amikor a fürdőszoba többi szerelvénye megmarad. Az elem tartalmazza a falba építhető öblítőtartályt, a vízcsatlakozást és a lefolyót.",
+    "complete_title": "Szerelőfal a fürdőszobához",
+    "complete_text": "WC, mosdó és zuhany egyetlen szerelőfalon. A csaptelepek és a lefolyók helyét a tervben egyeztetjük.",
+    "premium_title": "Szerelőfal falfűtéssel",
+    "premium_text": "A COMPLETE szintet falba épített fűtőkörrel, hangszigetelt lefolyócsövekkel és a bidéfunkciós WC előkészítésével egészíti ki.",
+    "link": "Felszereltség megtekintése"
+  },
+  "explore": {
+    "eyebrow": "A fal belseje",
+    "title_strong": "Mit tartalmaznak az egyes szintek",
+    "title_light": "Válasszon szintet, majd egy számot",
+    "frame": "Váz",
+    "line_label": "Felszereltségi szint"
+  },
+  "compare": {
+    "eyebrow": "Összehasonlítás",
+    "title_strong": "A felszereltség összehasonlítása",
+    "note": "A táblázat az alapkonfigurációt mutatja. A szállítási terjedelmet az ajánlat és a jóváhagyott terv határozza meg.",
+    "col_feature": "Felszereltség",
+    "row_appliances": "Szaniterek",
+    "appliances_basic": "WC",
+    "appliances_full": "WC, mosdó és zuhany",
+    "row_water": "Ivóvíz",
+    "water_basic": "Mepla, WC-csatlakozás",
+    "water_complete": "Mepla vagy FlowFit",
+    "row_waste": "Szennyvíz",
+    "row_sound": "Szigetelés és hangvédelem",
+    "sound_basic": "A helyszínen biztosítandó",
+    "sound_complete": "Standard szigetelés a projekt szerint",
+    "sound_premium": "Hangvédelmi intézkedések a projekt szerint",
+    "row_heating": "Falfűtés",
+    "heating_none": "Nincs",
+    "heating_premium": "Fűtőkör PEX-Al-PEX csőből",
+    "row_aquaclean": "AquaClean bidéfunkciós WC",
+    "aquaclean_request": "Előkészítés kérésre",
+    "aquaclean_included": "Előkészítéssel együtt"
+  },
+  "planning": {
+    "eyebrow": "Tervezés",
+    "title_strong": "Gyártás előtt tisztázandó",
+    "title_light": "Három pont, amelyet Önnel együtt rögzítünk",
+    "c1_title": "Váz és csatlakozások",
+    "c1_text": "A projektterv rögzíti a Geberit GIS vagy Duofix vázrendszert, a rögzítési méreteket és a csatlakozási pontokat.",
+    "c2_title": "Ellenőrzés és szerelés",
+    "c2_text": "Az ajánlat megnevezi a műhelyben ellenőrizendő csőköröket és a helyszíni kötések ellenőrzéseit.",
+    "c3_title": "Fűtés és bidéfunkciós WC",
+    "c3_heating": "A falfűtésnél a fűtőfelületről és a méretezési teljesítményről állapodunk meg.",
+    "c3_shower": "A bidéfunkciós WC-nél a víz- és az elektromos csatlakozást rögzítjük."
+  },
+  "process": {
+    "eyebrow": "Folyamat",
+    "title_strong": "Az alaprajztól",
+    "title_light": "a kész falig",
+    "s1_title": "Dokumentumok",
+    "s1_text": "Elküldi nekünk a méretezett alaprajzot és a projekt főbb adatait.",
+    "s2_title": "Ajánlat és terv",
+    "s2_text": "Az ajánlat és a terv rögzíti a helyeket, a felszereltséget és a szállítási terjedelmet.",
+    "s3_title": "Jóváhagyás",
+    "s3_text": "A gyártás akkor indul, amikor Ön jóváhagyta a tervet.",
+    "s4_title": "Előregyártás",
+    "s4_text": "A fal méretre készül, a megbeszélt csőköröket pedig a műhelyben ellenőrizzük.",
+    "s5_title": "A helyszínen",
+    "s5_text": "A szállítás, a szerelés, a csatlakozások és a burkolás az ajánlatban megbeszéltek szerint történik."
+  },
+  "quote": {
+    "eyebrow": "Ajánlat",
+    "title_strong": "Dokumentumok az ajánlathoz",
+    "lede": "Küldje el nekünk ezt a négy adatot, és jelezze, ki vállalja a szállítást, a szerelést, a csatlakozásokat és a burkolást.",
+    "d1": "Méretezett alaprajz",
+    "d2": "Fürdőszobák száma",
+    "d3": "Tervezett szaniterek",
+    "d4": "A szerelés időpontja",
+    "cta": "Dokumentumok küldése",
+    "mail_subject": "Ajánlatkérés — előregyártott szaniterfal"
+  },
+  "about": {
+    "eyebrow": "Rólunk",
+    "title_light": "Schaffhausen, Svájc",
+    "text": "Méretre gyártott szaniterfalakat készítünk belsőépítészeti munkákhoz — az egyetlen WC-hez való előtétfaltól a falfűtéses szerelőfalig. Minden fal a saját projektjének jóváhagyott terve szerint épül."
+  },
+  "footer": {
+    "tagline": "Előregyártott szaniterfalak, méretre.",
+    "col_company": "Cég",
+    "rights": "Tanlas Modul · Schaffhausen, Svájc",
+    "trademarks": "A Geberit, a GIS, a Duofix, a Mepla, a FlowFit, a Silent-db20 és az AquaClean a megfelelő tulajdonosok védjegyei. A Tanlas Modul független vállalkozás."
+  },
+  "notfound": {
+    "title": "Az oldal nem található",
+    "text": "A keresett oldal nem létezik vagy áthelyezték.",
+    "home": "Vissza a kezdőlapra"
+  }
+}

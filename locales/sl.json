@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "Tanlas Modul — Predizdelane sanitarne stene po meri",
+    "description": "Tanlas Modul iz Schaffhausna predizdeluje sanitarne stene po meri za notranjo ureditev. Položaji sanitarnih elementov in priključkov se določijo v načrtu pred proizvodnjo."
+  },
+  "lang_selector": {
+    "label": "Jezik",
+    "search_placeholder": "Poišči jezik…",
+    "no_matches": "Ni zadetkov"
+  },
+  "nav": {
+    "skip": "Preskoči na vsebino",
+    "menu": "Meni",
+    "close": "Zapri",
+    "modules": "Moduli",
+    "explore": "V steni",
+    "compare": "Primerjava",
+    "planning": "Načrtovanje",
+    "process": "Potek",
+    "about": "O nas",
+    "contact": "Kontakt",
+    "quote": "Zahtevajte ponudbo",
+    "top": "Nazaj na vrh"
+  },
+  "hero": {
+    "place": "Schaffhausen / Švica",
+    "title_strong": "Predizdelane sanitarne stene",
+    "title_light": "Po meri za notranjo ureditev",
+    "lede": "Položaji sanitarnih elementov in priključkov se določijo v načrtu pred predizdelavo. Na gradbišču vodovodni inštalater in monter suhomontažne gradnje delata z istimi vgradnimi merami.",
+    "cta_modules": "Oglejte si module",
+    "caption": "Primer predstene. Oprema je odvisna od projekta.",
+    "dim": "po meri"
+  },
+  "principle": {
+    "eyebrow": "Načelo",
+    "title_strong": "En načrt.",
+    "title_light": "Iste mere za vse stroke.",
+    "body": "Preden se karkoli zgradi, načrt določi, kje bo vsak sanitarni element in vsak priključek. Stena se nato predizdela natančno po teh merah.",
+    "p1_title": "Določeno v načrtu",
+    "p1_text": "Položaji sanitarnih elementov, mere pritrditve in priključne točke se uskladijo pred proizvodnjo.",
+    "p2_title": "Izdelano po meri",
+    "p2_text": "Vsaka stena je narejena za svoj projekt. Oprema je odvisna od projekta.",
+    "p3_title": "Preizkušeno po dogovoru",
+    "p3_text": "Ponudba navaja cevne kroge, preizkušene v delavnici, in preglede spojev, izvedenih na gradbišču."
+  },
+  "modules": {
+    "eyebrow": "Moduli",
+    "title_strong": "Tri linije opreme",
+    "title_light": "Od enega stranišča do celotne kopalnice",
+    "basic_title": "Predstena za viseče stranišče",
+    "basic_text": "Za prenove stranišča, pri katerih preostala kopalniška inštalacija ostane. Element obsega podometni splakovalnik, priključek vode in odtok.",
+    "complete_title": "Inštalacijska stena za kopalnico",
+    "complete_text": "Za stranišče, umivalnik in prho na eni inštalacijski steni. Položaji armatur in odtokov se uskladijo v načrtu.",
+    "premium_title": "Inštalacijska stena s stenskim ogrevanjem",
+    "premium_text": "Liniji COMPLETE doda ogrevalni krog v steni, zvočno izolirane odtočne cevi in pripravo za stranišče s prho.",
+    "link": "Oglejte si opremo"
+  },
+  "explore": {
+    "eyebrow": "V steni",
+    "title_strong": "Kaj vsebuje posamezna linija",
+    "title_light": "Izberite linijo, nato številko",
+    "frame": "Okvir",
+    "line_label": "Linija opreme"
+  },
+  "compare": {
+    "eyebrow": "Primerjava",
+    "title_strong": "Primerjava opreme",
+    "note": "Tabela prikazuje osnovno konfiguracijo. Obseg dobave določata ponudba in potrjeni načrt.",
+    "col_feature": "Oprema",
+    "row_appliances": "Sanitarni elementi",
+    "appliances_basic": "Stranišče",
+    "appliances_full": "Stranišče, umivalnik in prha",
+    "row_water": "Pitna voda",
+    "water_basic": "Mepla, priključek stranišča",
+    "water_complete": "Mepla ali FlowFit",
+    "row_waste": "Odpadna voda",
+    "row_sound": "Izolacija in zvočna zaščita",
+    "sound_basic": "Predvideti na gradbišču",
+    "sound_complete": "Standardna izolacija po projektu",
+    "sound_premium": "Ukrepi zvočne zaščite po projektu",
+    "row_heating": "Stensko ogrevanje",
+    "heating_none": "Brez",
+    "heating_premium": "Ogrevalni krog iz PEX-Al-PEX",
+    "row_aquaclean": "Stranišče s prho AquaClean",
+    "aquaclean_request": "Priprava po naročilu",
+    "aquaclean_included": "Priprava vključena"
+  },
+  "planning": {
+    "eyebrow": "Načrtovanje",
+    "title_strong": "Razjasniti pred proizvodnjo",
+    "title_light": "Tri točke, ki jih določimo z vami",
+    "c1_title": "Okvir in priključki",
+    "c1_text": "Projektni načrt določa okvirni sistem Geberit GIS ali Duofix, mere pritrditve in priključne točke.",
+    "c2_title": "Preizkusi in montaža",
+    "c2_text": "Ponudba navaja cevne kroge, ki se preizkusijo v delavnici, in preglede spojev, izvedenih na gradbišču.",
+    "c3_title": "Ogrevanje in stranišče s prho",
+    "c3_heating": "Za stensko ogrevanje se dogovorita ogrevalna površina in projektna moč.",
+    "c3_shower": "Za stranišče s prho se določita priključka za vodo in elektriko."
+  },
+  "process": {
+    "eyebrow": "Potek",
+    "title_strong": "Od tlorisa",
+    "title_light": "do končane stene",
+    "s1_title": "Dokumentacija",
+    "s1_text": "Pošljete nam kotiran tloris in ključne podatke o projektu.",
+    "s2_title": "Ponudba in načrt",
+    "s2_text": "Ponudba in načrt določata položaje, opremo in obseg dobave.",
+    "s3_title": "Potrditev",
+    "s3_text": "Proizvodnja se začne, ko potrdite načrt.",
+    "s4_title": "Predizdelava",
+    "s4_text": "Stena se izdela po meri, dogovorjeni cevni krogi pa se preizkusijo v delavnici.",
+    "s5_title": "Na gradbišču",
+    "s5_text": "Prevoz, montaža, priključki in obloga se izvedejo, kot je dogovorjeno v ponudbi."
+  },
+  "quote": {
+    "eyebrow": "Ponudba",
+    "title_strong": "Dokumentacija za vašo ponudbo",
+    "lede": "Pošljite nam te štiri podatke in navedite, kdo prevzame prevoz, montažo, priključke in oblogo.",
+    "d1": "Kotiran tloris",
+    "d2": "Število kopalnic",
+    "d3": "Predvideni sanitarni elementi",
+    "d4": "Datum montaže",
+    "cta": "Pošljite dokumentacijo",
+    "mail_subject": "Povpraševanje — predizdelana sanitarna stena"
+  },
+  "about": {
+    "eyebrow": "O nas",
+    "title_light": "Schaffhausen, Švica",
+    "text": "Predizdelujemo sanitarne stene po meri za notranjo ureditev — od predstene za eno stranišče do inštalacijske stene s stenskim ogrevanjem. Vsaka stena je izdelana po potrjenem načrtu svojega projekta."
+  },
+  "footer": {
+    "tagline": "Predizdelane sanitarne stene, po meri.",
+    "col_company": "Podjetje",
+    "rights": "Tanlas Modul · Schaffhausen, Švica",
+    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 in AquaClean so blagovne znamke svojih lastnikov. Tanlas Modul je neodvisno podjetje."
+  },
+  "notfound": {
+    "title": "Strani ni mogoče najti",
+    "text": "Stran, ki jo iščete, ne obstaja ali je bila premaknjena.",
+    "home": "Nazaj na domačo stran"
+  }
+}

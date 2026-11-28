@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "Tanlas Modul — Eeltoodetud sanitaarseinad mõõtude järgi",
+    "description": "Schaffhausenis asuv Tanlas Modul valmistab mõõtude järgi eeltoodetud sanitaarseinu siseviimistluseks. Sanitaarseadmete ja ühenduste asukohad määratakse plaanis enne tootmist."
+  },
+  "lang_selector": {
+    "label": "Keel",
+    "search_placeholder": "Otsi keelt…",
+    "no_matches": "Tulemusi ei leitud"
+  },
+  "nav": {
+    "skip": "Liigu sisu juurde",
+    "menu": "Menüü",
+    "close": "Sulge",
+    "modules": "Moodulid",
+    "explore": "Seina sees",
+    "compare": "Võrdlus",
+    "planning": "Planeerimine",
+    "process": "Protsess",
+    "about": "Meist",
+    "contact": "Kontakt",
+    "quote": "Küsi pakkumist",
+    "top": "Tagasi üles"
+  },
+  "hero": {
+    "place": "Schaffhausen / Šveits",
+    "title_strong": "Eeltoodetud sanitaarseinad",
+    "title_light": "Mõõtude järgi siseviimistluseks",
+    "lede": "Sanitaarseadmete ja ühenduste asukohad määratakse plaanis enne eeltootmist. Ehitusplatsil töötavad torulukksepp ja kuivehitaja samade paigaldusmõõtudega.",
+    "cta_modules": "Tutvu moodulitega",
+    "caption": "Näide eesseinast. Varustus sõltub projektist.",
+    "dim": "mõõtude järgi"
+  },
+  "principle": {
+    "eyebrow": "Põhimõte",
+    "title_strong": "Üks plaan.",
+    "title_light": "Samad mõõdud kõigile töövõtjatele.",
+    "body": "Enne kui midagi ehitatakse, määrab plaan, kuhu tuleb iga seade ja iga ühendus. Seejärel valmistatakse sein täpselt nende mõõtude järgi.",
+    "p1_title": "Määratud plaanis",
+    "p1_text": "Seadmete asukohad, kinnitusmõõdud ja ühenduspunktid lepitakse kokku enne tootmist.",
+    "p2_title": "Ehitatud mõõtude järgi",
+    "p2_text": "Iga sein tehakse oma projekti jaoks. Varustus sõltub projektist.",
+    "p3_title": "Katsetatud kokkulepitult",
+    "p3_text": "Pakkumises on nimetatud töökojas katsetatavad toruringid ja ehitusplatsil tehtavate ühenduste kontrollid."
+  },
+  "modules": {
+    "eyebrow": "Moodulid",
+    "title_strong": "Kolm varustustaset",
+    "title_light": "Ühest WC-st terve vannitoani",
+    "basic_title": "Eessein seina-WC jaoks",
+    "basic_text": "WC ümberehituseks, kui ülejäänud vannitoa paigaldis jääb alles. Element sisaldab peitpaigaldusega loputuskasti, veeühendust ja äravoolu.",
+    "complete_title": "Paigaldussein vannituppa",
+    "complete_text": "WC, valamu ja duši jaoks ühel paigaldusseinal. Segistite ja äravoolude asukohad kooskõlastatakse plaanis.",
+    "premium_title": "Paigaldussein seinaküttega",
+    "premium_text": "Lisab COMPLETE-tasemele seinas oleva kütteringi, mürasummutusega kanalisatsioonitorud ja ettevalmistuse dušš-WC jaoks.",
+    "link": "Vaata varustust"
+  },
+  "explore": {
+    "eyebrow": "Seina sees",
+    "title_strong": "Mida iga tase sisaldab",
+    "title_light": "Vali tase, seejärel number",
+    "frame": "Raam",
+    "line_label": "Varustustase"
+  },
+  "compare": {
+    "eyebrow": "Võrdlus",
+    "title_strong": "Varustuse võrdlus",
+    "note": "Tabel näitab põhikonfiguratsiooni. Tarne ulatuse määravad pakkumine ja kinnitatud plaan.",
+    "col_feature": "Varustus",
+    "row_appliances": "Sanitaarseadmed",
+    "appliances_basic": "WC",
+    "appliances_full": "WC, valamu ja dušš",
+    "row_water": "Joogivesi",
+    "water_basic": "Mepla, WC-ühendus",
+    "water_complete": "Mepla või FlowFit",
+    "row_waste": "Kanalisatsioon",
+    "row_sound": "Isolatsioon ja mürakaitse",
+    "sound_basic": "Tagatakse ehitusplatsil",
+    "sound_complete": "Standardisolatsioon vastavalt projektile",
+    "sound_premium": "Mürakaitsemeetmed vastavalt projektile",
+    "row_heating": "Seinaküte",
+    "heating_none": "Puudub",
+    "heating_premium": "Küttering PEX-Al-PEX-torust",
+    "row_aquaclean": "Dušš-WC AquaClean",
+    "aquaclean_request": "Ettevalmistus soovi korral",
+    "aquaclean_included": "Ettevalmistus sisaldub"
+  },
+  "planning": {
+    "eyebrow": "Planeerimine",
+    "title_strong": "Enne tootmist täpsustada",
+    "title_light": "Kolm punkti, mille lepime teiega kokku",
+    "c1_title": "Raam ja ühendused",
+    "c1_text": "Projektiplaan määrab raamisüsteemi Geberit GIS või Duofix, kinnitusmõõdud ja ühenduspunktid.",
+    "c2_title": "Katsetamine ja paigaldus",
+    "c2_text": "Pakkumises on nimetatud töökojas katsetatavad toruringid ja ehitusplatsil tehtavate ühenduste kontrollid.",
+    "c3_title": "Küte ja dušš-WC",
+    "c3_heating": "Seinakütte puhul lepitakse kokku küttepind ja arvutuslik võimsus.",
+    "c3_shower": "Dušš-WC puhul määratakse vee- ja elektriühendus."
+  },
+  "process": {
+    "eyebrow": "Protsess",
+    "title_strong": "Põhiplaanist",
+    "title_light": "valmis seinani",
+    "s1_title": "Dokumendid",
+    "s1_text": "Saadate meile mõõtudega põhiplaani ja projekti põhiandmed.",
+    "s2_title": "Pakkumine ja plaan",
+    "s2_text": "Pakkumine ja plaan määravad asukohad, varustuse ja tarne ulatuse.",
+    "s3_title": "Kinnitamine",
+    "s3_text": "Tootmine algab siis, kui olete plaani kinnitanud.",
+    "s4_title": "Eeltootmine",
+    "s4_text": "Sein ehitatakse mõõtude järgi ja kokkulepitud toruringid katsetatakse töökojas.",
+    "s5_title": "Ehitusplatsil",
+    "s5_text": "Transport, paigaldus, ühendused ja plaatimine tehakse nii, nagu pakkumises kokku lepitud."
+  },
+  "quote": {
+    "eyebrow": "Pakkumine",
+    "title_strong": "Dokumendid pakkumise jaoks",
+    "lede": "Saatke meile need neli andmet ja öelge, kes võtab enda peale transpordi, paigalduse, ühendused ja plaatimise.",
+    "d1": "Mõõtudega põhiplaan",
+    "d2": "Vannitubade arv",
+    "d3": "Kavandatud seadmed",
+    "d4": "Paigalduse kuupäev",
+    "cta": "Saada dokumendid",
+    "mail_subject": "Pakkumise päring — eeltoodetud sanitaarsein"
+  },
+  "about": {
+    "eyebrow": "Meist",
+    "title_light": "Schaffhausen, Šveits",
+    "text": "Valmistame mõõtude järgi eeltoodetud sanitaarseinu siseviimistluseks — ühe WC eesseinast seinaküttega paigaldusseinani. Iga sein ehitatakse oma projekti kinnitatud plaani järgi."
+  },
+  "footer": {
+    "tagline": "Eeltoodetud sanitaarseinad mõõtude järgi.",
+    "col_company": "Ettevõte",
+    "rights": "Tanlas Modul · Schaffhausen, Šveits",
+    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 ja AquaClean on nende omanike kaubamärgid. Tanlas Modul on sõltumatu ettevõte."
+  },
+  "notfound": {
+    "title": "Lehte ei leitud",
+    "text": "Otsitavat lehte ei ole olemas või see on teisaldatud.",
+    "home": "Tagasi avalehele"
+  }
+}

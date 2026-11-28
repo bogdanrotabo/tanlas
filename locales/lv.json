@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "Tanlas Modul — Rūpnieciski izgatavotas sanitārās sienas pēc izmēra",
+    "description": "Tanlas Modul Šafhauzenē izgatavo pēc izmēra sanitārās sienas iekšdarbiem. Sanitāro ierīču un pieslēgumu vietas tiek noteiktas plānā pirms ražošanas."
+  },
+  "lang_selector": {
+    "label": "Valoda",
+    "search_placeholder": "Meklēt valodu…",
+    "no_matches": "Nav rezultātu"
+  },
+  "nav": {
+    "skip": "Pāriet uz saturu",
+    "menu": "Izvēlne",
+    "close": "Aizvērt",
+    "modules": "Moduļi",
+    "explore": "Sienas iekšpusē",
+    "compare": "Salīdzinājums",
+    "planning": "Plānošana",
+    "process": "Norise",
+    "about": "Par mums",
+    "contact": "Kontakti",
+    "quote": "Pieprasīt piedāvājumu",
+    "top": "Uz augšu"
+  },
+  "hero": {
+    "place": "Šafhauzene / Šveice",
+    "title_strong": "Rūpnieciski izgatavotas sanitārās sienas",
+    "title_light": "Pēc izmēra iekšdarbiem",
+    "lede": "Sanitāro ierīču un pieslēgumu vietas tiek noteiktas plānā pirms izgatavošanas. Būvobjektā santehniķis un sausās būves montētājs strādā ar vieniem un tiem pašiem montāžas izmēriem.",
+    "cta_modules": "Iepazīt moduļus",
+    "caption": "Sienas piemērs. Aprīkojums ir atkarīgs no projekta.",
+    "dim": "pēc izmēra"
+  },
+  "principle": {
+    "eyebrow": "Princips",
+    "title_strong": "Viens plāns.",
+    "title_light": "Vieni un tie paši izmēri visiem amatiem.",
+    "body": "Pirms kaut kas tiek būvēts, plāns nosaka, kur atradīsies katra ierīce un katrs pieslēgums. Pēc tam siena tiek izgatavota precīzi pēc šiem izmēriem.",
+    "p1_title": "Noteikts plānā",
+    "p1_text": "Ierīču vietas, stiprinājuma izmēri un pieslēguma punkti tiek saskaņoti pirms ražošanas.",
+    "p2_title": "Izgatavota pēc izmēra",
+    "p2_text": "Katra siena tiek izgatavota savam projektam. Aprīkojums ir atkarīgs no projekta.",
+    "p3_title": "Pārbaudīta, kā norunāts",
+    "p3_text": "Piedāvājumā ir norādīti darbnīcā pārbaudāmie cauruļvadu loki un būvobjektā veikto savienojumu pārbaudes."
+  },
+  "modules": {
+    "eyebrow": "Moduļi",
+    "title_strong": "Trīs aprīkojuma līnijas",
+    "title_light": "No viena tualetes poda līdz pilnai vannas istabai",
+    "basic_title": "Siena piekaramajam tualetes podam",
+    "basic_text": "Tualetes pārbūvei, kad pārējā vannas istabas instalācija paliek. Elements ietver iebūvējamo skalojamo kasti, ūdens pieslēgumu un noteku.",
+    "complete_title": "Instalācijas siena vannas istabai",
+    "complete_text": "Tualetes podam, izlietnei un dušai uz vienas instalācijas sienas. Armatūras un noteku vietas tiek saskaņotas plānā.",
+    "premium_title": "Instalācijas siena ar sienas apkuri",
+    "premium_text": "Papildina COMPLETE ar apkures loku sienā, skaņu slāpējošām kanalizācijas caurulēm un sagatavošanu tualetes podam ar bidē funkciju.",
+    "link": "Skatīt aprīkojumu"
+  },
+  "explore": {
+    "eyebrow": "Sienas iekšpusē",
+    "title_strong": "Ko satur katra līnija",
+    "title_light": "Izvēlieties līniju, pēc tam numuru",
+    "frame": "Rāmis",
+    "line_label": "Aprīkojuma līnija"
+  },
+  "compare": {
+    "eyebrow": "Salīdzinājums",
+    "title_strong": "Aprīkojuma salīdzinājums",
+    "note": "Tabulā parādīta pamatkonfigurācija. Piegādes apjomu nosaka piedāvājums un apstiprinātais plāns.",
+    "col_feature": "Aprīkojums",
+    "row_appliances": "Sanitārās ierīces",
+    "appliances_basic": "Tualetes pods",
+    "appliances_full": "Tualetes pods, izlietne un duša",
+    "row_water": "Dzeramais ūdens",
+    "water_basic": "Mepla, tualetes poda pieslēgums",
+    "water_complete": "Mepla vai FlowFit",
+    "row_waste": "Kanalizācija",
+    "row_sound": "Izolācija un skaņas aizsardzība",
+    "sound_basic": "Jānodrošina būvobjektā",
+    "sound_complete": "Standarta izolācija atbilstoši projektam",
+    "sound_premium": "Skaņas aizsardzības pasākumi atbilstoši projektam",
+    "row_heating": "Sienas apkure",
+    "heating_none": "Nav",
+    "heating_premium": "Apkures loks no PEX-Al-PEX",
+    "row_aquaclean": "Tualetes pods ar bidē funkciju AquaClean",
+    "aquaclean_request": "Sagatavošana pēc pieprasījuma",
+    "aquaclean_included": "Sagatavošana iekļauta"
+  },
+  "planning": {
+    "eyebrow": "Plānošana",
+    "title_strong": "Jānoskaidro pirms ražošanas",
+    "title_light": "Trīs punkti, par kuriem vienojamies ar jums",
+    "c1_title": "Rāmis un pieslēgumi",
+    "c1_text": "Projekta plānā ir noteikta rāmja sistēma Geberit GIS vai Duofix, stiprinājuma izmēri un pieslēguma punkti.",
+    "c2_title": "Pārbaude un montāža",
+    "c2_text": "Piedāvājumā ir norādīti darbnīcā pārbaudāmie cauruļvadu loki un būvobjektā veikto savienojumu pārbaudes.",
+    "c3_title": "Apkure un tualetes pods ar bidē funkciju",
+    "c3_heating": "Sienas apkurei tiek saskaņota apsildes virsma un aprēķina jauda.",
+    "c3_shower": "Tualetes podam ar bidē funkciju tiek noteikts ūdens un elektrības pieslēgums."
+  },
+  "process": {
+    "eyebrow": "Norise",
+    "title_strong": "No telpas plāna",
+    "title_light": "līdz gatavai sienai",
+    "s1_title": "Dokumenti",
+    "s1_text": "Jūs nosūtāt mums telpas plānu ar izmēriem un projekta galvenos datus.",
+    "s2_title": "Piedāvājums un plāns",
+    "s2_text": "Piedāvājums un plāns nosaka vietas, aprīkojumu un piegādes apjomu.",
+    "s3_title": "Apstiprināšana",
+    "s3_text": "Ražošana sākas, kad esat apstiprinājis plānu.",
+    "s4_title": "Izgatavošana",
+    "s4_text": "Siena tiek izgatavota pēc izmēra, un saskaņotie cauruļvadu loki tiek pārbaudīti darbnīcā.",
+    "s5_title": "Būvobjektā",
+    "s5_text": "Transports, montāža, pieslēgumi un apšuvums tiek veikti, kā norunāts piedāvājumā."
+  },
+  "quote": {
+    "eyebrow": "Piedāvājums",
+    "title_strong": "Dokumenti jūsu piedāvājumam",
+    "lede": "Nosūtiet mums šos četrus datus un norādiet, kas uzņemas transportu, montāžu, pieslēgumus un apšuvumu.",
+    "d1": "Telpas plāns ar izmēriem",
+    "d2": "Vannas istabu skaits",
+    "d3": "Paredzētās ierīces",
+    "d4": "Montāžas datums",
+    "cta": "Nosūtīt dokumentus",
+    "mail_subject": "Piedāvājuma pieprasījums — rūpnieciski izgatavota sanitārā siena"
+  },
+  "about": {
+    "eyebrow": "Par mums",
+    "title_light": "Šafhauzene, Šveice",
+    "text": "Mēs izgatavojam pēc izmēra sanitārās sienas iekšdarbiem — no sienas vienam tualetes podam līdz instalācijas sienai ar sienas apkuri. Katra siena tiek būvēta pēc sava projekta apstiprinātā plāna."
+  },
+  "footer": {
+    "tagline": "Rūpnieciski izgatavotas sanitārās sienas pēc izmēra.",
+    "col_company": "Uzņēmums",
+    "rights": "Tanlas Modul · Šafhauzene, Šveice",
+    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 un AquaClean ir to attiecīgo īpašnieku preču zīmes. Tanlas Modul ir neatkarīgs uzņēmums."
+  },
+  "notfound": {
+    "title": "Lapa nav atrasta",
+    "text": "Lapa, kuru meklējat, neeksistē vai ir pārvietota.",
+    "home": "Atpakaļ uz sākumlapu"
+  }
+}

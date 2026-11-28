@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "Tanlas Modul — Ħitan sanitarji prefabbrikati, magħmulin apposta",
+    "description": "Tanlas Modul f'Schaffhausen tipprefabbrika ħitan sanitarji magħmulin apposta għall-irfinar ta' ġewwa. Il-pożizzjonijiet tal-apparat u tal-konnessjonijiet jiġu stabbiliti fil-pjanta qabel il-produzzjoni."
+  },
+  "lang_selector": {
+    "label": "Lingwa",
+    "search_placeholder": "Fittex lingwa…",
+    "no_matches": "L-ebda riżultat"
+  },
+  "nav": {
+    "skip": "Aqbeż għall-kontenut",
+    "menu": "Menu",
+    "close": "Agħlaq",
+    "modules": "Moduli",
+    "explore": "Ġewwa l-ħajt",
+    "compare": "Paragun",
+    "planning": "Ippjanar",
+    "process": "Proċess",
+    "about": "Dwarna",
+    "contact": "Kuntatt",
+    "quote": "Itlob kwotazzjoni",
+    "top": "Lura fuq"
+  },
+  "hero": {
+    "place": "Schaffhausen / L-Iżvizzera",
+    "title_strong": "Ħitan sanitarji prefabbrikati",
+    "title_light": "Magħmulin apposta għall-irfinar ta' ġewwa",
+    "lede": "Il-pożizzjonijiet tal-apparat sanitarju u tal-konnessjonijiet jiġu stabbiliti fil-pjanta qabel il-prefabbrikazzjoni. Fuq il-post tax-xogħol, il-plamer u l-installatur tal-ġibs jaħdmu bl-istess qisien tal-installazzjoni.",
+    "cta_modules": "Skopri l-moduli",
+    "caption": "Eżempju ta' ħajt. It-tagħmir jiddependi mill-proġett.",
+    "dim": "magħmul apposta"
+  },
+  "principle": {
+    "eyebrow": "Il-prinċipju",
+    "title_strong": "Pjanta waħda.",
+    "title_light": "L-istess qisien għal kull sengħa.",
+    "body": "Qabel ma jinbena xi ħaġa, il-pjanta tistabbilixxi fejn se jkun kull apparat u kull konnessjoni. Imbagħad il-ħajt jiġi prefabbrikat eżatt b'dawn il-qisien.",
+    "p1_title": "Stabbilit fil-pjanta",
+    "p1_text": "Il-pożizzjonijiet tal-apparat, il-qisien tal-irbit u l-punti tal-konnessjoni jiġu miftiehma qabel il-produzzjoni.",
+    "p2_title": "Mibni apposta",
+    "p2_text": "Kull ħajt isir għall-proġett tiegħu. It-tagħmir jiddependi mill-proġett.",
+    "p3_title": "Ittestjat kif miftiehem",
+    "p3_text": "Il-kwotazzjoni ssemmi ċ-ċirkwiti tal-pajpijiet ittestjati fil-ħanut tax-xogħol u l-kontrolli fuq il-konnessjonijiet li jsiru fuq il-post."
+  },
+  "modules": {
+    "eyebrow": "Moduli",
+    "title_strong": "Tliet linji ta' tagħmir",
+    "title_light": "Minn toilet wieħed sal-kamra tal-banju kollha",
+    "basic_title": "Ħajt għal toilet imdendel",
+    "basic_text": "Għal tibdil tat-toilet fejn il-bqija tal-installazzjoni tal-kamra tal-banju tibqa' kif inhi. L-element jinkludi ċ-ċisterna moħbija, il-konnessjoni tal-ilma u d-drenaġġ.",
+    "complete_title": "Ħajt tal-installazzjoni għall-kamra tal-banju",
+    "complete_text": "Għat-toilet, is-sink u x-xawer fuq ħajt wieħed tal-installazzjoni. Il-pożizzjonijiet tal-viti u tad-drenaġġi jiġu kkoordinati fil-pjanta.",
+    "premium_title": "Ħajt tal-installazzjoni bi tisħin fil-ħajt",
+    "premium_text": "Iżid ma' COMPLETE ċirkwit tat-tisħin fil-ħajt, pajpijiet tad-drenaġġ iżolati mill-ħoss u t-tħejjija għal toilet bix-xawer.",
+    "link": "Ara t-tagħmir"
+  },
+  "explore": {
+    "eyebrow": "Ġewwa l-ħajt",
+    "title_strong": "X'fiha kull linja",
+    "title_light": "Agħżel linja, imbagħad numru",
+    "frame": "Qafas",
+    "line_label": "Linja ta' tagħmir"
+  },
+  "compare": {
+    "eyebrow": "Paragun",
+    "title_strong": "Paragun tat-tagħmir",
+    "note": "It-tabella turi l-konfigurazzjoni bażika. Dak li jiġi kkunsinnat huwa ddefinit mill-kwotazzjoni u mill-pjanta approvata.",
+    "col_feature": "Tagħmir",
+    "row_appliances": "Apparat sanitarju",
+    "appliances_basic": "Toilet",
+    "appliances_full": "Toilet, sink u xawer",
+    "row_water": "Ilma tax-xorb",
+    "water_basic": "Mepla, konnessjoni tat-toilet",
+    "water_complete": "Mepla jew FlowFit",
+    "row_waste": "Ilma maħmuġ",
+    "row_sound": "Iżolament u protezzjoni mill-ħoss",
+    "sound_basic": "Irid jiġi pprovdut fuq il-post",
+    "sound_complete": "Iżolament standard skont il-proġett",
+    "sound_premium": "Miżuri ta' protezzjoni mill-ħoss skont il-proġett",
+    "row_heating": "Tisħin fil-ħajt",
+    "heating_none": "Xejn",
+    "heating_premium": "Ċirkwit tat-tisħin tal-PEX-Al-PEX",
+    "row_aquaclean": "Toilet bix-xawer AquaClean",
+    "aquaclean_request": "Tħejjija fuq talba",
+    "aquaclean_included": "Tħejjija inkluża"
+  },
+  "planning": {
+    "eyebrow": "Ippjanar",
+    "title_strong": "X'għandu jiġi ċċarat qabel il-produzzjoni",
+    "title_light": "Tliet punti li nistabbilixxu miegħek",
+    "c1_title": "Qafas u konnessjonijiet",
+    "c1_text": "Il-pjanta tal-proġett tispeċifika s-sistema tal-qafas Geberit GIS jew Duofix, il-qisien tal-irbit u l-punti tal-konnessjoni.",
+    "c2_title": "Ittestjar u installazzjoni",
+    "c2_text": "Il-kwotazzjoni ssemmi ċ-ċirkwiti tal-pajpijiet li għandhom jiġu ttestjati fil-ħanut tax-xogħol u l-kontrolli fuq il-konnessjonijiet li jsiru fuq il-post.",
+    "c3_title": "Tisħin u toilet bix-xawer",
+    "c3_heating": "Għat-tisħin fil-ħajt, jiġu miftiehma l-wiċċ tat-tisħin u l-qawwa tad-disinn.",
+    "c3_shower": "Għat-toilet bix-xawer, jiġu speċifikati l-konnessjonijiet tal-ilma u tal-elettriku."
+  },
+  "process": {
+    "eyebrow": "Proċess",
+    "title_strong": "Mill-pjanta tal-art",
+    "title_light": "sal-ħajt lest",
+    "s1_title": "Dokumenti",
+    "s1_text": "Tibgħatilna l-pjanta tal-art bil-qisien u d-dettalji ewlenin tal-proġett tiegħek.",
+    "s2_title": "Kwotazzjoni u pjanta",
+    "s2_text": "Il-kwotazzjoni u l-pjanta jiddefinixxu l-pożizzjonijiet, it-tagħmir u dak li jiġi kkunsinnat.",
+    "s3_title": "Approvazzjoni",
+    "s3_text": "Il-produzzjoni tibda malli tapprova l-pjanta.",
+    "s4_title": "Prefabbrikazzjoni",
+    "s4_text": "Il-ħajt jinbena apposta u ċ-ċirkwiti tal-pajpijiet miftiehma jiġu ttestjati fil-ħanut tax-xogħol.",
+    "s5_title": "Fuq il-post",
+    "s5_text": "It-trasport, l-installazzjoni, il-konnessjonijiet u l-kisi jsiru kif miftiehem fil-kwotazzjoni."
+  },
+  "quote": {
+    "eyebrow": "Kwotazzjoni",
+    "title_strong": "Dokumenti għall-kwotazzjoni tiegħek",
+    "lede": "Ibgħatilna dawn l-erba' dettalji u għidilna min se jieħu ħsieb it-trasport, l-installazzjoni, il-konnessjonijiet u l-kisi.",
+    "d1": "Pjanta tal-art bil-qisien",
+    "d2": "Numru ta' kmamar tal-banju",
+    "d3": "Apparat ippjanat",
+    "d4": "Data tal-installazzjoni",
+    "cta": "Ibgħat id-dokumenti tiegħek",
+    "mail_subject": "Talba għal kwotazzjoni — ħajt sanitarju prefabbrikat"
+  },
+  "about": {
+    "eyebrow": "Dwarna",
+    "title_light": "Schaffhausen, l-Iżvizzera",
+    "text": "Aħna nipprefabbrikaw ħitan sanitarji magħmulin apposta għall-irfinar ta' ġewwa — mill-ħajt għal toilet wieħed sal-ħajt tal-installazzjoni bi tisħin fil-ħajt. Kull ħajt jinbena skont il-pjanta approvata tal-proġett tiegħu."
+  },
+  "footer": {
+    "tagline": "Ħitan sanitarji prefabbrikati, magħmulin apposta.",
+    "col_company": "Kumpanija",
+    "rights": "Tanlas Modul · Schaffhausen, l-Iżvizzera",
+    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 u AquaClean huma trademarks tas-sidien rispettivi tagħhom. Tanlas Modul hija kumpanija indipendenti."
+  },
+  "notfound": {
+    "title": "Il-paġna ma nstabitx",
+    "text": "Il-paġna li qed tfittex ma teżistix jew ġiet imċaqalqa.",
+    "home": "Lura għall-paġna ewlenija"
+  }
+}

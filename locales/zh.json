@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "Tanlas Modul — 量身定制的预制卫浴安装墙",
+    "description": "位于沙夫豪森的 Tanlas Modul 为室内装修量身预制卫浴安装墙。洁具与接口的位置在生产前即已在图纸中确定。"
+  },
+  "lang_selector": {
+    "label": "语言",
+    "search_placeholder": "搜索语言…",
+    "no_matches": "没有匹配结果"
+  },
+  "nav": {
+    "skip": "跳到正文",
+    "menu": "菜单",
+    "close": "关闭",
+    "modules": "模块",
+    "explore": "墙体内部",
+    "compare": "对比",
+    "planning": "规划",
+    "process": "流程",
+    "about": "关于我们",
+    "contact": "联系我们",
+    "quote": "索取报价",
+    "top": "返回顶部"
+  },
+  "hero": {
+    "place": "沙夫豪森 / 瑞士",
+    "title_strong": "预制卫浴安装墙",
+    "title_light": "为室内装修量身定制",
+    "lede": "洁具与接口的位置在预制之前就已在图纸中确定。在施工现场，水暖安装工与轻质隔墙安装工按同一套安装尺寸作业。",
+    "cta_modules": "了解模块",
+    "caption": "安装墙示例。具体配置视项目而定。",
+    "dim": "量身定制"
+  },
+  "principle": {
+    "eyebrow": "原则",
+    "title_strong": "一张图纸。",
+    "title_light": "各工种使用同一套尺寸。",
+    "body": "在动工之前，图纸就已确定每件洁具、每个接口的位置。随后，墙体严格按照这些尺寸预制。",
+    "p1_title": "在图纸中确定",
+    "p1_text": "洁具位置、固定尺寸和接口位置均在生产前商定。",
+    "p2_title": "按尺寸制作",
+    "p2_text": "每面墙都为其项目专门制作。具体配置视项目而定。",
+    "p3_title": "按约定检测",
+    "p3_text": "报价单中列明在车间检测的管路回路，以及对现场连接处的检查。"
+  },
+  "modules": {
+    "eyebrow": "模块",
+    "title_strong": "三条配置系列",
+    "title_light": "从单个马桶到完整浴室",
+    "basic_title": "壁挂式马桶安装墙",
+    "basic_text": "适用于仅改造马桶、浴室其余管线保持不变的情况。该构件包含隐藏式水箱、进水接口和排水口。",
+    "complete_title": "浴室安装墙",
+    "complete_text": "马桶、洗手盆和淋浴集中在同一面安装墙上。龙头和排水口的位置在图纸中协调确定。",
+    "premium_title": "带墙面采暖的安装墙",
+    "premium_text": "在 COMPLETE 的基础上增加墙内采暖回路、隔音排水管，并为智能冲洗马桶预留接口。",
+    "link": "查看配置"
+  },
+  "explore": {
+    "eyebrow": "墙体内部",
+    "title_strong": "各系列包含什么",
+    "title_light": "先选择系列，再选择编号",
+    "frame": "框架",
+    "line_label": "配置系列"
+  },
+  "compare": {
+    "eyebrow": "对比",
+    "title_strong": "配置对比",
+    "note": "表格所示为基本配置。供货范围以报价单和经确认的图纸为准。",
+    "col_feature": "配置",
+    "row_appliances": "卫生洁具",
+    "appliances_basic": "马桶",
+    "appliances_full": "马桶、洗手盆和淋浴",
+    "row_water": "生活给水",
+    "water_basic": "Mepla，马桶接口",
+    "water_complete": "Mepla 或 FlowFit",
+    "row_waste": "排水",
+    "row_sound": "保温与隔音",
+    "sound_basic": "由现场另行施工",
+    "sound_complete": "按项目要求的标准保温",
+    "sound_premium": "按项目要求的隔音措施",
+    "row_heating": "墙面采暖",
+    "heating_none": "无",
+    "heating_premium": "PEX-Al-PEX 采暖回路",
+    "row_aquaclean": "AquaClean 智能冲洗马桶",
+    "aquaclean_request": "可按需预留",
+    "aquaclean_included": "已含预留"
+  },
+  "planning": {
+    "eyebrow": "规划",
+    "title_strong": "生产前需要明确的事项",
+    "title_light": "我们与您共同确定的三点",
+    "c1_title": "框架与接口",
+    "c1_text": "项目图纸中确定框架系统（Geberit GIS 或 Duofix）、固定尺寸和接口位置。",
+    "c2_title": "检测与安装",
+    "c2_text": "报价单中列明需在车间检测的管路回路，以及对现场连接处的检查。",
+    "c3_title": "采暖与智能冲洗马桶",
+    "c3_heating": "对于墙面采暖，需商定采暖面积和设计功率。",
+    "c3_shower": "对于智能冲洗马桶，需确定给水接口和电源接口。"
+  },
+  "process": {
+    "eyebrow": "流程",
+    "title_strong": "从平面图",
+    "title_light": "到完工的墙体",
+    "s1_title": "资料",
+    "s1_text": "您向我们提供带尺寸的平面图和项目的关键信息。",
+    "s2_title": "报价与图纸",
+    "s2_text": "报价单和图纸确定各项位置、配置和供货范围。",
+    "s3_title": "确认",
+    "s3_text": "在您确认图纸后开始生产。",
+    "s4_title": "预制",
+    "s4_text": "墙体按尺寸制作，约定的管路回路在车间完成检测。",
+    "s5_title": "施工现场",
+    "s5_text": "运输、安装、接驳和封板均按报价单中的约定执行。"
+  },
+  "quote": {
+    "eyebrow": "报价",
+    "title_strong": "报价所需资料",
+    "lede": "请向我们提供以下四项信息，并说明由谁负责运输、安装、接驳和封板。",
+    "d1": "带尺寸的平面图",
+    "d2": "浴室数量",
+    "d3": "计划安装的洁具",
+    "d4": "安装日期",
+    "cta": "发送资料",
+    "mail_subject": "报价咨询 — 预制卫浴安装墙"
+  },
+  "about": {
+    "eyebrow": "关于我们",
+    "title_light": "瑞士沙夫豪森",
+    "text": "我们为室内装修量身预制卫浴安装墙——从单个马桶的安装墙，到带墙面采暖的安装墙。每面墙都按照其项目经确认的图纸制作。"
+  },
+  "footer": {
+    "tagline": "量身定制的预制卫浴安装墙。",
+    "col_company": "公司",
+    "rights": "Tanlas Modul · 瑞士沙夫豪森",
+    "trademarks": "Geberit、GIS、Duofix、Mepla、FlowFit、Silent-db20 和 AquaClean 均为其各自所有者的商标。Tanlas Modul 是一家独立公司。"
+  },
+  "notfound": {
+    "title": "页面未找到",
+    "text": "您访问的页面不存在或已被移动。",
+    "home": "返回首页"
+  }
+}

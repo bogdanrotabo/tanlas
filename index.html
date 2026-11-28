@@ -1,20 +1,576 @@
 <!doctype html>
-<html lang="de">
+<html lang="en" dir="ltr" data-page="home">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tanlas Modul</title>
-<meta name="description" content="Tanlas Modul">
-<link rel="icon" href="logo.png">
-<style>
-  html, body { margin: 0; height: 100%; background: #fafbf5; }
-  main { min-height: 100%; display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box; }
-  img { display: block; width: min(560px, 90vw); height: auto; }
-</style>
+<title>Tanlas Modul — Prefabricated sanitary walls, made to measure</title>
+<meta name="description" content="Tanlas Modul in Schaffhausen prefabricates made-to-measure sanitary walls for interior fit-out. The positions of appliances and connections are fixed in the plan before production.">
+<link rel="canonical" href="https://tanlas.ch/">
+<meta name="theme-color" content="#0c2b30">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tanlas Modul">
+<meta property="og:title" content="Tanlas Modul — Prefabricated sanitary walls, made to measure">
+<meta property="og:description" content="Made-to-measure prefabricated sanitary walls for interior fit-out. Schaffhausen, Switzerland.">
+<meta property="og:url" content="https://tanlas.ch/">
+<meta property="og:image" content="https://tanlas.ch/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="/styles.css?v=1">
+<script>document.documentElement.classList.add("js");</script>
+<script src="/lang.js?v=1"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Tanlas Modul",
+  "url": "https://tanlas.ch/",
+  "logo": "https://tanlas.ch/logo.png",
+  "email": "info@tanlas.ch",
+  "telephone": "+41774949943",
+  "founder": [
+    { "@type": "Person", "name": "Bogdan Tanase" },
+    { "@type": "Person", "name": "Claudiu László" }
+  ],
+  "description": "Made-to-measure prefabricated sanitary walls for interior fit-out.",
+  "address": { "@type": "PostalAddress", "addressLocality": "Schaffhausen", "addressCountry": "CH" }
+}
+</script>
 </head>
-<body>
-<main>
-  <img src="logo.png" alt="Tanlas Modul" width="902" height="1013">
+<body data-line="complete">
+
+<a class="skip" href="#main" data-i18n="nav.skip">Skip to content</a>
+
+<!-- ===================================================== header ===== -->
+<header class="hdr" id="top">
+  <div class="hdr__top wrap">
+    <a class="brand" href="/" aria-label="Tanlas Modul">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <path class="brand__frame" d="M4 28V14h12V4h12v24z"/>
+        <path class="brand__pipe" d="M9 28v-8h13V9"/>
+      </svg>
+      <span class="brand__name"><b>TANLAS</b><i>MODUL</i></span>
+    </a>
+
+    <nav class="hdr__meta" aria-label="Tanlas Modul">
+      <a href="#about" data-i18n="nav.about">About us</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+
+    <div class="lang-switcher">
+      <button class="lang-btn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPanel" data-i18n-label="lang_selector.label" aria-label="Language">
+        <svg class="lang-btn__globe" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg>
+        <span id="langBtnFlag"><img class="flagimg" src="/flags/gb.png" alt="" decoding="async"></span>
+        <span class="lang-btn__label" id="langBtnLabel">English</span>
+        <span class="code" id="langBtnCode">EN</span>
+      </button>
+      <div class="lang-panel" id="langPanel">
+        <button type="button" class="lang-panel-close" id="langPanelClose" data-i18n-label="nav.close" aria-label="Close">✕</button>
+        <input class="lang-search" id="langSearch" type="text" data-i18n-placeholder="lang_selector.search_placeholder" placeholder="Search language…" autocomplete="off" data-i18n-label="lang_selector.search_placeholder" aria-label="Search language…">
+        <div class="lang-list" id="langList"></div>
+      </div>
+    </div>
+
+    <a class="btn btn--dark hdr__cta" href="#contact"><span data-i18n="nav.quote">Request a quote</span></a>
+
+    <button class="burger" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNav" data-i18n-label="nav.menu" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+
+  <nav class="hdr__nav" id="mainNav" aria-label="Main">
+    <div class="wrap hdr__nav-in">
+      <a href="#modules" data-i18n="nav.modules">Modules</a>
+      <a href="#explore" data-i18n="nav.explore">Inside the wall</a>
+      <a href="#compare" data-i18n="nav.compare">Comparison</a>
+      <a href="#planning" data-i18n="nav.planning">Planning</a>
+      <a href="#process" data-i18n="nav.process">Process</a>
+      <a class="m-only" href="#about" data-i18n="nav.about">About us</a>
+      <a class="m-only" href="#contact" data-i18n="nav.contact">Contact</a>
+      <a class="m-only btn btn--dark" href="#contact"><span data-i18n="nav.quote">Request a quote</span></a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ======================================================= hero ===== -->
+<section class="hero blueprint" aria-labelledby="heroTitle">
+  <div class="hero__art" aria-hidden="true">
+    <svg class="wall wall--hero" data-wall data-line="complete" viewBox="0 0 720 762" focusable="false">
+      <g class="wall__slot"></g>
+      <g class="w-dim">
+        <path d="M48 728H676M48 720v16M676 720v16"/>
+        <path d="M698 36v660M690 36h16M690 696h16"/>
+        <path d="M26 344v352M18 344h16M18 696h16"/>
+        <text x="362" y="752" text-anchor="middle" data-i18n="hero.dim">made to measure</text>
+      </g>
+    </svg>
+  </div>
+  <div class="wrap hero__wrap">
+    <div class="hero__panel">
+      <p class="hero__place" data-i18n="hero.place">Schaffhausen / Switzerland</p>
+      <h1 class="h-pair h-pair--xl" id="heroTitle">
+        <strong data-i18n="hero.title_strong">Prefabricated sanitary walls</strong>
+        <span data-i18n="hero.title_light">Made to measure for interior fit-out</span>
+      </h1>
+      <p class="hero__lede" data-i18n="hero.lede">The positions of the sanitary appliances and connections are fixed in the plan before prefabrication. On site, the plumber and the drywall installer work with the same installation dimensions.</p>
+      <div class="hero__cta">
+        <a class="btn btn--line" href="#modules">
+          <svg class="chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg>
+          <span data-i18n="hero.cta_modules">Discover the modules</span>
+        </a>
+        <a class="btn btn--dark" href="#contact"><span data-i18n="nav.quote">Request a quote</span></a>
+      </div>
+    </div>
+  </div>
+  <p class="hero__caption wrap"><span data-i18n="hero.caption">Example of a pre-wall. The equipment depends on the project.</span></p>
+</section>
+
+<!-- ================================================== principle ===== -->
+<section class="sec" id="principle" aria-labelledby="principleTitle">
+  <div class="wrap split">
+    <div data-reveal>
+      <p class="eyebrow"><span class="eyebrow__n">01</span><span data-i18n="principle.eyebrow">The principle</span></p>
+      <h2 class="h-pair" id="principleTitle">
+        <strong data-i18n="principle.title_strong">One plan.</strong>
+        <span data-i18n="principle.title_light">The same dimensions for every trade.</span>
+      </h2>
+      <p class="lede" data-i18n="principle.body">Before anything is built, the plan fixes where every appliance and every connection will be. The wall is then prefabricated to exactly these dimensions.</p>
+    </div>
+    <ul class="facts" data-reveal>
+      <li>
+        <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M10 6h20l8 8v28H10z"/><path d="M30 6v8h8"/><path d="M16 22h16M16 28h16M16 34h9"/><circle cx="33" cy="34" r="2"/></svg>
+        <div><h3 data-i18n="principle.p1_title">Fixed in the plan</h3><p data-i18n="principle.p1_text">Appliance positions, fixing dimensions and connection points are agreed before production.</p></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M6 30h36v10H6z"/><path d="M12 30v5M18 30v3M24 30v5M30 30v3M36 30v5"/><path d="M8 18h32M8 13v10M40 13v10"/></svg>
+        <div><h3 data-i18n="principle.p2_title">Built to measure</h3><p data-i18n="principle.p2_text">Every wall is made for its project. The equipment depends on the project.</p></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M6 24h10M32 24h10"/><circle cx="24" cy="24" r="8"/><path d="M20 24l3 3 5-6"/><path d="M24 8v8M24 32v8"/></svg>
+        <div><h3 data-i18n="principle.p3_title">Tested as agreed</h3><p data-i18n="principle.p3_text">The quote names the pipe circuits tested in the workshop and the checks on the on-site connections.</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ==================================================== modules ===== -->
+<section class="sec sec--mist" id="modules" aria-labelledby="modulesTitle">
+  <div class="wrap">
+    <div class="sec__head" data-reveal>
+      <p class="eyebrow"><span class="eyebrow__n">02</span><span data-i18n="modules.eyebrow">Modules</span></p>
+      <h2 class="h-pair" id="modulesTitle">
+        <strong data-i18n="modules.title_strong">Three equipment lines</strong>
+        <span data-i18n="modules.title_light">From a single WC to the complete bathroom</span>
+      </h2>
+    </div>
+
+    <div class="tiles">
+      <article class="tile tile--basic" data-reveal>
+        <div class="tile__art blueprint" aria-hidden="true">
+          <svg class="wall wall--tile" data-wall data-line="basic" viewBox="-68 326 533 400" focusable="false"><g class="wall__slot"></g></svg>
+        </div>
+        <div class="tile__body">
+          <p class="tile__tag">BASIC</p>
+          <h3 class="tile__title" data-i18n="modules.basic_title">Pre-wall for a wall-hung WC</h3>
+          <p class="tile__text" data-i18n="modules.basic_text">For WC conversions where the rest of the bathroom installation stays in place. The element comprises the concealed cistern, the water connection and the drain.</p>
+          <a class="arrow" href="#explore" data-line="basic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span data-i18n="modules.link">View the equipment</span></a>
+        </div>
+      </article>
+
+      <article class="tile tile--complete" data-reveal>
+        <div class="tile__art blueprint" aria-hidden="true">
+          <svg class="wall wall--tile" data-wall data-line="complete" viewBox="-108 12 940 705" focusable="false"><g class="wall__slot"></g></svg>
+        </div>
+        <div class="tile__body">
+          <p class="tile__tag">COMPLETE</p>
+          <h3 class="tile__title" data-i18n="modules.complete_title">Installation wall for the bathroom</h3>
+          <p class="tile__text" data-i18n="modules.complete_text">For WC, washbasin and shower on one installation wall. The positions of fittings and drains are coordinated in the plan.</p>
+          <a class="arrow" href="#explore" data-line="complete"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span data-i18n="modules.link">View the equipment</span></a>
+        </div>
+      </article>
+
+      <article class="tile tile--premium" data-reveal>
+        <div class="tile__art blueprint" aria-hidden="true">
+          <svg class="wall wall--tile" data-wall data-line="premium" viewBox="-108 12 940 705" focusable="false"><g class="wall__slot"></g></svg>
+        </div>
+        <div class="tile__body">
+          <p class="tile__tag">PREMIUM</p>
+          <h3 class="tile__title" data-i18n="modules.premium_title">Installation wall with wall heating</h3>
+          <p class="tile__text" data-i18n="modules.premium_text">Adds to COMPLETE a heating circuit in the wall, sound-insulated waste pipes and the preparation for a shower toilet.</p>
+          <a class="arrow" href="#explore" data-line="premium"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span data-i18n="modules.link">View the equipment</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =================================================== explorer ===== -->
+<section class="sec sec--dark blueprint" id="explore" aria-labelledby="exploreTitle">
+  <div class="wrap">
+    <div class="sec__head" data-reveal>
+      <p class="eyebrow"><span class="eyebrow__n">03</span><span data-i18n="explore.eyebrow">Inside the wall</span></p>
+      <h2 class="h-pair" id="exploreTitle">
+        <strong data-i18n="explore.title_strong">What each line contains</strong>
+        <span data-i18n="explore.title_light">Choose a line, then a number</span>
+      </h2>
+    </div>
+
+    <div class="x" data-reveal>
+      <div class="x__stage">
+        <svg class="wall wall--x" id="xSvg" viewBox="0 14 720 716" role="img" aria-labelledby="xSvgTitle" data-line="complete" data-spot="1" focusable="false">
+          <title id="xSvgTitle" data-i18n="hero.caption">Example of a pre-wall. The equipment depends on the project.</title>
+          <defs>
+            <pattern id="hatchA" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="hatch-l" x1="0" y1="0" x2="0" y2="12"/></pattern>
+            <pattern id="hatchB" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line class="hatch-l" x1="0" y1="0" x2="0" y2="12"/></pattern>
+          </defs>
+
+          <g id="wallArt">
+            <g class="w-floor">
+              <line x1="16" y1="704" x2="704" y2="704"/>
+              <path d="M40 704l-10 12M100 704l-10 12M160 704l-10 12M220 704l-10 12M280 704l-10 12M340 704l-10 12M400 704l-10 12M460 704l-10 12M520 704l-10 12M580 704l-10 12M640 704l-10 12M700 704l-10 12"/>
+            </g>
+
+            <!-- 5 · insulation and sound protection -->
+            <g class="w-ins part-5">
+              <g class="in-complete">
+                <rect x="60" y="356" width="382" height="328" fill="url(#hatchA)"/>
+                <rect x="466" y="48" width="198" height="636" fill="url(#hatchA)"/>
+              </g>
+              <g class="in-premium">
+                <rect x="60" y="356" width="382" height="328" fill="url(#hatchB)"/>
+                <rect x="466" y="48" width="198" height="636" fill="url(#hatchB)"/>
+              </g>
+            </g>
+
+            <!-- 4 · waste water: one thick line along the floor, from the WC to the stack -->
+            <g class="w-waste part-4">
+              <g class="w-sleeve in-premium">
+                <path d="M214 640H244V660H664"/>
+              </g>
+              <path d="M214 640H244V660H320"/>
+              <g class="in-complete">
+                <path d="M320 660H664"/>
+              </g>
+              <circle cx="197" cy="638" r="17"/>
+            </g>
+
+            <!-- 3 · drinking water: in from the right at low level, up to the two
+                 angle valves, on to the cistern and to the shower mixer -->
+            <g class="w-water part-3">
+              <path d="M240 384H306"/>
+              <g class="in-complete">
+                <path d="M306 384H377Q389 384 389 396V488"/>
+                <path d="M366 488V435Q366 423 378 423H589"/>
+                <path d="M589 342V119"/>
+                <path d="M589 418V490"/>
+                <path d="M389 566V568Q389 580 401 580H664"/>
+                <path d="M366 566V602Q366 614 378 614H664"/>
+              </g>
+            </g>
+
+            <!-- 1 · frame: drawn over the pipes, which run behind it -->
+            <g class="w-frame part-1">
+              <rect x="130" y="344" width="136" height="12"/>
+              <rect x="130" y="684" width="136" height="12"/>
+              <rect x="130" y="356" width="12" height="328"/>
+              <rect x="254" y="356" width="12" height="328"/>
+              <g class="in-complete">
+                <rect x="48" y="344" width="82" height="12"/>
+                <rect x="266" y="344" width="188" height="12"/>
+                <rect x="48" y="684" width="82" height="12"/>
+                <rect x="266" y="684" width="410" height="12"/>
+                <rect x="48" y="356" width="12" height="328"/>
+                <rect x="340" y="356" width="12" height="328"/>
+                <rect x="416" y="356" width="12" height="328"/>
+                <rect x="442" y="356" width="12" height="328"/>
+                <rect x="60" y="536" width="70" height="10"/>
+                <rect x="266" y="528" width="74" height="10"/>
+                <rect x="428" y="528" width="14" height="10"/>
+                <rect x="510" y="48" width="10" height="636"/>
+                <rect x="557" y="48" width="10" height="636"/>
+                <rect x="620" y="48" width="10" height="636"/>
+                <rect x="466" y="198" width="198" height="10"/>
+                <rect x="466" y="332" width="198" height="10"/>
+                <rect x="466" y="460" width="198" height="10"/>
+                <rect x="466" y="588" width="198" height="10"/>
+                <rect x="454" y="36" width="12" height="648"/>
+                <rect x="664" y="36" width="12" height="648"/>
+                <rect x="466" y="36" width="198" height="12"/>
+              </g>
+            </g>
+
+            <!-- 6 · wall heating: laid over the frame, as the circuit is in the wall -->
+            <g class="w-heat part-6 in-premium">
+              <path d="M474 684V222H572V246H490V270H572V294H490V684"/>
+            </g>
+
+            <!-- 2 · sanitary appliances -->
+            <g class="w-el part-2">
+              <rect class="w-elframe" x="144" y="358" width="108" height="324" rx="2"/>
+              <rect class="w-cistern" x="158" y="372" width="82" height="162" rx="5"/>
+              <rect class="w-window" x="174" y="384" width="50" height="26" rx="4"/>
+              <rect class="w-panel" x="170" y="424" width="58" height="68" rx="2"/>
+              <rect class="w-bar" x="146" y="578" width="104" height="14"/>
+              <circle class="w-bolt" cx="216" cy="585" r="9"/>
+            </g>
+            <g class="w-el part-2 in-complete">
+              <rect class="w-valve" x="357" y="488" width="18" height="68" rx="4"/>
+              <rect class="w-valve" x="380" y="488" width="18" height="68" rx="4"/>
+              <circle class="w-port" cx="366" cy="524" r="6"/>
+              <circle class="w-port" cx="389" cy="524" r="6"/>
+              <rect class="w-dark" x="359" y="556" width="14" height="12"/>
+              <rect class="w-dark" x="382" y="556" width="14" height="12"/>
+              <rect class="w-dark" x="538" y="342" width="84" height="76" rx="4"/>
+              <rect class="w-lever" x="560" y="366" width="52" height="28" rx="14"/>
+              <circle class="w-knob" cx="598" cy="380" r="11"/>
+              <rect class="w-dark" x="576" y="99" width="26" height="20" rx="2"/>
+            </g>
+
+            <!-- 7 · shower toilet preparation -->
+            <g class="w-prep part-7 in-premium">
+              <path class="w-prep__lead" d="M294 429H240"/>
+              <rect x="294" y="420" width="18" height="18" rx="2"/>
+              <path d="M305 423l-5 6.5h6l-5 6.5"/>
+            </g>
+          </g>
+
+          <g class="hs-layer" aria-hidden="true">
+            <g class="hs" data-spot="1" transform="translate(198 350)"><circle class="hs__ring" r="15"/><circle r="15"/><text y="5">1</text></g>
+            <g class="hs" data-spot="2" transform="translate(199 458)"><circle class="hs__ring" r="15"/><circle r="15"/><text y="5">2</text></g>
+            <g class="hs" data-spot="3" transform="translate(290 384)"><circle class="hs__ring" r="15"/><circle r="15"/><text y="5">3</text></g>
+            <g class="hs" data-spot="4" transform="translate(296 660)"><circle class="hs__ring" r="15"/><circle r="15"/><text y="5">4</text></g>
+            <g class="hs" data-spot="5" transform="translate(95 450)"><circle class="hs__ring" r="15"/><circle r="15"/><text y="5">5</text></g>
+            <g class="hs" data-spot="6" transform="translate(531 258)"><circle class="hs__ring" r="15"/><circle r="15"/><text y="5">6</text></g>
+            <g class="hs" data-spot="7" transform="translate(303 474)"><circle class="hs__ring" r="15"/><circle r="15"/><text y="5">7</text></g>
+          </g>
+        </svg>
+      </div>
+
+      <div class="x__panel">
+        <p class="x__label" id="xLineLabel" data-i18n="explore.line_label">Equipment line</p>
+        <div class="seg" role="radiogroup" aria-labelledby="xLineLabel">
+          <button type="button" role="radio" aria-checked="false" data-line="basic">BASIC</button>
+          <button type="button" role="radio" aria-checked="true" data-line="complete">COMPLETE</button>
+          <button type="button" role="radio" aria-checked="false" data-line="premium">PREMIUM</button>
+        </div>
+
+        <ol class="x-list" id="xList">
+          <li><button type="button" class="x-item" data-spot="1" aria-expanded="true"><span class="x-item__n">1</span><span class="x-item__t" data-i18n="explore.frame">Frame</span><span class="x-item__v" data-v>Geberit GIS / Duofix</span></button><p class="x-item__note" data-note></p></li>
+          <li><button type="button" class="x-item" data-spot="2" aria-expanded="false"><span class="x-item__n">2</span><span class="x-item__t" data-i18n="compare.row_appliances">Sanitary appliances</span><span class="x-item__v" data-v></span></button><p class="x-item__note" data-note></p></li>
+          <li><button type="button" class="x-item" data-spot="3" aria-expanded="false"><span class="x-item__n">3</span><span class="x-item__t" data-i18n="compare.row_water">Drinking water</span><span class="x-item__v" data-v></span></button><p class="x-item__note" data-note></p></li>
+          <li><button type="button" class="x-item" data-spot="4" aria-expanded="false"><span class="x-item__n">4</span><span class="x-item__t" data-i18n="compare.row_waste">Waste water</span><span class="x-item__v" data-v></span></button><p class="x-item__note" data-note></p></li>
+          <li><button type="button" class="x-item" data-spot="5" aria-expanded="false"><span class="x-item__n">5</span><span class="x-item__t" data-i18n="compare.row_sound">Insulation and sound protection</span><span class="x-item__v" data-v></span></button><p class="x-item__note" data-note></p></li>
+          <li><button type="button" class="x-item" data-spot="6" aria-expanded="false"><span class="x-item__n">6</span><span class="x-item__t" data-i18n="compare.row_heating">Wall heating</span><span class="x-item__v" data-v></span></button><p class="x-item__note" data-note></p></li>
+          <li><button type="button" class="x-item" data-spot="7" aria-expanded="false"><span class="x-item__n">7</span><span class="x-item__t" data-i18n="compare.row_aquaclean">AquaClean shower toilet</span><span class="x-item__v" data-v></span></button><p class="x-item__note" data-note></p></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================= comparison ===== -->
+<section class="sec" id="compare" aria-labelledby="compareTitle">
+  <div class="wrap">
+    <div class="sec__head" data-reveal>
+      <p class="eyebrow"><span class="eyebrow__n">04</span><span data-i18n="compare.eyebrow">Comparison</span></p>
+      <h2 class="h-pair" id="compareTitle"><strong data-i18n="compare.title_strong">Equipment compared</strong></h2>
+      <p class="lede" data-i18n="compare.note">The table shows the basic configuration. The scope of delivery is defined by the quote and the approved plan.</p>
+    </div>
+
+    <div class="cmp" role="region" aria-labelledby="compareTitle" tabindex="0" data-reveal>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col" data-i18n="compare.col_feature">Equipment</th>
+            <th scope="col" class="c-basic"><button type="button" data-line="basic">BASIC</button></th>
+            <th scope="col" class="c-complete"><button type="button" data-line="complete">COMPLETE</button></th>
+            <th scope="col" class="c-premium"><button type="button" data-line="premium">PREMIUM</button></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row" data-i18n="compare.row_appliances">Sanitary appliances</th>
+            <td class="c-basic" data-i18n="compare.appliances_basic">WC</td>
+            <td class="c-complete" data-i18n="compare.appliances_full">WC, washbasin and shower</td>
+            <td class="c-premium" data-i18n="compare.appliances_full">WC, washbasin and shower</td>
+          </tr>
+          <tr>
+            <th scope="row" data-i18n="compare.row_water">Drinking water</th>
+            <td class="c-basic" data-i18n="compare.water_basic">Mepla, WC connection</td>
+            <td class="c-complete" data-i18n="compare.water_complete">Mepla or FlowFit</td>
+            <td class="c-premium">FlowFit</td>
+          </tr>
+          <tr>
+            <th scope="row" data-i18n="compare.row_waste">Waste water</th>
+            <td class="c-basic">PE-HD</td>
+            <td class="c-complete">PE-HD</td>
+            <td class="c-premium">Geberit Silent-db20</td>
+          </tr>
+          <tr>
+            <th scope="row" data-i18n="compare.row_sound">Insulation and sound protection</th>
+            <td class="c-basic" data-i18n="compare.sound_basic">To be provided on site</td>
+            <td class="c-complete" data-i18n="compare.sound_complete">Standard insulation according to the project</td>
+            <td class="c-premium" data-i18n="compare.sound_premium">Sound-protection measures according to the project</td>
+          </tr>
+          <tr>
+            <th scope="row" data-i18n="compare.row_heating">Wall heating</th>
+            <td class="c-basic" data-i18n="compare.heating_none">None</td>
+            <td class="c-complete" data-i18n="compare.heating_none">None</td>
+            <td class="c-premium" data-i18n="compare.heating_premium">Heating circuit in PEX-Al-PEX</td>
+          </tr>
+          <tr>
+            <th scope="row" data-i18n="compare.row_aquaclean">AquaClean shower toilet</th>
+            <td class="c-basic" data-i18n="compare.aquaclean_request">Preparation on request</td>
+            <td class="c-complete" data-i18n="compare.aquaclean_request">Preparation on request</td>
+            <td class="c-premium" data-i18n="compare.aquaclean_included">Preparation included</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- =================================================== planning ===== -->
+<section class="sec sec--mist" id="planning" aria-labelledby="planningTitle">
+  <div class="wrap">
+    <div class="sec__head" data-reveal>
+      <p class="eyebrow"><span class="eyebrow__n">05</span><span data-i18n="planning.eyebrow">Planning</span></p>
+      <h2 class="h-pair" id="planningTitle">
+        <strong data-i18n="planning.title_strong">To clarify before production</strong>
+        <span data-i18n="planning.title_light">Three points we settle with you</span>
+      </h2>
+    </div>
+    <div class="cards">
+      <article class="card" data-reveal>
+        <span class="card__k" aria-hidden="true">A</span>
+        <h3 data-i18n="planning.c1_title">Frame and connections</h3>
+        <p data-i18n="planning.c1_text">The project plan specifies the frame system — Geberit GIS or Duofix —, the fixing dimensions and the connection points.</p>
+      </article>
+      <article class="card" data-reveal>
+        <span class="card__k" aria-hidden="true">B</span>
+        <h3 data-i18n="planning.c2_title">Testing and installation</h3>
+        <p data-i18n="planning.c2_text">The quote names the pipe circuits to be tested in the workshop and the checks on the on-site connections.</p>
+      </article>
+      <article class="card" data-reveal>
+        <span class="card__k" aria-hidden="true">C</span>
+        <h3 data-i18n="planning.c3_title">Heating and shower toilet</h3>
+        <p><span data-i18n="planning.c3_heating">For the wall heating, the heating surface and the design output are agreed.</span> <span data-i18n="planning.c3_shower">For the shower toilet, the water and power connections are specified.</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================================================== process ===== -->
+<section class="sec" id="process" aria-labelledby="processTitle">
+  <div class="wrap">
+    <div class="sec__head" data-reveal>
+      <p class="eyebrow"><span class="eyebrow__n">06</span><span data-i18n="process.eyebrow">Process</span></p>
+      <h2 class="h-pair" id="processTitle">
+        <strong data-i18n="process.title_strong">From the floor plan</strong>
+        <span data-i18n="process.title_light">to the finished wall</span>
+      </h2>
+    </div>
+    <ol class="steps" data-reveal>
+      <li><h3 data-i18n="process.s1_title">Documents</h3><p data-i18n="process.s1_text">You send us the dimensioned floor plan and the key details of your project.</p></li>
+      <li><h3 data-i18n="process.s2_title">Quote and plan</h3><p data-i18n="process.s2_text">The quote and the plan define the positions, the equipment and the scope of delivery.</p></li>
+      <li><h3 data-i18n="process.s3_title">Approval</h3><p data-i18n="process.s3_text">Production starts once you have approved the plan.</p></li>
+      <li><h3 data-i18n="process.s4_title">Prefabrication</h3><p data-i18n="process.s4_text">The wall is built to measure and the agreed pipe circuits are tested in the workshop.</p></li>
+      <li><h3 data-i18n="process.s5_title">On site</h3><p data-i18n="process.s5_text">Transport, installation, connections and cladding are carried out as agreed in the quote.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================================ quote / contact ===== -->
+<section class="sec sec--dark blueprint" id="contact" aria-labelledby="contactTitle">
+  <div class="wrap split split--quote">
+    <div data-reveal>
+      <p class="eyebrow"><span class="eyebrow__n">07</span><span data-i18n="quote.eyebrow">Quote</span></p>
+      <h2 class="h-pair" id="contactTitle"><strong data-i18n="quote.title_strong">Documents for your quote</strong></h2>
+      <p class="lede" data-i18n="quote.lede">Send us these four details and tell us who will take care of transport, installation, connections and cladding.</p>
+    </div>
+    <div class="quote" data-reveal>
+      <ul class="checks">
+        <li data-i18n="quote.d1">Dimensioned floor plan</li>
+        <li data-i18n="quote.d2">Number of bathrooms</li>
+        <li data-i18n="quote.d3">Planned appliances</li>
+        <li data-i18n="quote.d4">Installation date</li>
+      </ul>
+      <a class="btn btn--tq quote__btn" id="mailBtn" href="mailto:info@tanlas.ch">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/></svg>
+        <span data-i18n="quote.cta">Send your documents</span>
+      </a>
+      <a class="quote__mail" href="mailto:info@tanlas.ch" dir="ltr">info@tanlas.ch</a>
+      <a class="quote__mail" href="tel:+41774949943" dir="ltr">+41 77 494 99 43</a>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================== about ===== -->
+<section class="sec sec--cream" id="about" aria-labelledby="aboutTitle">
+  <div class="wrap split split--about">
+    <img class="about__logo" src="/logo.png?v=2" alt="Tanlas Modul" width="742" height="1044" loading="lazy" decoding="async" data-reveal>
+    <div data-reveal>
+      <p class="eyebrow"><span class="eyebrow__n">08</span><span data-i18n="about.eyebrow">About us</span></p>
+      <h2 class="h-pair" id="aboutTitle">
+        <strong>Tanlas Modul</strong>
+        <span data-i18n="about.title_light">Schaffhausen, Switzerland</span>
+      </h2>
+      <p class="lede" data-i18n="about.text">We prefabricate made-to-measure sanitary walls for interior fit-out — from the pre-wall for a single WC to the installation wall with wall heating. Every wall is built according to the approved plan of its project.</p>
+      <p class="about__people"><bdi>Bogdan Tanase</bdi><span aria-hidden="true"> · </span><bdi>Claudiu László</bdi></p>
+      <a class="arrow" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span data-i18n="nav.quote">Request a quote</span></a>
+    </div>
+  </div>
+</section>
+
 </main>
+
+<!-- ===================================================== footer ===== -->
+<footer class="ftr">
+  <div class="wrap ftr__top">
+    <div class="ftr__brand">
+      <a class="brand brand--light" href="/" aria-label="Tanlas Modul">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path class="brand__frame" d="M4 28V14h12V4h12v24z"/>
+          <path class="brand__pipe" d="M9 28v-8h13V9"/>
+        </svg>
+        <span class="brand__name"><b>TANLAS</b><i>MODUL</i></span>
+      </a>
+      <p data-i18n="footer.tagline">Prefabricated sanitary walls, made to measure.</p>
+    </div>
+    <nav class="ftr__col" aria-labelledby="ftrModules">
+      <h2 id="ftrModules" data-i18n="nav.modules">Modules</h2>
+      <a href="#explore" data-line="basic">BASIC</a>
+      <a href="#explore" data-line="complete">COMPLETE</a>
+      <a href="#explore" data-line="premium">PREMIUM</a>
+    </nav>
+    <nav class="ftr__col" aria-labelledby="ftrPlanning">
+      <h2 id="ftrPlanning" data-i18n="nav.planning">Planning</h2>
+      <a href="#compare" data-i18n="nav.compare">Comparison</a>
+      <a href="#planning" data-i18n="planning.title_strong">To clarify before production</a>
+      <a href="#process" data-i18n="nav.process">Process</a>
+    </nav>
+    <nav class="ftr__col" aria-labelledby="ftrCompany">
+      <h2 id="ftrCompany" data-i18n="footer.col_company">Company</h2>
+      <a href="#about" data-i18n="nav.about">About us</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+      <a href="mailto:info@tanlas.ch" dir="ltr">info@tanlas.ch</a>
+      <a href="tel:+41774949943" dir="ltr">+41 77 494 99 43</a>
+    </nav>
+  </div>
+  <div class="wrap ftr__bottom">
+    <p>© 2026 <span data-i18n="footer.rights">Tanlas Modul · Schaffhausen, Switzerland</span></p>
+    <p class="ftr__tm" data-i18n="footer.trademarks">Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 and AquaClean are trademarks of their respective owners. Tanlas Modul is an independent company.</p>
+  </div>
+</footer>
+
+<a class="totop" id="toTop" href="#top" data-i18n-label="nav.top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 15l7-7 7 7"/></svg>
+</a>
+
+<script src="/i18n.js?v=1"></script>
+<script src="/app.js?v=1"></script>
 </body>
 </html>

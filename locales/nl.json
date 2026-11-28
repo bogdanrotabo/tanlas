@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "Tanlas Modul — Geprefabriceerde sanitairwanden op maat",
+    "description": "Tanlas Modul in Schaffhausen prefabriceert sanitairwanden op maat voor de afbouw. De posities van toestellen en aansluitingen worden vóór de productie in het plan vastgelegd."
+  },
+  "lang_selector": {
+    "label": "Taal",
+    "search_placeholder": "Taal zoeken…",
+    "no_matches": "Geen resultaten"
+  },
+  "nav": {
+    "skip": "Naar de inhoud",
+    "menu": "Menu",
+    "close": "Sluiten",
+    "modules": "Modules",
+    "explore": "In de wand",
+    "compare": "Vergelijking",
+    "planning": "Planning",
+    "process": "Werkwijze",
+    "about": "Over ons",
+    "contact": "Contact",
+    "quote": "Offerte aanvragen",
+    "top": "Naar boven"
+  },
+  "hero": {
+    "place": "Schaffhausen / Zwitserland",
+    "title_strong": "Geprefabriceerde sanitairwanden",
+    "title_light": "Op maat gemaakt voor de afbouw",
+    "lede": "De posities van de sanitaire toestellen en aansluitingen worden vóór de prefabricage in het plan vastgelegd. Op de bouwplaats werken de loodgieter en de droogbouwer met dezelfde inbouwmaten.",
+    "cta_modules": "Ontdek de modules",
+    "caption": "Voorbeeld van een voorwand. De uitrusting hangt af van het project.",
+    "dim": "op maat"
+  },
+  "principle": {
+    "eyebrow": "Het principe",
+    "title_strong": "Eén plan.",
+    "title_light": "Dezelfde maten voor elk vak.",
+    "body": "Voordat er iets gebouwd wordt, legt het plan vast waar elk toestel en elke aansluiting komt. Daarna wordt de wand precies op deze maten geprefabriceerd.",
+    "p1_title": "Vastgelegd in het plan",
+    "p1_text": "Toestelposities, bevestigingsmaten en aansluitpunten worden vóór de productie afgestemd.",
+    "p2_title": "Op maat gebouwd",
+    "p2_text": "Elke wand wordt voor zijn project gemaakt. De uitrusting hangt af van het project.",
+    "p3_title": "Getest zoals afgesproken",
+    "p3_text": "De offerte vermeldt de leidingcircuits die in de werkplaats worden getest en de controles van de aansluitingen op de bouwplaats."
+  },
+  "modules": {
+    "eyebrow": "Modules",
+    "title_strong": "Drie uitrustingslijnen",
+    "title_light": "Van één wc tot de complete badkamer",
+    "basic_title": "Voorwand voor een wandcloset",
+    "basic_text": "Voor wc-renovaties waarbij de overige badkamerinstallatie blijft bestaan. Het element omvat het inbouwreservoir, de wateraansluiting en de afvoer.",
+    "complete_title": "Installatiewand voor de badkamer",
+    "complete_text": "Voor wc, wastafel en douche aan één installatiewand. De posities van kranen en afvoeren worden in het plan afgestemd.",
+    "premium_title": "Installatiewand met wandverwarming",
+    "premium_text": "Vult COMPLETE aan met een verwarmingscircuit in de wand, geluidgedempte afvoerleidingen en de voorbereiding voor een douche-wc.",
+    "link": "Bekijk de uitrusting"
+  },
+  "explore": {
+    "eyebrow": "In de wand",
+    "title_strong": "Wat elke lijn bevat",
+    "title_light": "Kies een lijn en daarna een nummer",
+    "frame": "Frame",
+    "line_label": "Uitrustingslijn"
+  },
+  "compare": {
+    "eyebrow": "Vergelijking",
+    "title_strong": "Uitrusting vergeleken",
+    "note": "De tabel toont de basisconfiguratie. De leveringsomvang wordt bepaald door de offerte en het goedgekeurde plan.",
+    "col_feature": "Uitrusting",
+    "row_appliances": "Sanitaire toestellen",
+    "appliances_basic": "Wc",
+    "appliances_full": "Wc, wastafel en douche",
+    "row_water": "Drinkwater",
+    "water_basic": "Mepla, wc-aansluiting",
+    "water_complete": "Mepla of FlowFit",
+    "row_waste": "Afvalwater",
+    "row_sound": "Isolatie en geluidwering",
+    "sound_basic": "Op de bouwplaats te voorzien",
+    "sound_complete": "Standaardisolatie volgens het project",
+    "sound_premium": "Geluidwerende maatregelen volgens het project",
+    "row_heating": "Wandverwarming",
+    "heating_none": "Geen",
+    "heating_premium": "Verwarmingscircuit van PEX-Al-PEX",
+    "row_aquaclean": "Douche-wc AquaClean",
+    "aquaclean_request": "Voorbereiding op aanvraag",
+    "aquaclean_included": "Voorbereiding inbegrepen"
+  },
+  "planning": {
+    "eyebrow": "Planning",
+    "title_strong": "Af te stemmen vóór de productie",
+    "title_light": "Drie punten die we met u vastleggen",
+    "c1_title": "Frame en aansluitingen",
+    "c1_text": "Het projectplan legt het framesysteem Geberit GIS of Duofix, de bevestigingsmaten en de aansluitpunten vast.",
+    "c2_title": "Testen en montage",
+    "c2_text": "De offerte vermeldt de leidingcircuits die in de werkplaats worden getest en de controles van de aansluitingen op de bouwplaats.",
+    "c3_title": "Verwarming en douche-wc",
+    "c3_heating": "Voor de wandverwarming worden het verwarmingsoppervlak en het ontwerpvermogen afgesproken.",
+    "c3_shower": "Voor de douche-wc worden de water- en stroomaansluiting vastgelegd."
+  },
+  "process": {
+    "eyebrow": "Werkwijze",
+    "title_strong": "Van plattegrond",
+    "title_light": "tot afgewerkte wand",
+    "s1_title": "Documenten",
+    "s1_text": "U stuurt ons de plattegrond met maten en de kerngegevens van uw project.",
+    "s2_title": "Offerte en plan",
+    "s2_text": "De offerte en het plan leggen de posities, de uitrusting en de leveringsomvang vast.",
+    "s3_title": "Goedkeuring",
+    "s3_text": "De productie start zodra u het plan hebt goedgekeurd.",
+    "s4_title": "Prefabricage",
+    "s4_text": "De wand wordt op maat gebouwd en de afgesproken leidingcircuits worden in de werkplaats getest.",
+    "s5_title": "Op de bouwplaats",
+    "s5_text": "Transport, montage, aansluitingen en beplating worden uitgevoerd zoals afgesproken in de offerte."
+  },
+  "quote": {
+    "eyebrow": "Offerte",
+    "title_strong": "Documenten voor uw offerte",
+    "lede": "Stuur ons deze vier gegevens en geef aan wie het transport, de montage, de aansluitingen en de beplating verzorgt.",
+    "d1": "Plattegrond met maten",
+    "d2": "Aantal badkamers",
+    "d3": "Geplande toestellen",
+    "d4": "Montagedatum",
+    "cta": "Documenten versturen",
+    "mail_subject": "Offerteaanvraag — geprefabriceerde sanitairwand"
+  },
+  "about": {
+    "eyebrow": "Over ons",
+    "title_light": "Schaffhausen, Zwitserland",
+    "text": "Wij prefabriceren sanitairwanden op maat voor de afbouw — van de voorwand voor één wc tot de installatiewand met wandverwarming. Elke wand wordt gebouwd volgens het goedgekeurde plan van zijn project."
+  },
+  "footer": {
+    "tagline": "Geprefabriceerde sanitairwanden, op maat.",
+    "col_company": "Bedrijf",
+    "rights": "Tanlas Modul · Schaffhausen, Zwitserland",
+    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 en AquaClean zijn merken van hun respectieve eigenaren. Tanlas Modul is een onafhankelijk bedrijf."
+  },
+  "notfound": {
+    "title": "Pagina niet gevonden",
+    "text": "De pagina die u zoekt bestaat niet of is verplaatst.",
+    "home": "Terug naar de homepage"
+  }
+}

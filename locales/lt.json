@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "Tanlas Modul — Surenkamosios sanitarinės sienos pagal išmatavimus",
+    "description": "Tanlas Modul Šafhauzene gamina pagal išmatavimus surenkamąsias sanitarines sienas vidaus apdailai. Sanitarinių prietaisų ir jungčių vietos nustatomos plane prieš gamybą."
+  },
+  "lang_selector": {
+    "label": "Kalba",
+    "search_placeholder": "Ieškoti kalbos…",
+    "no_matches": "Rezultatų nėra"
+  },
+  "nav": {
+    "skip": "Pereiti prie turinio",
+    "menu": "Meniu",
+    "close": "Uždaryti",
+    "modules": "Moduliai",
+    "explore": "Sienos viduje",
+    "compare": "Palyginimas",
+    "planning": "Planavimas",
+    "process": "Eiga",
+    "about": "Apie mus",
+    "contact": "Kontaktai",
+    "quote": "Prašyti pasiūlymo",
+    "top": "Į viršų"
+  },
+  "hero": {
+    "place": "Šafhauzenas / Šveicarija",
+    "title_strong": "Surenkamosios sanitarinės sienos",
+    "title_light": "Pagal išmatavimus vidaus apdailai",
+    "lede": "Sanitarinių prietaisų ir jungčių vietos nustatomos plane prieš gamybą. Statybvietėje santechnikas ir sausosios statybos montuotojas dirba su tais pačiais montavimo matmenimis.",
+    "cta_modules": "Susipažinkite su moduliais",
+    "caption": "Sienos pavyzdys. Komplektacija priklauso nuo projekto.",
+    "dim": "pagal išmatavimus"
+  },
+  "principle": {
+    "eyebrow": "Principas",
+    "title_strong": "Vienas planas.",
+    "title_light": "Tie patys matmenys visiems amatams.",
+    "body": "Prieš ką nors statant, planas nustato, kur bus kiekvienas prietaisas ir kiekviena jungtis. Tada siena pagaminama tiksliai pagal šiuos matmenis.",
+    "p1_title": "Nustatyta plane",
+    "p1_text": "Prietaisų vietos, tvirtinimo matmenys ir prijungimo taškai suderinami prieš gamybą.",
+    "p2_title": "Pagaminta pagal išmatavimus",
+    "p2_text": "Kiekviena siena gaminama savo projektui. Komplektacija priklauso nuo projekto.",
+    "p3_title": "Išbandyta, kaip sutarta",
+    "p3_text": "Pasiūlyme nurodomi dirbtuvėse bandomi vamzdynų kontūrai ir statybvietėje atliekamų jungčių patikros."
+  },
+  "modules": {
+    "eyebrow": "Moduliai",
+    "title_strong": "Trys komplektacijos linijos",
+    "title_light": "Nuo vieno unitazo iki viso vonios kambario",
+    "basic_title": "Siena pakabinamam unitazui",
+    "basic_text": "Unitazo pertvarkymui, kai likusi vonios kambario instaliacija lieka. Elementą sudaro potinkinis bakelis, vandens jungtis ir nuotakas.",
+    "complete_title": "Instaliacinė siena vonios kambariui",
+    "complete_text": "Unitazui, praustuvui ir dušui ant vienos instaliacinės sienos. Maišytuvų ir nuotakų vietos suderinamos plane.",
+    "premium_title": "Instaliacinė siena su sieniniu šildymu",
+    "premium_text": "Papildo COMPLETE šildymo kontūru sienoje, garsą slopinančiais nuotekų vamzdžiais ir paruošimu unitazui su bidė funkcija.",
+    "link": "Peržiūrėti komplektaciją"
+  },
+  "explore": {
+    "eyebrow": "Sienos viduje",
+    "title_strong": "Ką apima kiekviena linija",
+    "title_light": "Pasirinkite liniją, tada numerį",
+    "frame": "Rėmas",
+    "line_label": "Komplektacijos linija"
+  },
+  "compare": {
+    "eyebrow": "Palyginimas",
+    "title_strong": "Komplektacijų palyginimas",
+    "note": "Lentelėje pateikta bazinė konfigūracija. Tiekimo apimtį nustato pasiūlymas ir patvirtintas planas.",
+    "col_feature": "Komplektacija",
+    "row_appliances": "Sanitariniai prietaisai",
+    "appliances_basic": "Unitazas",
+    "appliances_full": "Unitazas, praustuvas ir dušas",
+    "row_water": "Geriamasis vanduo",
+    "water_basic": "Mepla, unitazo jungtis",
+    "water_complete": "Mepla arba FlowFit",
+    "row_waste": "Nuotekos",
+    "row_sound": "Izoliacija ir apsauga nuo triukšmo",
+    "sound_basic": "Numatoma statybvietėje",
+    "sound_complete": "Standartinė izoliacija pagal projektą",
+    "sound_premium": "Apsaugos nuo triukšmo priemonės pagal projektą",
+    "row_heating": "Sieninis šildymas",
+    "heating_none": "Nėra",
+    "heating_premium": "Šildymo kontūras iš PEX-Al-PEX",
+    "row_aquaclean": "Unitazas su bidė funkcija AquaClean",
+    "aquaclean_request": "Paruošimas pagal užklausą",
+    "aquaclean_included": "Paruošimas įtrauktas"
+  },
+  "planning": {
+    "eyebrow": "Planavimas",
+    "title_strong": "Išsiaiškinti prieš gamybą",
+    "title_light": "Trys dalykai, kuriuos nustatome kartu su jumis",
+    "c1_title": "Rėmas ir jungtys",
+    "c1_text": "Projekto plane nurodoma rėmų sistema Geberit GIS arba Duofix, tvirtinimo matmenys ir prijungimo taškai.",
+    "c2_title": "Bandymai ir montavimas",
+    "c2_text": "Pasiūlyme nurodomi dirbtuvėse bandytini vamzdynų kontūrai ir statybvietėje atliekamų jungčių patikros.",
+    "c3_title": "Šildymas ir unitazas su bidė funkcija",
+    "c3_heating": "Sieniniam šildymui sutariamas šildymo plotas ir projektinė galia.",
+    "c3_shower": "Unitazui su bidė funkcija nustatomos vandens ir elektros jungtys."
+  },
+  "process": {
+    "eyebrow": "Eiga",
+    "title_strong": "Nuo patalpos plano",
+    "title_light": "iki baigtos sienos",
+    "s1_title": "Dokumentai",
+    "s1_text": "Atsiunčiate mums patalpos planą su matmenimis ir pagrindinius projekto duomenis.",
+    "s2_title": "Pasiūlymas ir planas",
+    "s2_text": "Pasiūlymas ir planas nustato vietas, komplektaciją ir tiekimo apimtį.",
+    "s3_title": "Patvirtinimas",
+    "s3_text": "Gamyba pradedama, kai patvirtinate planą.",
+    "s4_title": "Gamyba",
+    "s4_text": "Siena pagaminama pagal išmatavimus, o sutarti vamzdynų kontūrai išbandomi dirbtuvėse.",
+    "s5_title": "Statybvietėje",
+    "s5_text": "Transportavimas, montavimas, jungtys ir apkala atliekami taip, kaip sutarta pasiūlyme."
+  },
+  "quote": {
+    "eyebrow": "Pasiūlymas",
+    "title_strong": "Dokumentai jūsų pasiūlymui",
+    "lede": "Atsiųskite mums šiuos keturis duomenis ir nurodykite, kas pasirūpins transportavimu, montavimu, jungtimis ir apkala.",
+    "d1": "Patalpos planas su matmenimis",
+    "d2": "Vonios kambarių skaičius",
+    "d3": "Numatyti prietaisai",
+    "d4": "Montavimo data",
+    "cta": "Siųsti dokumentus",
+    "mail_subject": "Pasiūlymo užklausa — surenkamoji sanitarinė siena"
+  },
+  "about": {
+    "eyebrow": "Apie mus",
+    "title_light": "Šafhauzenas, Šveicarija",
+    "text": "Gaminame pagal išmatavimus surenkamąsias sanitarines sienas vidaus apdailai — nuo sienos vienam unitazui iki instaliacinės sienos su sieniniu šildymu. Kiekviena siena statoma pagal patvirtintą savo projekto planą."
+  },
+  "footer": {
+    "tagline": "Surenkamosios sanitarinės sienos pagal išmatavimus.",
+    "col_company": "Įmonė",
+    "rights": "Tanlas Modul · Šafhauzenas, Šveicarija",
+    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 ir AquaClean yra atitinkamų savininkų prekių ženklai. Tanlas Modul yra nepriklausoma įmonė."
+  },
+  "notfound": {
+    "title": "Puslapis nerastas",
+    "text": "Puslapis, kurio ieškote, neegzistuoja arba buvo perkeltas.",
+    "home": "Grįžti į pradžios puslapį"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "Tanlas Modul — Pareti sanitarie prefabbricate su misura",
+    "description": "Tanlas Modul, a Sciaffusa, prefabbrica pareti sanitarie su misura per le finiture d'interni. La posizione degli apparecchi e dei raccordi si definisce sul disegno prima della produzione."
+  },
+  "lang_selector": {
+    "label": "Lingua",
+    "search_placeholder": "Cerca lingua…",
+    "no_matches": "Nessun risultato"
+  },
+  "nav": {
+    "skip": "Vai al contenuto",
+    "menu": "Menu",
+    "close": "Chiudi",
+    "modules": "Moduli",
+    "explore": "Dentro la parete",
+    "compare": "Confronto",
+    "planning": "Progettazione",
+    "process": "Processo",
+    "about": "Chi siamo",
+    "contact": "Contatto",
+    "quote": "Richiedi un preventivo",
+    "top": "Torna su"
+  },
+  "hero": {
+    "place": "Sciaffusa / Svizzera",
+    "title_strong": "Pareti sanitarie prefabbricate",
+    "title_light": "Una parete su misura, dal disegno al montaggio",
+    "lede": "La posizione degli apparecchi e dei raccordi si definisce sul disegno prima della prefabbricazione. In cantiere, installatore sanitario e cartongessista lavorano sulle stesse quote.",
+    "cta_modules": "Scopri i moduli",
+    "caption": "Esempio di parete. La dotazione varia secondo il progetto.",
+    "dim": "su misura"
+  },
+  "principle": {
+    "eyebrow": "Il principio",
+    "title_strong": "Un solo disegno.",
+    "title_light": "Le stesse quote per tutti i mestieri.",
+    "body": "Prima di costruire, il disegno stabilisce dove si trova ogni apparecchio e ogni raccordo. La parete viene poi prefabbricata esattamente su queste quote.",
+    "p1_title": "Definito sul disegno",
+    "p1_text": "Posizioni degli apparecchi, quote di fissaggio e punti di allacciamento si concordano prima della produzione.",
+    "p2_title": "Costruita su misura",
+    "p2_text": "Ogni parete nasce per il suo progetto. La dotazione varia secondo il progetto.",
+    "p3_title": "Collaudata come concordato",
+    "p3_text": "Il preventivo precisa i circuiti collaudati in officina e i controlli sui raccordi eseguiti in cantiere."
+  },
+  "modules": {
+    "eyebrow": "Moduli",
+    "title_strong": "Tre linee di dotazione",
+    "title_light": "Dal singolo WC al bagno completo",
+    "basic_title": "Parete per WC sospeso",
+    "basic_text": "Per ristrutturare il WC mantenendo gli altri impianti del bagno. Il telaio riunisce cassetta da incasso, alimentazione e scarico.",
+    "complete_title": "Parete attrezzata per il bagno",
+    "complete_text": "Per riunire gli attacchi di WC, lavabo e doccia su una parete. Le posizioni della rubinetteria e degli scarichi si concordano sul disegno.",
+    "premium_title": "Parete con riscaldamento radiante",
+    "premium_text": "Alla configurazione COMPLETE si aggiungono un circuito di riscaldamento nella parete, scarichi a bassa emissione sonora e la predisposizione per WC doccia.",
+    "link": "Vedi la dotazione"
+  },
+  "explore": {
+    "eyebrow": "Dentro la parete",
+    "title_strong": "Cosa contiene ogni linea",
+    "title_light": "Scegli una linea, poi un numero",
+    "frame": "Telaio",
+    "line_label": "Linea di dotazione"
+  },
+  "compare": {
+    "eyebrow": "Confronto",
+    "title_strong": "Confronto delle dotazioni",
+    "note": "Configurazione di riferimento. La fornitura è definita nel preventivo e nel disegno approvato.",
+    "col_feature": "Componente",
+    "row_appliances": "Apparecchi serviti",
+    "appliances_basic": "WC",
+    "appliances_full": "WC, lavabo e doccia",
+    "row_water": "Acqua potabile",
+    "water_basic": "Mepla, attacco WC",
+    "water_complete": "Mepla o FlowFit",
+    "row_waste": "Scarico",
+    "row_sound": "Isolamento e acustica",
+    "sound_basic": "Da prevedere in cantiere",
+    "sound_complete": "Isolamento standard secondo progetto",
+    "sound_premium": "Misure acustiche definite per il progetto",
+    "row_heating": "Riscaldamento a parete",
+    "heating_none": "Assente",
+    "heating_premium": "Circuito in PEX-Al-PEX",
+    "row_aquaclean": "WC doccia AquaClean",
+    "aquaclean_request": "Predisposizione su richiesta",
+    "aquaclean_included": "Predisposizione inclusa"
+  },
+  "planning": {
+    "eyebrow": "Progettazione",
+    "title_strong": "Dettagli da concordare prima della produzione",
+    "title_light": "Tre punti che definiamo insieme",
+    "c1_title": "Telaio e raccordi",
+    "c1_text": "La scelta del telaio Geberit GIS o Duofix, le quote di fissaggio e i punti di allacciamento figurano nel disegno di progetto.",
+    "c2_title": "Prove e montaggio",
+    "c2_text": "Il preventivo precisa i circuiti da collaudare in officina e i controlli sui raccordi eseguiti in cantiere.",
+    "c3_title": "Riscaldamento e WC doccia",
+    "c3_heating": "Per la parete radiante si concordano la superficie riscaldante e la potenza di progetto.",
+    "c3_shower": "Per il WC doccia si precisano gli allacciamenti idrici ed elettrici."
+  },
+  "process": {
+    "eyebrow": "Processo",
+    "title_strong": "Dalla pianta",
+    "title_light": "alla parete finita",
+    "s1_title": "Documenti",
+    "s1_text": "Ci inviate la pianta quotata e i dati principali del progetto.",
+    "s2_title": "Preventivo e disegno",
+    "s2_text": "Preventivo e disegno definiscono posizioni, dotazione e fornitura.",
+    "s3_title": "Approvazione",
+    "s3_text": "La produzione inizia dopo la vostra approvazione del disegno.",
+    "s4_title": "Prefabbricazione",
+    "s4_text": "La parete viene costruita su misura e i circuiti concordati vengono collaudati in officina.",
+    "s5_title": "In cantiere",
+    "s5_text": "Trasporto, montaggio, collegamenti e rivestimento si svolgono come concordato nel preventivo."
+  },
+  "quote": {
+    "eyebrow": "Preventivo",
+    "title_strong": "Per ricevere un preventivo",
+    "lede": "Inviateci questi quattro dati e indicate chi si occuperà di trasporto, montaggio, collegamenti e rivestimento.",
+    "d1": "Pianta quotata",
+    "d2": "Numero di bagni",
+    "d3": "Apparecchi previsti",
+    "d4": "Data di posa",
+    "cta": "Invia i documenti",
+    "mail_subject": "Richiesta di preventivo — parete sanitaria prefabbricata"
+  },
+  "about": {
+    "eyebrow": "Chi siamo",
+    "title_light": "Sciaffusa, Svizzera",
+    "text": "Prefabbrichiamo pareti sanitarie su misura per le finiture d'interni — dalla parete per un singolo WC alla parete attrezzata con riscaldamento radiante. Ogni parete viene costruita secondo il disegno approvato del suo progetto."
+  },
+  "footer": {
+    "tagline": "Pareti sanitarie prefabbricate, su misura.",
+    "col_company": "Azienda",
+    "rights": "Tanlas Modul · Sciaffusa, Svizzera",
+    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 e AquaClean sono marchi dei rispettivi titolari. Tanlas Modul è un'azienda indipendente."
+  },
+  "notfound": {
+    "title": "Pagina non trovata",
+    "text": "La pagina che cercate non esiste o è stata spostata.",
+    "home": "Torna alla home"
+  }
+}

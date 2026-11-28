@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "Tanlas Modul — Paredes sanitarias prefabricadas a medida",
+    "description": "Tanlas Modul, en Schaffhausen, prefabrica paredes sanitarias a medida para obras de interior. Las posiciones de los aparatos y de las conexiones se fijan en el plano antes de la fabricación."
+  },
+  "lang_selector": {
+    "label": "Idioma",
+    "search_placeholder": "Buscar idioma…",
+    "no_matches": "Sin resultados"
+  },
+  "nav": {
+    "skip": "Ir al contenido",
+    "menu": "Menú",
+    "close": "Cerrar",
+    "modules": "Módulos",
+    "explore": "Dentro de la pared",
+    "compare": "Comparativa",
+    "planning": "Planificación",
+    "process": "Proceso",
+    "about": "Sobre nosotros",
+    "contact": "Contacto",
+    "quote": "Solicitar presupuesto",
+    "top": "Volver arriba"
+  },
+  "hero": {
+    "place": "Schaffhausen / Suiza",
+    "title_strong": "Paredes sanitarias prefabricadas",
+    "title_light": "A medida para obras de interior",
+    "lede": "Las posiciones de los aparatos sanitarios y de las conexiones se fijan en el plano antes de la prefabricación. En la obra, el instalador sanitario y el instalador de placa de yeso trabajan con las mismas cotas de montaje.",
+    "cta_modules": "Descubrir los módulos",
+    "caption": "Ejemplo de pared. El equipamiento depende del proyecto.",
+    "dim": "a medida"
+  },
+  "principle": {
+    "eyebrow": "El principio",
+    "title_strong": "Un solo plano.",
+    "title_light": "Las mismas cotas para todos los oficios.",
+    "body": "Antes de construir nada, el plano fija dónde va cada aparato y cada conexión. Después, la pared se prefabrica exactamente con esas cotas.",
+    "p1_title": "Fijado en el plano",
+    "p1_text": "Las posiciones de los aparatos, las cotas de fijación y los puntos de conexión se acuerdan antes de la fabricación.",
+    "p2_title": "Fabricada a medida",
+    "p2_text": "Cada pared se hace para su proyecto. El equipamiento depende del proyecto.",
+    "p3_title": "Probada según lo acordado",
+    "p3_text": "El presupuesto indica los circuitos de tuberías probados en taller y las comprobaciones de las conexiones realizadas en obra."
+  },
+  "modules": {
+    "eyebrow": "Módulos",
+    "title_strong": "Tres líneas de equipamiento",
+    "title_light": "De un solo inodoro al baño completo",
+    "basic_title": "Pared para inodoro suspendido",
+    "basic_text": "Para reformas del inodoro en las que el resto de la instalación del baño se mantiene. El elemento incluye la cisterna empotrada, la toma de agua y el desagüe.",
+    "complete_title": "Pared de instalación para el baño",
+    "complete_text": "Para inodoro, lavabo y ducha en una misma pared de instalación. Las posiciones de la grifería y de los desagües se coordinan en el plano.",
+    "premium_title": "Pared de instalación con calefacción mural",
+    "premium_text": "Añade a COMPLETE un circuito de calefacción en la pared, tuberías de desagüe insonorizadas y la preinstalación para un inodoro con ducha.",
+    "link": "Ver el equipamiento"
+  },
+  "explore": {
+    "eyebrow": "Dentro de la pared",
+    "title_strong": "Qué incluye cada línea",
+    "title_light": "Elija una línea y luego un número",
+    "frame": "Bastidor",
+    "line_label": "Línea de equipamiento"
+  },
+  "compare": {
+    "eyebrow": "Comparativa",
+    "title_strong": "Comparativa de equipamiento",
+    "note": "La tabla muestra la configuración básica. El alcance del suministro lo definen el presupuesto y el plano aprobado.",
+    "col_feature": "Equipamiento",
+    "row_appliances": "Aparatos sanitarios",
+    "appliances_basic": "Inodoro",
+    "appliances_full": "Inodoro, lavabo y ducha",
+    "row_water": "Agua potable",
+    "water_basic": "Mepla, conexión del inodoro",
+    "water_complete": "Mepla o FlowFit",
+    "row_waste": "Aguas residuales",
+    "row_sound": "Aislamiento y protección acústica",
+    "sound_basic": "A prever en obra",
+    "sound_complete": "Aislamiento estándar según el proyecto",
+    "sound_premium": "Medidas de protección acústica según el proyecto",
+    "row_heating": "Calefacción mural",
+    "heating_none": "Sin",
+    "heating_premium": "Circuito de calefacción de PEX-Al-PEX",
+    "row_aquaclean": "Inodoro con ducha AquaClean",
+    "aquaclean_request": "Preinstalación bajo pedido",
+    "aquaclean_included": "Preinstalación incluida"
+  },
+  "planning": {
+    "eyebrow": "Planificación",
+    "title_strong": "A aclarar antes de la fabricación",
+    "title_light": "Tres puntos que definimos con usted",
+    "c1_title": "Bastidor y conexiones",
+    "c1_text": "El plano del proyecto recoge el sistema de bastidor Geberit GIS o Duofix, las cotas de fijación y los puntos de conexión.",
+    "c2_title": "Pruebas y montaje",
+    "c2_text": "El presupuesto indica los circuitos de tuberías que se prueban en taller y las comprobaciones de las conexiones realizadas en obra.",
+    "c3_title": "Calefacción e inodoro con ducha",
+    "c3_heating": "Para la calefacción mural se acuerdan la superficie de calefacción y la potencia de diseño.",
+    "c3_shower": "Para el inodoro con ducha se definen las conexiones de agua y de electricidad."
+  },
+  "process": {
+    "eyebrow": "Proceso",
+    "title_strong": "Del plano",
+    "title_light": "a la pared terminada",
+    "s1_title": "Documentación",
+    "s1_text": "Nos envía el plano acotado y los datos clave de su proyecto.",
+    "s2_title": "Presupuesto y plano",
+    "s2_text": "El presupuesto y el plano definen las posiciones, el equipamiento y el alcance del suministro.",
+    "s3_title": "Aprobación",
+    "s3_text": "La fabricación comienza cuando usted ha aprobado el plano.",
+    "s4_title": "Prefabricación",
+    "s4_text": "La pared se construye a medida y los circuitos acordados se prueban en taller.",
+    "s5_title": "En obra",
+    "s5_text": "El transporte, el montaje, las conexiones y el revestimiento se realizan según lo acordado en el presupuesto."
+  },
+  "quote": {
+    "eyebrow": "Presupuesto",
+    "title_strong": "Documentación para su presupuesto",
+    "lede": "Envíenos estos cuatro datos e indique quién se encarga del transporte, el montaje, las conexiones y el revestimiento.",
+    "d1": "Plano acotado",
+    "d2": "Número de baños",
+    "d3": "Aparatos previstos",
+    "d4": "Fecha de montaje",
+    "cta": "Enviar la documentación",
+    "mail_subject": "Solicitud de presupuesto — pared sanitaria prefabricada"
+  },
+  "about": {
+    "eyebrow": "Sobre nosotros",
+    "title_light": "Schaffhausen, Suiza",
+    "text": "Prefabricamos paredes sanitarias a medida para obras de interior — desde la pared para un solo inodoro hasta la pared de instalación con calefacción mural. Cada pared se construye según el plano aprobado de su proyecto."
+  },
+  "footer": {
+    "tagline": "Paredes sanitarias prefabricadas, a medida.",
+    "col_company": "Empresa",
+    "rights": "Tanlas Modul · Schaffhausen, Suiza",
+    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 y AquaClean son marcas de sus respectivos titulares. Tanlas Modul es una empresa independiente."
+  },
+  "notfound": {
+    "title": "Página no encontrada",
+    "text": "La página que busca no existe o se ha movido.",
+    "home": "Volver al inicio"
+  }
+}

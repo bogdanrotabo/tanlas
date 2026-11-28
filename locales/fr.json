@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "Tanlas Modul — Parois sanitaires préfabriquées sur mesure",
+    "description": "Tanlas Modul, à Schaffhouse, préfabrique des parois sanitaires sur mesure pour l'aménagement intérieur. Les positions des appareils et des raccordements sont fixées sur le plan avant la fabrication."
+  },
+  "lang_selector": {
+    "label": "Langue",
+    "search_placeholder": "Rechercher une langue…",
+    "no_matches": "Aucun résultat"
+  },
+  "nav": {
+    "skip": "Aller au contenu",
+    "menu": "Menu",
+    "close": "Fermer",
+    "modules": "Modules",
+    "explore": "Dans la paroi",
+    "compare": "Comparatif",
+    "planning": "Planification",
+    "process": "Déroulement",
+    "about": "À propos",
+    "contact": "Contact",
+    "quote": "Demander une offre",
+    "top": "Haut de page"
+  },
+  "hero": {
+    "place": "Schaffhouse / Suisse",
+    "title_strong": "Parois sanitaires préfabriquées",
+    "title_light": "Sur mesure pour l'aménagement intérieur",
+    "lede": "Les positions des appareils sanitaires et des raccordements sont fixées sur le plan avant la préfabrication. Sur le chantier, l'installateur sanitaire et le plaquiste travaillent avec les mêmes cotes de montage.",
+    "cta_modules": "Découvrir les modules",
+    "caption": "Exemple de paroi. L'équipement dépend du projet.",
+    "dim": "sur mesure"
+  },
+  "principle": {
+    "eyebrow": "Le principe",
+    "title_strong": "Un seul plan.",
+    "title_light": "Les mêmes cotes pour tous les corps de métier.",
+    "body": "Avant toute construction, le plan fixe l'emplacement de chaque appareil et de chaque raccordement. La paroi est ensuite préfabriquée exactement à ces cotes.",
+    "p1_title": "Fixé sur le plan",
+    "p1_text": "Les positions des appareils, les cotes de fixation et les points de raccordement sont convenus avant la fabrication.",
+    "p2_title": "Fabriquée sur mesure",
+    "p2_text": "Chaque paroi est réalisée pour son projet. L'équipement dépend du projet.",
+    "p3_title": "Contrôlée comme convenu",
+    "p3_text": "L'offre précise les circuits contrôlés en atelier et les vérifications des raccordements réalisés sur le chantier."
+  },
+  "modules": {
+    "eyebrow": "Modules",
+    "title_strong": "Trois lignes d'équipement",
+    "title_light": "Du WC seul à la salle de bains complète",
+    "basic_title": "Paroi pour WC suspendu",
+    "basic_text": "Pour les rénovations de WC où le reste de l'installation de la salle de bains est conservé. L'élément comprend le réservoir encastré, l'arrivée d'eau et l'évacuation.",
+    "complete_title": "Paroi d'installation pour la salle de bains",
+    "complete_text": "Pour le WC, le lavabo et la douche sur une même paroi d'installation. Les positions de la robinetterie et des évacuations sont coordonnées sur le plan.",
+    "premium_title": "Paroi d'installation avec chauffage mural",
+    "premium_text": "Ajoute à COMPLETE un circuit de chauffage dans la paroi, des conduites d'évacuation insonorisées et la préparation pour un WC lavant.",
+    "link": "Voir l'équipement"
+  },
+  "explore": {
+    "eyebrow": "Dans la paroi",
+    "title_strong": "Ce que contient chaque ligne",
+    "title_light": "Choisissez une ligne, puis un numéro",
+    "frame": "Bâti",
+    "line_label": "Ligne d'équipement"
+  },
+  "compare": {
+    "eyebrow": "Comparatif",
+    "title_strong": "Comparatif des équipements",
+    "note": "Le tableau présente la configuration de base. L'étendue de la livraison est définie par l'offre et le plan validé.",
+    "col_feature": "Équipement",
+    "row_appliances": "Appareils sanitaires",
+    "appliances_basic": "WC",
+    "appliances_full": "WC, lavabo et douche",
+    "row_water": "Eau potable",
+    "water_basic": "Mepla, raccordement WC",
+    "water_complete": "Mepla ou FlowFit",
+    "row_waste": "Eaux usées",
+    "row_sound": "Isolation et protection phonique",
+    "sound_basic": "À prévoir sur le chantier",
+    "sound_complete": "Isolation standard selon le projet",
+    "sound_premium": "Mesures de protection phonique selon le projet",
+    "row_heating": "Chauffage mural",
+    "heating_none": "Sans",
+    "heating_premium": "Circuit de chauffage en PEX-Al-PEX",
+    "row_aquaclean": "WC lavant AquaClean",
+    "aquaclean_request": "Préparation sur demande",
+    "aquaclean_included": "Préparation incluse"
+  },
+  "planning": {
+    "eyebrow": "Planification",
+    "title_strong": "À clarifier avant la fabrication",
+    "title_light": "Trois points que nous fixons avec vous",
+    "c1_title": "Bâti et raccordements",
+    "c1_text": "Le plan du projet précise le système de bâti Geberit GIS ou Duofix, les cotes de fixation et les points de raccordement.",
+    "c2_title": "Contrôles et montage",
+    "c2_text": "L'offre précise les circuits à contrôler en atelier et les vérifications des raccordements réalisés sur le chantier.",
+    "c3_title": "Chauffage et WC lavant",
+    "c3_heating": "Pour le chauffage mural, la surface chauffante et la puissance de dimensionnement sont convenues.",
+    "c3_shower": "Pour le WC lavant, les raccordements d'eau et d'électricité sont définis."
+  },
+  "process": {
+    "eyebrow": "Déroulement",
+    "title_strong": "Du plan",
+    "title_light": "à la paroi terminée",
+    "s1_title": "Documents",
+    "s1_text": "Vous nous envoyez le plan coté et les données essentielles de votre projet.",
+    "s2_title": "Offre et plan",
+    "s2_text": "L'offre et le plan définissent les positions, l'équipement et l'étendue de la livraison.",
+    "s3_title": "Validation",
+    "s3_text": "La fabrication commence dès que vous avez validé le plan.",
+    "s4_title": "Préfabrication",
+    "s4_text": "La paroi est construite sur mesure et les circuits convenus sont contrôlés en atelier.",
+    "s5_title": "Sur le chantier",
+    "s5_text": "Le transport, le montage, les raccordements et le parement sont réalisés comme convenu dans l'offre."
+  },
+  "quote": {
+    "eyebrow": "Offre",
+    "title_strong": "Documents pour votre offre",
+    "lede": "Envoyez-nous ces quatre informations et indiquez qui se charge du transport, du montage, des raccordements et du parement.",
+    "d1": "Plan coté",
+    "d2": "Nombre de salles de bains",
+    "d3": "Appareils prévus",
+    "d4": "Date de montage",
+    "cta": "Envoyer vos documents",
+    "mail_subject": "Demande d'offre — paroi sanitaire préfabriquée"
+  },
+  "about": {
+    "eyebrow": "À propos",
+    "title_light": "Schaffhouse, Suisse",
+    "text": "Nous préfabriquons des parois sanitaires sur mesure pour l'aménagement intérieur — de la paroi pour un seul WC à la paroi d'installation avec chauffage mural. Chaque paroi est construite selon le plan validé de son projet."
+  },
+  "footer": {
+    "tagline": "Parois sanitaires préfabriquées, sur mesure.",
+    "col_company": "Entreprise",
+    "rights": "Tanlas Modul · Schaffhouse, Suisse",
+    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 et AquaClean sont des marques de leurs propriétaires respectifs. Tanlas Modul est une entreprise indépendante."
+  },
+  "notfound": {
+    "title": "Page introuvable",
+    "text": "La page que vous cherchez n'existe pas ou a été déplacée.",
+    "home": "Retour à l'accueil"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "Tanlas Modul — Prefabricated sanitary walls, made to measure",
+    "description": "Tanlas Modul in Schaffhausen prefabricates made-to-measure sanitary walls for interior fit-out. The positions of appliances and connections are fixed in the plan before production."
+  },
+  "lang_selector": {
+    "label": "Language",
+    "search_placeholder": "Search language…",
+    "no_matches": "No matches"
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "close": "Close",
+    "modules": "Modules",
+    "explore": "Inside the wall",
+    "compare": "Comparison",
+    "planning": "Planning",
+    "process": "Process",
+    "about": "About us",
+    "contact": "Contact",
+    "quote": "Request a quote",
+    "top": "Back to top"
+  },
+  "hero": {
+    "place": "Schaffhausen / Switzerland",
+    "title_strong": "Prefabricated sanitary walls",
+    "title_light": "Made to measure for interior fit-out",
+    "lede": "The positions of the sanitary appliances and connections are fixed in the plan before prefabrication. On site, the plumber and the drywall installer work with the same installation dimensions.",
+    "cta_modules": "Discover the modules",
+    "caption": "Example of a pre-wall. The equipment depends on the project.",
+    "dim": "made to measure"
+  },
+  "principle": {
+    "eyebrow": "The principle",
+    "title_strong": "One plan.",
+    "title_light": "The same dimensions for every trade.",
+    "body": "Before anything is built, the plan fixes where every appliance and every connection will be. The wall is then prefabricated to exactly these dimensions.",
+    "p1_title": "Fixed in the plan",
+    "p1_text": "Appliance positions, fixing dimensions and connection points are agreed before production.",
+    "p2_title": "Built to measure",
+    "p2_text": "Every wall is made for its project. The equipment depends on the project.",
+    "p3_title": "Tested as agreed",
+    "p3_text": "The quote names the pipe circuits tested in the workshop and the checks on the on-site connections."
+  },
+  "modules": {
+    "eyebrow": "Modules",
+    "title_strong": "Three equipment lines",
+    "title_light": "From a single WC to the complete bathroom",
+    "basic_title": "Pre-wall for a wall-hung WC",
+    "basic_text": "For WC conversions where the rest of the bathroom installation stays in place. The element comprises the concealed cistern, the water connection and the drain.",
+    "complete_title": "Installation wall for the bathroom",
+    "complete_text": "For WC, washbasin and shower on one installation wall. The positions of fittings and drains are coordinated in the plan.",
+    "premium_title": "Installation wall with wall heating",
+    "premium_text": "Adds to COMPLETE a heating circuit in the wall, sound-insulated waste pipes and the preparation for a shower toilet.",
+    "link": "View the equipment"
+  },
+  "explore": {
+    "eyebrow": "Inside the wall",
+    "title_strong": "What each line contains",
+    "title_light": "Choose a line, then a number",
+    "frame": "Frame",
+    "line_label": "Equipment line"
+  },
+  "compare": {
+    "eyebrow": "Comparison",
+    "title_strong": "Equipment compared",
+    "note": "The table shows the basic configuration. The scope of delivery is defined by the quote and the approved plan.",
+    "col_feature": "Equipment",
+    "row_appliances": "Sanitary appliances",
+    "appliances_basic": "WC",
+    "appliances_full": "WC, washbasin and shower",
+    "row_water": "Drinking water",
+    "water_basic": "Mepla, WC connection",
+    "water_complete": "Mepla or FlowFit",
+    "row_waste": "Waste water",
+    "row_sound": "Insulation and sound protection",
+    "sound_basic": "To be provided on site",
+    "sound_complete": "Standard insulation according to the project",
+    "sound_premium": "Sound-protection measures according to the project",
+    "row_heating": "Wall heating",
+    "heating_none": "None",
+    "heating_premium": "Heating circuit in PEX-Al-PEX",
+    "row_aquaclean": "AquaClean shower toilet",
+    "aquaclean_request": "Preparation on request",
+    "aquaclean_included": "Preparation included"
+  },
+  "planning": {
+    "eyebrow": "Planning",
+    "title_strong": "To clarify before production",
+    "title_light": "Three points we settle with you",
+    "c1_title": "Frame and connections",
+    "c1_text": "The project plan specifies the frame system — Geberit GIS or Duofix —, the fixing dimensions and the connection points.",
+    "c2_title": "Testing and installation",
+    "c2_text": "The quote names the pipe circuits to be tested in the workshop and the checks on the on-site connections.",
+    "c3_title": "Heating and shower toilet",
+    "c3_heating": "For the wall heating, the heating surface and the design output are agreed.",
+    "c3_shower": "For the shower toilet, the water and power connections are specified."
+  },
+  "process": {
+    "eyebrow": "Process",
+    "title_strong": "From the floor plan",
+    "title_light": "to the finished wall",
+    "s1_title": "Documents",
+    "s1_text": "You send us the dimensioned floor plan and the key details of your project.",
+    "s2_title": "Quote and plan",
+    "s2_text": "The quote and the plan define the positions, the equipment and the scope of delivery.",
+    "s3_title": "Approval",
+    "s3_text": "Production starts once you have approved the plan.",
+    "s4_title": "Prefabrication",
+    "s4_text": "The wall is built to measure and the agreed pipe circuits are tested in the workshop.",
+    "s5_title": "On site",
+    "s5_text": "Transport, installation, connections and cladding are carried out as agreed in the quote."
+  },
+  "quote": {
+    "eyebrow": "Quote",
+    "title_strong": "Documents for your quote",
+    "lede": "Send us these four details and tell us who will take care of transport, installation, connections and cladding.",
+    "d1": "Dimensioned floor plan",
+    "d2": "Number of bathrooms",
+    "d3": "Planned appliances",
+    "d4": "Installation date",
+    "cta": "Send your documents",
+    "mail_subject": "Quote request — prefabricated sanitary wall"
+  },
+  "about": {
+    "eyebrow": "About us",
+    "title_light": "Schaffhausen, Switzerland",
+    "text": "We prefabricate made-to-measure sanitary walls for interior fit-out — from the pre-wall for a single WC to the installation wall with wall heating. Every wall is built according to the approved plan of its project."
+  },
+  "footer": {
+    "tagline": "Prefabricated sanitary walls, made to measure.",
+    "col_company": "Company",
+    "rights": "Tanlas Modul · Schaffhausen, Switzerland",
+    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 and AquaClean are trademarks of their respective owners. Tanlas Modul is an independent company."
+  },
+  "notfound": {
+    "title": "Page not found",
+    "text": "The page you are looking for does not exist or has moved.",
+    "home": "Back to the homepage"
+  }
+}

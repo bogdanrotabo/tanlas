@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "Tanlas Modul — Pereți sanitari prefabricați pe măsură",
+    "description": "Tanlas Modul, din Schaffhausen, prefabrică pereți sanitari pe măsură pentru amenajări interioare. Pozițiile obiectelor sanitare și ale racordurilor se stabilesc în plan înainte de producție."
+  },
+  "lang_selector": {
+    "label": "Limbă",
+    "search_placeholder": "Caută limba…",
+    "no_matches": "Niciun rezultat"
+  },
+  "nav": {
+    "skip": "Sari la conținut",
+    "menu": "Meniu",
+    "close": "Închide",
+    "modules": "Module",
+    "explore": "În interiorul peretelui",
+    "compare": "Comparație",
+    "planning": "Planificare",
+    "process": "Proces",
+    "about": "Despre noi",
+    "contact": "Contact",
+    "quote": "Cere o ofertă",
+    "top": "Înapoi sus"
+  },
+  "hero": {
+    "place": "Schaffhausen / Elveția",
+    "title_strong": "Pereți sanitari prefabricați",
+    "title_light": "Pe măsură pentru amenajări interioare",
+    "lede": "Pozițiile obiectelor sanitare și ale racordurilor se stabilesc în plan înainte de prefabricare. Pe șantier, instalatorul sanitar și montatorul de gips-carton lucrează cu aceleași cote de montaj.",
+    "cta_modules": "Descoperă modulele",
+    "caption": "Exemplu de perete. Dotarea depinde de proiect.",
+    "dim": "pe măsură"
+  },
+  "principle": {
+    "eyebrow": "Principiul",
+    "title_strong": "Un singur plan.",
+    "title_light": "Aceleași cote pentru toate meseriile.",
+    "body": "Înainte să se construiască ceva, planul stabilește unde vine fiecare obiect sanitar și fiecare racord. Peretele este apoi prefabricat exact la aceste cote.",
+    "p1_title": "Stabilit în plan",
+    "p1_text": "Pozițiile obiectelor sanitare, cotele de fixare și punctele de racord se convin înainte de producție.",
+    "p2_title": "Construit pe măsură",
+    "p2_text": "Fiecare perete este făcut pentru proiectul lui. Dotarea depinde de proiect.",
+    "p3_title": "Testat cum s-a convenit",
+    "p3_text": "Oferta precizează circuitele de țevi testate în atelier și verificările la îmbinările făcute pe șantier."
+  },
+  "modules": {
+    "eyebrow": "Module",
+    "title_strong": "Trei linii de dotare",
+    "title_light": "De la un singur WC la baia completă",
+    "basic_title": "Perete pentru WC suspendat",
+    "basic_text": "Pentru renovarea WC-ului atunci când restul instalației din baie rămâne. Elementul cuprinde rezervorul încastrat, racordul de apă și scurgerea.",
+    "complete_title": "Perete de instalații pentru baie",
+    "complete_text": "Pentru WC, lavoar și duș pe un singur perete de instalații. Pozițiile bateriilor și ale scurgerilor se stabilesc în plan.",
+    "premium_title": "Perete de instalații cu încălzire în perete",
+    "premium_text": "Adaugă la COMPLETE un circuit de încălzire în perete, țevi de scurgere izolate fonic și pregătirea pentru un WC cu funcție de bideu.",
+    "link": "Vezi dotarea"
+  },
+  "explore": {
+    "eyebrow": "În interiorul peretelui",
+    "title_strong": "Ce conține fiecare linie",
+    "title_light": "Alege o linie, apoi un număr",
+    "frame": "Cadru",
+    "line_label": "Linie de dotare"
+  },
+  "compare": {
+    "eyebrow": "Comparație",
+    "title_strong": "Dotările comparate",
+    "note": "Tabelul arată configurația de bază. Conținutul livrării este stabilit de ofertă și de planul aprobat.",
+    "col_feature": "Dotare",
+    "row_appliances": "Obiecte sanitare",
+    "appliances_basic": "WC",
+    "appliances_full": "WC, lavoar și duș",
+    "row_water": "Apă potabilă",
+    "water_basic": "Mepla, racord WC",
+    "water_complete": "Mepla sau FlowFit",
+    "row_waste": "Canalizare",
+    "row_sound": "Izolație și protecție fonică",
+    "sound_basic": "De prevăzut pe șantier",
+    "sound_complete": "Izolație standard conform proiectului",
+    "sound_premium": "Măsuri de protecție fonică conform proiectului",
+    "row_heating": "Încălzire în perete",
+    "heating_none": "Fără",
+    "heating_premium": "Circuit de încălzire din PEX-Al-PEX",
+    "row_aquaclean": "WC cu funcție de bideu AquaClean",
+    "aquaclean_request": "Pregătire la cerere",
+    "aquaclean_included": "Pregătire inclusă"
+  },
+  "planning": {
+    "eyebrow": "Planificare",
+    "title_strong": "De clarificat înainte de producție",
+    "title_light": "Trei puncte pe care le stabilim împreună",
+    "c1_title": "Cadru și racorduri",
+    "c1_text": "Planul de proiect precizează sistemul de cadru Geberit GIS sau Duofix, cotele de fixare și punctele de racord.",
+    "c2_title": "Probe și montaj",
+    "c2_text": "Oferta precizează circuitele de țevi care se testează în atelier și verificările la îmbinările făcute pe șantier.",
+    "c3_title": "Încălzire și WC cu funcție de bideu",
+    "c3_heating": "Pentru încălzirea în perete se convin suprafața de încălzire și puterea de calcul.",
+    "c3_shower": "Pentru WC-ul cu funcție de bideu se stabilesc racordul de apă și cel electric."
+  },
+  "process": {
+    "eyebrow": "Proces",
+    "title_strong": "De la planul încăperii",
+    "title_light": "la peretele terminat",
+    "s1_title": "Documente",
+    "s1_text": "Ne trimiteți planul cotat și datele principale ale proiectului.",
+    "s2_title": "Ofertă și plan",
+    "s2_text": "Oferta și planul stabilesc pozițiile, dotarea și conținutul livrării.",
+    "s3_title": "Aprobare",
+    "s3_text": "Producția începe după ce ați aprobat planul.",
+    "s4_title": "Prefabricare",
+    "s4_text": "Peretele este construit pe măsură, iar circuitele convenite sunt testate în atelier.",
+    "s5_title": "Pe șantier",
+    "s5_text": "Transportul, montajul, racordurile și placarea se fac așa cum s-a convenit în ofertă."
+  },
+  "quote": {
+    "eyebrow": "Ofertă",
+    "title_strong": "Documente pentru oferta dumneavoastră",
+    "lede": "Trimiteți-ne aceste patru informații și spuneți-ne cine se ocupă de transport, montaj, racorduri și placare.",
+    "d1": "Plan cotat",
+    "d2": "Număr de băi",
+    "d3": "Obiecte sanitare prevăzute",
+    "d4": "Data montajului",
+    "cta": "Trimiteți documentele",
+    "mail_subject": "Cerere de ofertă — perete sanitar prefabricat"
+  },
+  "about": {
+    "eyebrow": "Despre noi",
+    "title_light": "Schaffhausen, Elveția",
+    "text": "Prefabricăm pereți sanitari pe măsură pentru amenajări interioare — de la peretele pentru un singur WC până la peretele de instalații cu încălzire în perete. Fiecare perete este construit după planul aprobat al proiectului său."
+  },
+  "footer": {
+    "tagline": "Pereți sanitari prefabricați, pe măsură.",
+    "col_company": "Companie",
+    "rights": "Tanlas Modul · Schaffhausen, Elveția",
+    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 și AquaClean sunt mărci ale deținătorilor lor. Tanlas Modul este o companie independentă."
+  },
+  "notfound": {
+    "title": "Pagină negăsită",
+    "text": "Pagina pe care o căutați nu există sau a fost mutată.",
+    "home": "Înapoi la pagina principală"
+  }
+}

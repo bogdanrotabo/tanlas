@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "Tanlas Modul — Præfabrikerede sanitetsvægge efter mål",
+    "description": "Tanlas Modul i Schaffhausen præfabrikerer sanitetsvægge efter mål til indvendig aptering. Placeringen af sanitetsudstyr og tilslutninger fastlægges i planen før produktionen."
+  },
+  "lang_selector": {
+    "label": "Sprog",
+    "search_placeholder": "Søg efter sprog…",
+    "no_matches": "Ingen resultater"
+  },
+  "nav": {
+    "skip": "Gå til indhold",
+    "menu": "Menu",
+    "close": "Luk",
+    "modules": "Moduler",
+    "explore": "Inde i væggen",
+    "compare": "Sammenligning",
+    "planning": "Planlægning",
+    "process": "Forløb",
+    "about": "Om os",
+    "contact": "Kontakt",
+    "quote": "Få et tilbud",
+    "top": "Til toppen"
+  },
+  "hero": {
+    "place": "Schaffhausen / Schweiz",
+    "title_strong": "Præfabrikerede sanitetsvægge",
+    "title_light": "Efter mål til indvendig aptering",
+    "lede": "Placeringen af sanitetsudstyr og tilslutninger fastlægges i planen før præfabrikationen. På byggepladsen arbejder VVS-installatøren og gipsmontøren med de samme indbygningsmål.",
+    "cta_modules": "Se modulerne",
+    "caption": "Eksempel på en forvæg. Udstyret afhænger af projektet.",
+    "dim": "efter mål"
+  },
+  "principle": {
+    "eyebrow": "Princippet",
+    "title_strong": "Én plan.",
+    "title_light": "De samme mål for alle fag.",
+    "body": "Før der bygges noget, fastlægger planen, hvor hvert stykke sanitetsudstyr og hver tilslutning skal sidde. Derefter præfabrikeres væggen præcis efter disse mål.",
+    "p1_title": "Fastlagt i planen",
+    "p1_text": "Udstyrets placering, fastgørelsesmål og tilslutningspunkter aftales før produktionen.",
+    "p2_title": "Bygget efter mål",
+    "p2_text": "Hver væg laves til sit projekt. Udstyret afhænger af projektet.",
+    "p3_title": "Testet som aftalt",
+    "p3_text": "Tilbuddet angiver de rørkredse, der testes på værkstedet, og kontrollen af de samlinger, der udføres på byggepladsen."
+  },
+  "modules": {
+    "eyebrow": "Moduler",
+    "title_strong": "Tre udstyrslinjer",
+    "title_light": "Fra et enkelt toilet til det komplette badeværelse",
+    "basic_title": "Forvæg til væghængt toilet",
+    "basic_text": "Til toiletombygninger, hvor resten af badeværelsets installation bliver stående. Elementet omfatter indbygningscisterne, vandtilslutning og afløb.",
+    "complete_title": "Installationsvæg til badeværelset",
+    "complete_text": "Til toilet, håndvask og bruser på én installationsvæg. Placeringen af armaturer og afløb afstemmes i planen.",
+    "premium_title": "Installationsvæg med vægvarme",
+    "premium_text": "Udvider COMPLETE med en varmekreds i væggen, lyddæmpede afløbsrør og forberedelse til et douchetoilet.",
+    "link": "Se udstyret"
+  },
+  "explore": {
+    "eyebrow": "Inde i væggen",
+    "title_strong": "Hvad hver linje indeholder",
+    "title_light": "Vælg en linje og derefter et nummer",
+    "frame": "Ramme",
+    "line_label": "Udstyrslinje"
+  },
+  "compare": {
+    "eyebrow": "Sammenligning",
+    "title_strong": "Udstyr sammenlignet",
+    "note": "Tabellen viser grundkonfigurationen. Leveringsomfanget fastlægges af tilbuddet og den godkendte plan.",
+    "col_feature": "Udstyr",
+    "row_appliances": "Sanitetsudstyr",
+    "appliances_basic": "Toilet",
+    "appliances_full": "Toilet, håndvask og bruser",
+    "row_water": "Drikkevand",
+    "water_basic": "Mepla, toilettilslutning",
+    "water_complete": "Mepla eller FlowFit",
+    "row_waste": "Spildevand",
+    "row_sound": "Isolering og lydbeskyttelse",
+    "sound_basic": "Udføres på byggepladsen",
+    "sound_complete": "Standardisolering i henhold til projektet",
+    "sound_premium": "Lydbeskyttelse i henhold til projektet",
+    "row_heating": "Vægvarme",
+    "heating_none": "Ingen",
+    "heating_premium": "Varmekreds af PEX-Al-PEX",
+    "row_aquaclean": "Douchetoilet AquaClean",
+    "aquaclean_request": "Forberedelse efter aftale",
+    "aquaclean_included": "Forberedelse inkluderet"
+  },
+  "planning": {
+    "eyebrow": "Planlægning",
+    "title_strong": "Afklares før produktionen",
+    "title_light": "Tre punkter, vi fastlægger sammen med dig",
+    "c1_title": "Ramme og tilslutninger",
+    "c1_text": "Projektplanen fastlægger rammesystemet Geberit GIS eller Duofix, fastgørelsesmålene og tilslutningspunkterne.",
+    "c2_title": "Test og montage",
+    "c2_text": "Tilbuddet angiver de rørkredse, der skal testes på værkstedet, og kontrollen af de samlinger, der udføres på byggepladsen.",
+    "c3_title": "Varme og douchetoilet",
+    "c3_heating": "For vægvarmen aftales varmefladen og den dimensionerende ydelse.",
+    "c3_shower": "For douchetoilettet fastlægges vand- og eltilslutningen."
+  },
+  "process": {
+    "eyebrow": "Forløb",
+    "title_strong": "Fra plantegning",
+    "title_light": "til færdig væg",
+    "s1_title": "Dokumenter",
+    "s1_text": "Du sender os den målsatte plantegning og projektets nøgledata.",
+    "s2_title": "Tilbud og plan",
+    "s2_text": "Tilbuddet og planen fastlægger placeringer, udstyr og leveringsomfang.",
+    "s3_title": "Godkendelse",
+    "s3_text": "Produktionen begynder, når du har godkendt planen.",
+    "s4_title": "Præfabrikation",
+    "s4_text": "Væggen bygges efter mål, og de aftalte rørkredse testes på værkstedet.",
+    "s5_title": "På byggepladsen",
+    "s5_text": "Transport, montage, tilslutninger og beklædning udføres som aftalt i tilbuddet."
+  },
+  "quote": {
+    "eyebrow": "Tilbud",
+    "title_strong": "Dokumenter til dit tilbud",
+    "lede": "Send os disse fire oplysninger, og fortæl os, hvem der står for transport, montage, tilslutninger og beklædning.",
+    "d1": "Målsat plantegning",
+    "d2": "Antal badeværelser",
+    "d3": "Planlagt sanitetsudstyr",
+    "d4": "Montagedato",
+    "cta": "Send dine dokumenter",
+    "mail_subject": "Tilbudsforespørgsel — præfabrikeret sanitetsvæg"
+  },
+  "about": {
+    "eyebrow": "Om os",
+    "title_light": "Schaffhausen, Schweiz",
+    "text": "Vi præfabrikerer sanitetsvægge efter mål til indvendig aptering — fra forvæggen til et enkelt toilet til installationsvæggen med vægvarme. Hver væg bygges efter den godkendte plan for sit projekt."
+  },
+  "footer": {
+    "tagline": "Præfabrikerede sanitetsvægge efter mål.",
+    "col_company": "Virksomhed",
+    "rights": "Tanlas Modul · Schaffhausen, Schweiz",
+    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 og AquaClean er varemærker tilhørende deres respektive ejere. Tanlas Modul er en uafhængig virksomhed."
+  },
+  "notfound": {
+    "title": "Siden blev ikke fundet",
+    "text": "Den side, du leder efter, findes ikke eller er blevet flyttet.",
+    "home": "Tilbage til forsiden"
+  }
+}

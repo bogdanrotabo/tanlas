@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "Tanlas Modul — Esivalmistetut saniteettiseinät mittatilauksena",
+    "description": "Schaffhausenilainen Tanlas Modul esivalmistaa mittatilattuja saniteettiseiniä sisävalmistusvaiheeseen. Kalusteiden ja liitäntöjen paikat määritetään suunnitelmassa ennen valmistusta."
+  },
+  "lang_selector": {
+    "label": "Kieli",
+    "search_placeholder": "Hae kieltä…",
+    "no_matches": "Ei tuloksia"
+  },
+  "nav": {
+    "skip": "Siirry sisältöön",
+    "menu": "Valikko",
+    "close": "Sulje",
+    "modules": "Moduulit",
+    "explore": "Seinän sisällä",
+    "compare": "Vertailu",
+    "planning": "Suunnittelu",
+    "process": "Eteneminen",
+    "about": "Meistä",
+    "contact": "Yhteystiedot",
+    "quote": "Pyydä tarjous",
+    "top": "Takaisin ylös"
+  },
+  "hero": {
+    "place": "Schaffhausen / Sveitsi",
+    "title_strong": "Esivalmistetut saniteettiseinät",
+    "title_light": "Mittatilauksena sisävalmistukseen",
+    "lede": "Saniteettikalusteiden ja liitäntöjen paikat määritetään suunnitelmassa ennen esivalmistusta. Työmaalla putkiasentaja ja kuivarakentaja työskentelevät samoilla asennusmitoilla.",
+    "cta_modules": "Tutustu moduuleihin",
+    "caption": "Esimerkki esiseinästä. Varustelu riippuu projektista.",
+    "dim": "mittatilaus"
+  },
+  "principle": {
+    "eyebrow": "Periaate",
+    "title_strong": "Yksi suunnitelma.",
+    "title_light": "Samat mitat kaikille ammattiryhmille.",
+    "body": "Ennen kuin mitään rakennetaan, suunnitelma määrittää, mihin jokainen kaluste ja jokainen liitäntä tulee. Seinä esivalmistetaan sen jälkeen täsmälleen näillä mitoilla.",
+    "p1_title": "Määritetty suunnitelmassa",
+    "p1_text": "Kalusteiden paikat, kiinnitysmitat ja liitäntäpisteet sovitaan ennen valmistusta.",
+    "p2_title": "Valmistettu mittojen mukaan",
+    "p2_text": "Jokainen seinä tehdään omaa projektiaan varten. Varustelu riippuu projektista.",
+    "p3_title": "Testattu sovitusti",
+    "p3_text": "Tarjouksessa nimetään verstaalla testattavat putkipiirit ja työmaalla tehtävien liitosten tarkastukset."
+  },
+  "modules": {
+    "eyebrow": "Moduulit",
+    "title_strong": "Kolme varustelulinjaa",
+    "title_light": "Yksittäisestä WC:stä kokonaiseen kylpyhuoneeseen",
+    "basic_title": "Esiseinä seinä-WC:lle",
+    "basic_text": "WC-remontteihin, joissa kylpyhuoneen muu asennus säilyy ennallaan. Elementti sisältää piiloasennettavan huuhtelusäiliön, vesiliitännän ja viemäröinnin.",
+    "complete_title": "Asennusseinä kylpyhuoneeseen",
+    "complete_text": "WC:lle, pesualtaalle ja suihkulle samassa asennusseinässä. Hanojen ja viemäreiden paikat sovitaan suunnitelmassa.",
+    "premium_title": "Asennusseinä seinälämmityksellä",
+    "premium_text": "Täydentää COMPLETE-linjaa seinään asennetulla lämmityspiirillä, äänieristetyillä viemäriputkilla ja pesevän WC:n valmiudella.",
+    "link": "Katso varustelu"
+  },
+  "explore": {
+    "eyebrow": "Seinän sisällä",
+    "title_strong": "Mitä kukin linja sisältää",
+    "title_light": "Valitse linja ja sitten numero",
+    "frame": "Runko",
+    "line_label": "Varustelulinja"
+  },
+  "compare": {
+    "eyebrow": "Vertailu",
+    "title_strong": "Varustelun vertailu",
+    "note": "Taulukko näyttää peruskokoonpanon. Toimituksen laajuus määräytyy tarjouksen ja hyväksytyn suunnitelman mukaan.",
+    "col_feature": "Varustelu",
+    "row_appliances": "Saniteettikalusteet",
+    "appliances_basic": "WC",
+    "appliances_full": "WC, pesuallas ja suihku",
+    "row_water": "Käyttövesi",
+    "water_basic": "Mepla, WC-liitäntä",
+    "water_complete": "Mepla tai FlowFit",
+    "row_waste": "Jätevesi",
+    "row_sound": "Eristys ja äänieristys",
+    "sound_basic": "Toteutetaan työmaalla",
+    "sound_complete": "Vakioeristys projektin mukaan",
+    "sound_premium": "Äänieristystoimet projektin mukaan",
+    "row_heating": "Seinälämmitys",
+    "heating_none": "Ei",
+    "heating_premium": "Lämmityspiiri PEX-Al-PEX-putkesta",
+    "row_aquaclean": "Pesevä WC AquaClean",
+    "aquaclean_request": "Valmius pyynnöstä",
+    "aquaclean_included": "Valmius sisältyy"
+  },
+  "planning": {
+    "eyebrow": "Suunnittelu",
+    "title_strong": "Selvitettävä ennen valmistusta",
+    "title_light": "Kolme asiaa, jotka sovimme kanssasi",
+    "c1_title": "Runko ja liitännät",
+    "c1_text": "Projektisuunnitelma määrittää runkojärjestelmän Geberit GIS tai Duofix, kiinnitysmitat ja liitäntäpisteet.",
+    "c2_title": "Testaus ja asennus",
+    "c2_text": "Tarjouksessa nimetään verstaalla testattavat putkipiirit ja työmaalla tehtävien liitosten tarkastukset.",
+    "c3_title": "Lämmitys ja pesevä WC",
+    "c3_heating": "Seinälämmitykselle sovitaan lämmityspinta-ala ja mitoitusteho.",
+    "c3_shower": "Pesevälle WC:lle määritetään vesi- ja sähköliitäntä."
+  },
+  "process": {
+    "eyebrow": "Eteneminen",
+    "title_strong": "Pohjapiirroksesta",
+    "title_light": "valmiiseen seinään",
+    "s1_title": "Asiakirjat",
+    "s1_text": "Lähetät meille mitoitetun pohjapiirroksen ja projektisi keskeiset tiedot.",
+    "s2_title": "Tarjous ja suunnitelma",
+    "s2_text": "Tarjous ja suunnitelma määrittävät paikat, varustelun ja toimituksen laajuuden.",
+    "s3_title": "Hyväksyntä",
+    "s3_text": "Valmistus alkaa, kun olet hyväksynyt suunnitelman.",
+    "s4_title": "Esivalmistus",
+    "s4_text": "Seinä rakennetaan mittojen mukaan, ja sovitut putkipiirit testataan verstaalla.",
+    "s5_title": "Työmaalla",
+    "s5_text": "Kuljetus, asennus, liitännät ja levytys tehdään tarjouksessa sovitulla tavalla."
+  },
+  "quote": {
+    "eyebrow": "Tarjous",
+    "title_strong": "Asiakirjat tarjousta varten",
+    "lede": "Lähetä meille nämä neljä tietoa ja kerro, kuka vastaa kuljetuksesta, asennuksesta, liitännöistä ja levytyksestä.",
+    "d1": "Mitoitettu pohjapiirros",
+    "d2": "Kylpyhuoneiden määrä",
+    "d3": "Suunnitellut kalusteet",
+    "d4": "Asennuspäivä",
+    "cta": "Lähetä asiakirjat",
+    "mail_subject": "Tarjouspyyntö — esivalmistettu saniteettiseinä"
+  },
+  "about": {
+    "eyebrow": "Meistä",
+    "title_light": "Schaffhausen, Sveitsi",
+    "text": "Esivalmistamme mittatilattuja saniteettiseiniä sisävalmistusvaiheeseen — yksittäisen WC:n esiseinästä seinälämmityksellä varustettuun asennusseinään. Jokainen seinä rakennetaan projektinsa hyväksytyn suunnitelman mukaan."
+  },
+  "footer": {
+    "tagline": "Esivalmistetut saniteettiseinät mittatilauksena.",
+    "col_company": "Yritys",
+    "rights": "Tanlas Modul · Schaffhausen, Sveitsi",
+    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 ja AquaClean ovat omistajiensa tavaramerkkejä. Tanlas Modul on itsenäinen yritys."
+  },
+  "notfound": {
+    "title": "Sivua ei löytynyt",
+    "text": "Etsimääsi sivua ei ole tai se on siirretty.",
+    "home": "Takaisin etusivulle"
+  }
+}

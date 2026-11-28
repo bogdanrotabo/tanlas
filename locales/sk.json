@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "Tanlas Modul — Prefabrikované sanitárne steny na mieru",
+    "description": "Tanlas Modul zo Schaffhausenu prefabrikuje sanitárne steny na mieru pre dokončovanie interiérov. Polohy zariaďovacích predmetov a prípojok sa určujú v pláne pred výrobou."
+  },
+  "lang_selector": {
+    "label": "Jazyk",
+    "search_placeholder": "Hľadať jazyk…",
+    "no_matches": "Žiadne výsledky"
+  },
+  "nav": {
+    "skip": "Prejsť na obsah",
+    "menu": "Menu",
+    "close": "Zavrieť",
+    "modules": "Moduly",
+    "explore": "Vnútri steny",
+    "compare": "Porovnanie",
+    "planning": "Plánovanie",
+    "process": "Postup",
+    "about": "O nás",
+    "contact": "Kontakt",
+    "quote": "Vyžiadať ponuku",
+    "top": "Späť hore"
+  },
+  "hero": {
+    "place": "Schaffhausen / Švajčiarsko",
+    "title_strong": "Prefabrikované sanitárne steny",
+    "title_light": "Na mieru pre dokončovanie interiérov",
+    "lede": "Polohy zariaďovacích predmetov a prípojok sa určujú v pláne ešte pred prefabrikáciou. Na stavbe potom inštalatér a sadrokartonár pracujú s rovnakými montážnymi rozmermi.",
+    "cta_modules": "Pozrieť moduly",
+    "caption": "Príklad predsteny. Vybavenie závisí od projektu.",
+    "dim": "na mieru"
+  },
+  "principle": {
+    "eyebrow": "Princíp",
+    "title_strong": "Jeden plán.",
+    "title_light": "Rovnaké rozmery pre všetky remeslá.",
+    "body": "Skôr než sa začne stavať, plán určí, kde bude každý zariaďovací predmet a každá prípojka. Stena sa potom prefabrikuje presne na tieto rozmery.",
+    "p1_title": "Určené v pláne",
+    "p1_text": "Polohy zariaďovacích predmetov, upevňovacie rozmery a pripojovacie body sa odsúhlasia pred výrobou.",
+    "p2_title": "Vyrobené na mieru",
+    "p2_text": "Každá stena vzniká pre svoj projekt. Vybavenie závisí od projektu.",
+    "p3_title": "Skúšané podľa dohody",
+    "p3_text": "Ponuka uvádza potrubné okruhy skúšané v dielni a kontroly spojov vykonávaných na stavbe."
+  },
+  "modules": {
+    "eyebrow": "Moduly",
+    "title_strong": "Tri rady vybavenia",
+    "title_light": "Od jedného WC po kompletnú kúpeľňu",
+    "basic_title": "Predstena pre závesné WC",
+    "basic_text": "Pre prestavby WC, pri ktorých ostatná inštalácia kúpeľne zostáva zachovaná. Prvok zahŕňa podomietkovú splachovaciu nádržku, prípojku vody a odpad.",
+    "complete_title": "Inštalačná stena pre kúpeľňu",
+    "complete_text": "Pre WC, umývadlo a sprchu na jednej inštalačnej stene. Polohy armatúr a odpadov sa odsúhlasia v pláne.",
+    "premium_title": "Inštalačná stena so stenovým vykurovaním",
+    "premium_text": "Dopĺňa COMPLETE o vykurovací okruh v stene, odhlučnené odpadové potrubie a prípravu pre sprchovacie WC.",
+    "link": "Zobraziť vybavenie"
+  },
+  "explore": {
+    "eyebrow": "Vnútri steny",
+    "title_strong": "Čo obsahuje každý rad",
+    "title_light": "Vyberte rad, potom číslo",
+    "frame": "Rám",
+    "line_label": "Rad vybavenia"
+  },
+  "compare": {
+    "eyebrow": "Porovnanie",
+    "title_strong": "Porovnanie vybavenia",
+    "note": "Tabuľka ukazuje základnú konfiguráciu. Rozsah dodávky určujú ponuka a schválený plán.",
+    "col_feature": "Vybavenie",
+    "row_appliances": "Zariaďovacie predmety",
+    "appliances_basic": "WC",
+    "appliances_full": "WC, umývadlo a sprcha",
+    "row_water": "Pitná voda",
+    "water_basic": "Mepla, prípojka WC",
+    "water_complete": "Mepla alebo FlowFit",
+    "row_waste": "Odpadová voda",
+    "row_sound": "Izolácia a ochrana proti hluku",
+    "sound_basic": "Zabezpečiť na stavbe",
+    "sound_complete": "Štandardná izolácia podľa projektu",
+    "sound_premium": "Protihlukové opatrenia podľa projektu",
+    "row_heating": "Stenové vykurovanie",
+    "heating_none": "Bez",
+    "heating_premium": "Vykurovací okruh z PEX-Al-PEX",
+    "row_aquaclean": "Sprchovacie WC AquaClean",
+    "aquaclean_request": "Príprava na vyžiadanie",
+    "aquaclean_included": "Príprava je súčasťou"
+  },
+  "planning": {
+    "eyebrow": "Plánovanie",
+    "title_strong": "Ujasniť pred výrobou",
+    "title_light": "Tri body, ktoré s vami stanovíme",
+    "c1_title": "Rám a prípojky",
+    "c1_text": "Projektový plán určuje rámový systém Geberit GIS alebo Duofix, upevňovacie rozmery a pripojovacie body.",
+    "c2_title": "Skúšky a montáž",
+    "c2_text": "Ponuka uvádza potrubné okruhy, ktoré sa skúšajú v dielni, a kontroly spojov vykonávaných na stavbe.",
+    "c3_title": "Vykurovanie a sprchovacie WC",
+    "c3_heating": "Pri stenovom vykurovaní sa dohodne vykurovacia plocha a návrhový výkon.",
+    "c3_shower": "Pri sprchovacom WC sa určí prípojka vody a elektriny."
+  },
+  "process": {
+    "eyebrow": "Postup",
+    "title_strong": "Od pôdorysu",
+    "title_light": "k hotovej stene",
+    "s1_title": "Podklady",
+    "s1_text": "Pošlete nám okótovaný pôdorys a základné údaje o projekte.",
+    "s2_title": "Ponuka a plán",
+    "s2_text": "Ponuka a plán určujú polohy, vybavenie a rozsah dodávky.",
+    "s3_title": "Schválenie",
+    "s3_text": "Výroba sa začína, len čo plán schválite.",
+    "s4_title": "Prefabrikácia",
+    "s4_text": "Stena sa vyrobí na mieru a dohodnuté potrubné okruhy sa vyskúšajú v dielni.",
+    "s5_title": "Na stavbe",
+    "s5_text": "Doprava, montáž, prípojky a opláštenie prebiehajú podľa dohody v ponuke."
+  },
+  "quote": {
+    "eyebrow": "Ponuka",
+    "title_strong": "Podklady pre vašu ponuku",
+    "lede": "Pošlite nám tieto štyri údaje a uveďte, kto zabezpečí dopravu, montáž, prípojky a opláštenie.",
+    "d1": "Okótovaný pôdorys",
+    "d2": "Počet kúpeľní",
+    "d3": "Plánované zariaďovacie predmety",
+    "d4": "Termín montáže",
+    "cta": "Odoslať podklady",
+    "mail_subject": "Dopyt — prefabrikovaná sanitárna stena"
+  },
+  "about": {
+    "eyebrow": "O nás",
+    "title_light": "Schaffhausen, Švajčiarsko",
+    "text": "Prefabrikujeme sanitárne steny na mieru pre dokončovanie interiérov — od predsteny pre jedno WC po inštalačnú stenu so stenovým vykurovaním. Každá stena sa stavia podľa schváleného plánu svojho projektu."
+  },
+  "footer": {
+    "tagline": "Prefabrikované sanitárne steny na mieru.",
+    "col_company": "Spoločnosť",
+    "rights": "Tanlas Modul · Schaffhausen, Švajčiarsko",
+    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 a AquaClean sú ochranné známky príslušných vlastníkov. Tanlas Modul je nezávislá spoločnosť."
+  },
+  "notfound": {
+    "title": "Stránka sa nenašla",
+    "text": "Stránka, ktorú hľadáte, neexistuje alebo bola presunutá.",
+    "home": "Späť na úvodnú stránku"
+  }
+}
