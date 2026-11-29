@@ -60,7 +60,8 @@
     "duofix_text": "Kattoon asti ulottuva Duofix-seinä WC:lle, pesualtaalle, pesukoneelle ja kylpyammeelle. Pyynnöstä yhdistettynä GIS-elementteihin.",
     "link": "Katso varustelu",
     "plan_link": "Suunnittele seinä",
-    "addon": "Geberit-paneelilla tehty verhous ja saniteettikalusteiden asennus pyynnöstä."
+    "addon": "Geberit-paneelilla tehty verhous ja saniteettikalusteiden asennus pyynnöstä.",
+    "addon2": "Vesiputkien lämpöeristys ja ääneneristys pyynnöstä."
   },
   "explore": {
     "eyebrow": "Seinän sisällä",

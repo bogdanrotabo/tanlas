@@ -60,7 +60,8 @@
     "duofix_text": "Une paroi Duofix jusqu'au plafond pour WC, lavabo, lave-linge et baignoire. Combinée sur demande avec des éléments GIS.",
     "link": "Voir l'équipement",
     "plan_link": "Planifier la paroi",
-    "addon": "Habillage par panneau Geberit et pose des sanitaires sur demande."
+    "addon": "Habillage par panneau Geberit et pose des sanitaires sur demande.",
+    "addon2": "Isolation thermique des conduites d'eau et isolation phonique sur demande."
   },
   "explore": {
     "eyebrow": "Dans la paroi",

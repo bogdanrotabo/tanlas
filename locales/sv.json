@@ -60,7 +60,8 @@
     "duofix_text": "En Duofix-vägg ända upp till taket för wc, tvättställ, tvättmaskin och badkar. På begäran kombinerad med GIS-element.",
     "link": "Visa utrustningen",
     "plan_link": "Planera väggen själv",
-    "addon": "Beklädnad med Geberit-panel och montering av sanitetsporslin på begäran."
+    "addon": "Beklädnad med Geberit-panel och montering av sanitetsporslin på begäran.",
+    "addon2": "Värmeisolering av vattenledningarna och ljudisolering på begäran."
   },
   "explore": {
     "eyebrow": "Inuti väggen",

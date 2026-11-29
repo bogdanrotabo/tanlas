@@ -60,7 +60,8 @@
     "duofix_text": "Duofix siena līdz griestiem tualetei, izlietnei, veļas mašīnai un vannai. Pēc pieprasījuma kopā ar GIS elementiem.",
     "link": "Skatīt aprīkojumu",
     "plan_link": "Plānojiet sienu",
-    "addon": "Apdare ar Geberit paneli un santehnikas uzstādīšana pēc pieprasījuma."
+    "addon": "Apdare ar Geberit paneli un santehnikas uzstādīšana pēc pieprasījuma.",
+    "addon2": "Ūdens cauruļu siltumizolācija un skaņas izolācija pēc pieprasījuma."
   },
   "explore": {
     "eyebrow": "Sienas iekšpusē",

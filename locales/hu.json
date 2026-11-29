@@ -60,7 +60,8 @@
     "duofix_text": "Mennyezetig érő Duofix fal WC-hez, mosdóhoz, mosógéphez és kádhoz. Igény szerint GIS elemekkel kombinálva.",
     "link": "Felszereltség megtekintése",
     "plan_link": "Tervezze meg a falat",
-    "addon": "Geberit panelburkolat és a szaniterek beszerelése igény szerint."
+    "addon": "Geberit panelburkolat és a szaniterek beszerelése igény szerint.",
+    "addon2": "A vízvezetékek hőszigetelése és hangszigetelés igény szerint."
   },
   "explore": {
     "eyebrow": "A fal belseje",
