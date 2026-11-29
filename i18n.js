@@ -31,7 +31,7 @@
   ];
   var RTL_LANGS = ["ar"];
   var DEFAULT = (window.TanlasLang && window.TanlasLang.DEFAULT) || "de";
-  var VERSION = "8";
+  var VERSION = "9";
   var cache = {};
 
   function getPath(obj, path) {
@@ -73,9 +73,10 @@
     // The tab title and the description a search engine shows belong to the
     // language as much as the headline does.
     var page = document.documentElement.getAttribute("data-page") || "home";
-    var title = getPath(dict, page === "notfound" ? "notfound.title" : "meta.title");
+    var group = page === "planner" ? "planner.meta_" : "meta.";
+    var title = getPath(dict, page === "notfound" ? "notfound.title" : group + "title");
     if (title) document.title = page === "notfound" ? title + " — Tanlas Modul" : title;
-    var desc = getPath(dict, "meta.description");
+    var desc = getPath(dict, group + "description");
     var meta = document.querySelector('meta[name="description"]');
     if (desc && meta && page !== "notfound") meta.setAttribute("content", desc);
 

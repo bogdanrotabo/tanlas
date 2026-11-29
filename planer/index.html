@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="de" dir="ltr" data-page="planner">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-WZRJfWvsnNCPcxzZwvyhovnZGqhZaC+8gPGPRbx6wTk='; style-src 'self'; img-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Wandplaner — Tanlas Modul</title>
+<meta name="description" content="Planen Sie Ihre Vorwand selbst: Masse, Geberit GIS oder Duofix, raumhohe Teile und die Positionen der Sanitärapparate. Den Plan senden Sie uns als Anfrage.">
+<link rel="canonical" href="https://tanlas.ch/planer/">
+<meta name="theme-color" content="#0c2b30">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tanlas Modul">
+<meta property="og:locale" content="de_CH">
+<meta property="og:title" content="Wandplaner — Tanlas Modul">
+<meta property="og:description" content="Planen Sie Ihre Vorwand selbst: Masse, Geberit GIS oder Duofix, raumhohe Teile und die Positionen der Sanitärapparate. Den Plan senden Sie uns als Anfrage.">
+<meta property="og:url" content="https://tanlas.ch/planer/">
+<meta property="og:image" content="https://tanlas.ch/og-image.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="/styles.css?v=9">
+<script>document.documentElement.classList.add("js");</script>
+<script src="/lang.js?v=9"></script>
+</head>
+<body class="pl-page">
+
+<a class="skip" href="#main" data-i18n="nav.skip">Zum Inhalt springen</a>
+
+<header class="hdr hdr--slim" id="top">
+  <div class="hdr__top wrap">
+    <a class="brand" href="/" aria-label="Tanlas Modul">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <path class="brand__frame" d="M4 28V14h12V4h12v24z"/>
+        <path class="brand__pipe" d="M9 28v-8h13V9"/>
+      </svg>
+      <span class="brand__name"><b>TANLAS</b><i>MODUL</i></span>
+    </a>
+
+    <nav class="hdr__meta" aria-label="Tanlas Modul">
+      <a href="/#modules" data-i18n="nav.modules">Module</a>
+      <a href="/#contact" data-i18n="nav.contact">Kontakt</a>
+    </nav>
+
+    <div class="lang-switcher">
+      <button class="lang-btn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPanel" data-i18n-label="lang_selector.label" aria-label="Sprache">
+        <svg class="lang-btn__globe" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg>
+        <span id="langBtnFlag"><img class="flagimg" src="/flags/de.png" alt="" decoding="async"></span>
+        <span class="lang-btn__label" id="langBtnLabel">Deutsch</span>
+        <span class="code" id="langBtnCode">DE</span>
+      </button>
+      <div class="lang-panel" id="langPanel">
+        <button type="button" class="lang-panel-close" id="langPanelClose" data-i18n-label="nav.close" aria-label="Schliessen">✕</button>
+        <input class="lang-search" id="langSearch" type="text" data-i18n-placeholder="lang_selector.search_placeholder" placeholder="Sprache suchen…" autocomplete="off" data-i18n-label="lang_selector.search_placeholder" aria-label="Sprache suchen…">
+        <div class="lang-list" id="langList"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="pl">
+  <div class="wrap pl__head">
+    <p class="eyebrow"><span class="eyebrow__n" data-i18n="lines.custom">PERSONALISIERT</span><span data-i18n="planner.eyebrow">Wandplaner</span></p>
+    <h1 class="h-pair">
+      <strong data-i18n="planner.title_strong">Ihre Wand planen</strong>
+      <span data-i18n="planner.title_light">Masse, System und Apparate</span>
+    </h1>
+    <p class="lede" data-i18n="planner.intro">Legen Sie die Masse der Vorwand fest, wählen Sie Geberit GIS oder Duofix und setzen Sie die Apparate an ihren Platz. Die Zeichnung wird laufend vermasst.</p>
+    <p class="pl__noprice"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg><span data-i18n="planner.no_prices">Der Planer zeigt keine Preise. Die Offerte erstellen wir, nachdem wir Ihren Plan geprüft haben.</span></p>
+  </div>
+
+  <div class="wrap pl__bar">
+    <div class="pl-walls" id="plWalls" role="group" data-i18n-label="planner.walls" aria-label="Wände"></div>
+    <div class="pl-wallbtns">
+      <button type="button" class="pl-mini" id="plAddWall"><span aria-hidden="true">+</span> <span data-i18n="planner.add_wall">Neue Wand</span></button>
+      <button type="button" class="pl-mini" id="plDupWall" data-i18n="planner.dup_wall">Duplizieren</button>
+      <button type="button" class="pl-mini" id="plDelWall" data-i18n="planner.del_wall">Löschen</button>
+    </div>
+  </div>
+
+  <div class="wrap pl__grid">
+    <div class="pl__stage blueprint">
+      <svg class="pl-svg" id="plSvg" viewBox="0 0 400 300" role="img" focusable="false"></svg>
+      <p class="pl__tip" data-i18n="planner.drag_hint">Ziehen Sie einen Apparat, um ihn zu verschieben. Mit den Pfeiltasten: 1 cm, mit Umschalt: 10 cm.</p>
+    </div>
+
+    <div class="pl__panel">
+      <div class="pl-steps" id="plSteps" role="tablist" data-i18n-label="planner.steps" aria-label="Schritte">
+        <button type="button" role="tab" id="plStep_wall" aria-controls="plPane_wall"><b>1</b> <span data-i18n="planner.step_wall">Wand</span></button>
+        <button type="button" role="tab" id="plStep_objects" aria-controls="plPane_objects"><b>2</b> <span data-i18n="planner.step_objects">Apparate</span></button>
+        <button type="button" role="tab" id="plStep_finish" aria-controls="plPane_finish"><b>3</b> <span data-i18n="planner.step_finish">Abschliessen</span></button>
+      </div>
+
+      <!-- 1 · the wall -->
+      <section class="pl-pane" id="plPane_wall" role="tabpanel" aria-labelledby="plStep_wall">
+        <label class="pl-f"><span data-i18n="planner.name">Name der Wand</span><input type="text" id="plName" maxlength="40" autocomplete="off"></label>
+
+        <fieldset class="pl-f">
+          <legend data-i18n="planner.system">Installationssystem</legend>
+          <div class="pl-radios">
+            <label><input type="radio" name="plSys" id="plSysGis"> Geberit GIS</label>
+            <label><input type="radio" name="plSys" id="plSysDuo"> Geberit Duofix</label>
+          </div>
+        </fieldset>
+
+        <fieldset class="pl-f">
+          <legend data-i18n="planner.base">Bauart der Wand dahinter</legend>
+          <div class="pl-radios">
+            <label><input type="radio" name="plBase" id="plBaseSolid"> <span data-i18n="planner.base_solid">Massivwand</span></label>
+            <label><input type="radio" name="plBase" id="plBaseLight"> <span data-i18n="planner.base_light">Leichtbauwand</span></label>
+          </div>
+        </fieldset>
+
+        <div class="pl-row">
+          <label class="pl-f"><span data-i18n="planner.room_height">Raumhöhe</span><span class="pl-in"><input type="number" id="plRoom" min="200" max="400" step="1" inputmode="numeric"><i>cm</i></span></label>
+          <label class="pl-f"><span data-i18n="planner.prewall_height">Höhe der Vorwand</span><span class="pl-in"><input type="number" id="plPh" min="82" max="400" step="1" inputmode="numeric"><i>cm</i></span></label>
+          <label class="pl-f"><span data-i18n="planner.depth">Tiefe der Vorwand</span><span class="pl-in"><input type="number" id="plDepth" min="12" max="40" step="1" inputmode="numeric"><i>cm</i></span></label>
+        </div>
+
+        <fieldset class="pl-f">
+          <legend data-i18n="planner.fixing">Seitlich befestigt</legend>
+          <div class="pl-radios">
+            <label><input type="checkbox" id="plFixL"> <span data-i18n="planner.fix_left">links</span></label>
+            <label><input type="checkbox" id="plFixR"> <span data-i18n="planner.fix_right">rechts</span></label>
+          </div>
+        </fieldset>
+
+        <div class="pl-f">
+          <p class="pl-legend"><span data-i18n="planner.segments">Abschnitte</span> · <span data-i18n="planner.total_width">Gesamtbreite</span> <b id="plWidth"></b></p>
+          <p class="pl-help" data-i18n="planner.segments_help">Jeder Abschnitt ist teilhoch (Höhe der Vorwand) oder raumhoch, zum Beispiel für eine Dusche.</p>
+          <div id="plSegs"></div>
+          <button type="button" class="pl-mini" id="plAddSeg"><span aria-hidden="true">+</span> <span data-i18n="planner.add_segment">Abschnitt hinzufügen</span></button>
+        </div>
+
+        <button type="button" class="btn btn--dark pl-next" id="plNext1"><span data-i18n="planner.next_objects">Weiter zu den Apparaten</span></button>
+      </section>
+
+      <!-- 2 · the appliances -->
+      <section class="pl-pane" id="plPane_objects" role="tabpanel" aria-labelledby="plStep_objects" hidden>
+        <p class="pl-legend" data-i18n="planner.add">Apparat hinzufügen</p>
+        <div class="pl-palette" id="plPalette"></div>
+
+        <div class="pl-sel">
+          <p class="pl-help" id="plNoSel" data-i18n="planner.none_selected">Wählen Sie einen Apparat in der Zeichnung, um seine Masse zu ändern.</p>
+          <div id="plEdit" hidden>
+            <p class="pl-legend"><b id="plSelName"></b></p>
+            <div class="pl-row">
+              <label class="pl-f"><span data-i18n="planner.pos_x">Achse ab linkem Rand</span><span class="pl-in"><input type="number" id="plX" step="1" inputmode="numeric"><i>cm</i></span></label>
+              <label class="pl-f"><span data-i18n="planner.height">Einbauhöhe ab fertigem Boden</span><span class="pl-in"><input type="number" id="plH" step="1" inputmode="numeric"><i>cm</i></span></label>
+            </div>
+            <p class="pl-help"><span id="plHint"></span> <button type="button" class="pl-link" id="plRecH" data-i18n="planner.use_recommended">Empfohlene Höhe setzen</button></p>
+            <button type="button" class="pl-mini pl-mini--warn" id="plDelObj" data-i18n="planner.delete_object">Apparat entfernen</button>
+          </div>
+        </div>
+
+        <ul class="pl-problems" id="plProblems" aria-live="polite"></ul>
+        <button type="button" class="btn btn--dark pl-next" id="plNext2"><span data-i18n="planner.next_finish">Weiter zum Abschluss</span></button>
+      </section>
+
+      <!-- 3 · the plan, and sending it -->
+      <section class="pl-pane" id="plPane_finish" role="tabpanel" aria-labelledby="plStep_finish" hidden>
+        <p class="pl-legend" data-i18n="planner.summary_title">Ihr Plan</p>
+        <div class="pl-sum" id="plSummary"></div>
+
+        <div class="pl-out">
+          <button type="button" class="pl-mini" id="plSvgDl" data-i18n="planner.download_svg">Zeichnung herunterladen</button>
+          <button type="button" class="pl-mini" id="plPrint" data-i18n="planner.print">Drucken oder als PDF sichern</button>
+          <button type="button" class="pl-mini" id="plCopyLink" data-i18n="planner.copy_link">Link zum Plan kopieren</button>
+        </div>
+
+        <p class="pl-legend" data-i18n="planner.send">Anfrage senden</p>
+        <p class="pl-help" data-i18n="planner.send_help">Die Nachricht enthält Ihren Plan und einen Link, mit dem wir ihn genau so öffnen. Fügen Sie gerne die heruntergeladene Zeichnung an.</p>
+        <div class="pl-send">
+          <a class="btn btn--tq" id="plMail" href="mailto:info@tanlas.ch"><span data-i18n="send.mail_app">E-Mail-Programm auf diesem Gerät</span></a>
+          <a class="btn btn--line" id="plGmail" href="https://mail.google.com/" target="_blank" rel="noopener noreferrer">Gmail</a>
+          <a class="btn btn--line" id="plOutlook" href="https://outlook.live.com/" target="_blank" rel="noopener noreferrer">Outlook</a>
+          <button type="button" class="btn btn--line" id="plCopyText"><span data-i18n="planner.copy_text">Text kopieren</span></button>
+        </div>
+        <p class="pl-status" id="plStatus" role="status" aria-live="polite"></p>
+        <button type="button" class="pl-link pl-reset" id="plReset" data-i18n="planner.reset">Neu beginnen</button>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer class="pl-ftr wrap">
+  <a class="arrow" href="/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span data-i18n="notfound.home">Zur Startseite</span></a>
+  <p class="ftr__tm" data-i18n="footer.trademarks">Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 und AquaClean sind Marken ihrer jeweiligen Inhaber. Tanlas Modul ist ein unabhängiges Unternehmen.</p>
+</footer>
+
+<script src="/i18n.js?v=9"></script>
+<script src="/planner.js?v=9"></script>
+</body>
+</html>

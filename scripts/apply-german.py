@@ -80,8 +80,9 @@ def apply(page, de):
     if 'data-page="notfound"' in s:
         title = get(de, "notfound.title") + " — Tanlas Modul"
     else:
-        title = get(de, "meta.title")
-        desc = get(de, "meta.description")
+        group = "planner.meta_" if 'data-page="planner"' in s else "meta."
+        title = get(de, group + "title")
+        desc = get(de, group + "description")
         s = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m: m.group(1) + attr(desc) + m.group(2), s, count=1)
         s = re.sub(r'(<meta property="og:title" content=")[^"]*(")', lambda m: m.group(1) + attr(title) + m.group(2), s, count=1)
         s = re.sub(r'(<meta property="og:description" content=")[^"]*(")', lambda m: m.group(1) + attr(desc) + m.group(2), s, count=1)
@@ -101,5 +102,5 @@ def apply(page, de):
 
 if __name__ == "__main__":
     de = load("de")
-    for page in ("index.html", "404.html"):
+    for page in ("index.html", "404.html", "planer/index.html"):
         apply(page, de)
