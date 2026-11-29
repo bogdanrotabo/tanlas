@@ -268,7 +268,7 @@ html[dir="rtl"] .arrow:hover svg { transform: scaleX(-1) translateX(5px); }
 .w-water path { fill: none; stroke: var(--tq); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
 
 .w-waste path { fill: none; stroke: #8a9aa0; stroke-width: 12; stroke-linecap: round; stroke-linejoin: round; }
-.w-waste circle { fill: var(--petrol); stroke: #8a9aa0; stroke-width: 7; }
+.w-waste circle { fill: var(--petrol); stroke: #8a9aa0; stroke-width: 12; }
 .w-waste .w-sleeve path { stroke: rgba(1, 190, 184, .3); stroke-width: 26; }
 
 .w-heat path { fill: none; stroke: var(--amber); stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
