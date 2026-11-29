@@ -158,7 +158,7 @@
     "basic": "BASIC",
     "standard": "STANDARD",
     "custom": "PERSONOITU",
-    "duofix": "DUOFIX / GIS"
+    "duofix": "DUOFIX"
   },
   "planner": {
     "meta_title": "Seinäsuunnittelija — Tanlas Modul",

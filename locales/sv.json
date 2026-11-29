@@ -158,7 +158,7 @@
     "basic": "BASIC",
     "standard": "STANDARD",
     "custom": "PERSONANPASSAD",
-    "duofix": "DUOFIX / GIS"
+    "duofix": "DUOFIX"
   },
   "planner": {
     "meta_title": "Väggplanerare — Tanlas Modul",
