@@ -44,7 +44,9 @@
     "p2_title": "Ehitatud mõõtude järgi",
     "p2_text": "Iga sein tehakse oma projekti jaoks. Varustus sõltub projektist.",
     "p3_title": "Katsetatud kokkulepitult",
-    "p3_text": "Pakkumises on nimetatud töökojas katsetatavad toruringid ja ehitusplatsil tehtavate ühenduste kontrollid."
+    "p3_text": "Pakkumises on nimetatud töökojas katsetatavad toruringid ja ehitusplatsil tehtavate ühenduste kontrollid.",
+    "p4_title": "Tarne ja paigaldus ehitusplatsil",
+    "p4_text": "Toome seinad ehitusplatsile ja paigaldame need kohapeal."
   },
   "modules": {
     "eyebrow": "Moodulid",

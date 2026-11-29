@@ -44,7 +44,9 @@
     "p2_title": "Bygget efter mål",
     "p2_text": "Hver væg laves til sit projekt. Udstyret afhænger af projektet.",
     "p3_title": "Testet som aftalt",
-    "p3_text": "Tilbuddet angiver de rørkredse, der testes på værkstedet, og kontrollen af de samlinger, der udføres på byggepladsen."
+    "p3_text": "Tilbuddet angiver de rørkredse, der testes på værkstedet, og kontrollen af de samlinger, der udføres på byggepladsen.",
+    "p4_title": "Levering og montering på byggepladsen",
+    "p4_text": "Vi leverer væggene til byggepladsen og monterer dem på stedet."
   },
   "modules": {
     "eyebrow": "Moduler",

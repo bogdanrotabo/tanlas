@@ -44,7 +44,9 @@
     "p2_title": "Vyrobeno na míru",
     "p2_text": "Každá stěna vzniká pro svůj projekt. Vybavení se řídí projektem.",
     "p3_title": "Zkoušeno podle dohody",
-    "p3_text": "Nabídka uvádí potrubní okruhy zkoušené v dílně a kontroly spojů prováděných na stavbě."
+    "p3_text": "Nabídka uvádí potrubní okruhy zkoušené v dílně a kontroly spojů prováděných na stavbě.",
+    "p4_title": "Dodání a montáž na stavbě",
+    "p4_text": "Stěny dodáme na stavbu a namontujeme je na místě."
   },
   "modules": {
     "eyebrow": "Moduly",

@@ -44,7 +44,9 @@
     "p2_title": "Byggd efter mått",
     "p2_text": "Varje vägg tillverkas för sitt projekt. Utrustningen beror på projektet.",
     "p3_title": "Provad enligt överenskommelse",
-    "p3_text": "Offerten anger vilka rörkretsar som provas i verkstaden och kontrollerna av de anslutningar som görs på byggplatsen."
+    "p3_text": "Offerten anger vilka rörkretsar som provas i verkstaden och kontrollerna av de anslutningar som görs på byggplatsen.",
+    "p4_title": "Leverans och montering på byggarbetsplatsen",
+    "p4_text": "Vi levererar väggarna till byggarbetsplatsen och monterar dem på plats."
   },
   "modules": {
     "eyebrow": "Moduler",

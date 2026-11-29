@@ -44,7 +44,9 @@
     "p2_title": "Izdelano po meri",
     "p2_text": "Vsaka stena je narejena za svoj projekt. Oprema je odvisna od projekta.",
     "p3_title": "Preizkušeno po dogovoru",
-    "p3_text": "Ponudba navaja cevne kroge, preizkušene v delavnici, in preglede spojev, izvedenih na gradbišču."
+    "p3_text": "Ponudba navaja cevne kroge, preizkušene v delavnici, in preglede spojev, izvedenih na gradbišču.",
+    "p4_title": "Dostava in montaža na gradbišču",
+    "p4_text": "Stene dostavimo na gradbišče in jih tam tudi montiramo."
   },
   "modules": {
     "eyebrow": "Moduli",

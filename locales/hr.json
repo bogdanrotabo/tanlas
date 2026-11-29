@@ -44,7 +44,9 @@
     "p2_title": "Izrađeno po mjeri",
     "p2_text": "Svaki zid izrađuje se za svoj projekt. Oprema ovisi o projektu.",
     "p3_title": "Ispitano prema dogovoru",
-    "p3_text": "Ponuda navodi cijevne krugove ispitane u radionici i provjere spojeva izvedenih na gradilištu."
+    "p3_text": "Ponuda navodi cijevne krugove ispitane u radionici i provjere spojeva izvedenih na gradilištu.",
+    "p4_title": "Isporuka i montaža na gradilištu",
+    "p4_text": "Zidove isporučujemo na gradilište i ondje ih montiramo."
   },
   "modules": {
     "eyebrow": "Moduli",

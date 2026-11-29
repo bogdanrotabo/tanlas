@@ -44,7 +44,9 @@
     "p2_title": "Vyrobené na mieru",
     "p2_text": "Každá stena vzniká pre svoj projekt. Vybavenie závisí od projektu.",
     "p3_title": "Skúšané podľa dohody",
-    "p3_text": "Ponuka uvádza potrubné okruhy skúšané v dielni a kontroly spojov vykonávaných na stavbe."
+    "p3_text": "Ponuka uvádza potrubné okruhy skúšané v dielni a kontroly spojov vykonávaných na stavbe.",
+    "p4_title": "Dodanie a montáž na stavbe",
+    "p4_text": "Steny dodáme na stavbu a namontujeme ich na mieste."
   },
   "modules": {
     "eyebrow": "Moduly",

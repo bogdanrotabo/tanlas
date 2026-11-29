@@ -44,7 +44,9 @@
     "p2_title": "Izgatavota pēc izmēra",
     "p2_text": "Katra siena tiek izgatavota savam projektam. Aprīkojums ir atkarīgs no projekta.",
     "p3_title": "Pārbaudīta, kā norunāts",
-    "p3_text": "Piedāvājumā ir norādīti darbnīcā pārbaudāmie cauruļvadu loki un būvobjektā veikto savienojumu pārbaudes."
+    "p3_text": "Piedāvājumā ir norādīti darbnīcā pārbaudāmie cauruļvadu loki un būvobjektā veikto savienojumu pārbaudes.",
+    "p4_title": "Piegāde un montāža objektā",
+    "p4_text": "Mēs piegādājam sienas uz objektu un uzstādām tās uz vietas."
   },
   "modules": {
     "eyebrow": "Moduļi",

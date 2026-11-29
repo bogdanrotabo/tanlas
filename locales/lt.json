@@ -44,7 +44,9 @@
     "p2_title": "Pagaminta pagal išmatavimus",
     "p2_text": "Kiekviena siena gaminama savo projektui. Komplektacija priklauso nuo projekto.",
     "p3_title": "Išbandyta, kaip sutarta",
-    "p3_text": "Pasiūlyme nurodomi dirbtuvėse bandomi vamzdynų kontūrai ir statybvietėje atliekamų jungčių patikros."
+    "p3_text": "Pasiūlyme nurodomi dirbtuvėse bandomi vamzdynų kontūrai ir statybvietėje atliekamų jungčių patikros.",
+    "p4_title": "Pristatymas ir montavimas statybvietėje",
+    "p4_text": "Sienas pristatome į statybvietę ir sumontuojame vietoje."
   },
   "modules": {
     "eyebrow": "Moduliai",

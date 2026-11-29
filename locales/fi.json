@@ -44,7 +44,9 @@
     "p2_title": "Valmistettu mittojen mukaan",
     "p2_text": "Jokainen seinä tehdään omaa projektiaan varten. Varustelu riippuu projektista.",
     "p3_title": "Testattu sovitusti",
-    "p3_text": "Tarjouksessa nimetään verstaalla testattavat putkipiirit ja työmaalla tehtävien liitosten tarkastukset."
+    "p3_text": "Tarjouksessa nimetään verstaalla testattavat putkipiirit ja työmaalla tehtävien liitosten tarkastukset.",
+    "p4_title": "Toimitus ja asennus työmaalla",
+    "p4_text": "Toimitamme seinät työmaalle ja asennamme ne paikan päällä."
   },
   "modules": {
     "eyebrow": "Moduulit",

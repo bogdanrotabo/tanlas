@@ -44,7 +44,9 @@
     "p2_title": "Méretre gyártva",
     "p2_text": "Minden fal a saját projektjéhez készül. A felszereltség a projekttől függ.",
     "p3_title": "A megállapodás szerint ellenőrizve",
-    "p3_text": "Az ajánlat megnevezi a műhelyben ellenőrzött csőköröket és a helyszíni kötések ellenőrzéseit."
+    "p3_text": "Az ajánlat megnevezi a műhelyben ellenőrzött csőköröket és a helyszíni kötések ellenőrzéseit.",
+    "p4_title": "Szállítás és szerelés az építkezésen",
+    "p4_text": "A falakat az építkezésre szállítjuk, és a helyszínen beszereljük."
   },
   "modules": {
     "eyebrow": "Modulok",

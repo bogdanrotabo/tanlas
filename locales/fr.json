@@ -44,7 +44,9 @@
     "p2_title": "Fabriquée sur mesure",
     "p2_text": "Chaque paroi est réalisée pour son projet. L'équipement dépend du projet.",
     "p3_title": "Contrôlée comme convenu",
-    "p3_text": "L'offre précise les circuits contrôlés en atelier et les vérifications des raccordements réalisés sur le chantier."
+    "p3_text": "L'offre précise les circuits contrôlés en atelier et les vérifications des raccordements réalisés sur le chantier.",
+    "p4_title": "Livraison et montage sur le chantier",
+    "p4_text": "Nous livrons les parois sur le chantier et les montons sur place."
   },
   "modules": {
     "eyebrow": "Modules",

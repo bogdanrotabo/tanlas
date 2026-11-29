@@ -44,7 +44,9 @@
     "p2_title": "Feita à medida",
     "p2_text": "Cada parede é feita para o seu projeto. O equipamento depende do projeto.",
     "p3_title": "Testada como acordado",
-    "p3_text": "O orçamento indica os circuitos de tubagem testados em oficina e as verificações das ligações feitas em obra."
+    "p3_text": "O orçamento indica os circuitos de tubagem testados em oficina e as verificações das ligações feitas em obra.",
+    "p4_title": "Entrega e montagem em obra",
+    "p4_text": "Entregamos as paredes na obra e montamo-las no local."
   },
   "modules": {
     "eyebrow": "Módulos",

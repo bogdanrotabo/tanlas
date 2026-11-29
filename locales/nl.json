@@ -44,7 +44,9 @@
     "p2_title": "Op maat gebouwd",
     "p2_text": "Elke wand wordt voor zijn project gemaakt. De uitrusting hangt af van het project.",
     "p3_title": "Getest zoals afgesproken",
-    "p3_text": "De offerte vermeldt de leidingcircuits die in de werkplaats worden getest en de controles van de aansluitingen op de bouwplaats."
+    "p3_text": "De offerte vermeldt de leidingcircuits die in de werkplaats worden getest en de controles van de aansluitingen op de bouwplaats.",
+    "p4_title": "Levering en montage op de bouwplaats",
+    "p4_text": "Wij leveren de wanden op de bouwplaats en monteren ze ter plaatse."
   },
   "modules": {
     "eyebrow": "Modules",

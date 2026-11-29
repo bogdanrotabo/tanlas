@@ -44,7 +44,9 @@
     "p2_title": "Costruita su misura",
     "p2_text": "Ogni parete nasce per il suo progetto. La dotazione varia secondo il progetto.",
     "p3_title": "Collaudata come concordato",
-    "p3_text": "Il preventivo precisa i circuiti collaudati in officina e i controlli sui raccordi eseguiti in cantiere."
+    "p3_text": "Il preventivo precisa i circuiti collaudati in officina e i controlli sui raccordi eseguiti in cantiere.",
+    "p4_title": "Consegna e montaggio in cantiere",
+    "p4_text": "Consegniamo le pareti in cantiere e le montiamo sul posto."
   },
   "modules": {
     "eyebrow": "Moduli",

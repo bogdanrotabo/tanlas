@@ -44,7 +44,9 @@
     "p2_title": "Construit pe măsură",
     "p2_text": "Fiecare perete este făcut pentru proiectul lui. Dotarea depinde de proiect.",
     "p3_title": "Testat cum s-a convenit",
-    "p3_text": "Oferta precizează circuitele de țevi testate în atelier și verificările la îmbinările făcute pe șantier."
+    "p3_text": "Oferta precizează circuitele de țevi testate în atelier și verificările la îmbinările făcute pe șantier.",
+    "p4_title": "Livrare și montaj pe șantier",
+    "p4_text": "Livrăm pereții pe șantier și îi montăm la fața locului."
   },
   "modules": {
     "eyebrow": "Module",

@@ -44,7 +44,9 @@
     "p2_title": "Mibni apposta",
     "p2_text": "Kull ħajt isir għall-proġett tiegħu. It-tagħmir jiddependi mill-proġett.",
     "p3_title": "Ittestjat kif miftiehem",
-    "p3_text": "Il-kwotazzjoni ssemmi ċ-ċirkwiti tal-pajpijiet ittestjati fil-ħanut tax-xogħol u l-kontrolli fuq il-konnessjonijiet li jsiru fuq il-post."
+    "p3_text": "Il-kwotazzjoni ssemmi ċ-ċirkwiti tal-pajpijiet ittestjati fil-ħanut tax-xogħol u l-kontrolli fuq il-konnessjonijiet li jsiru fuq il-post.",
+    "p4_title": "Kunsinna u installazzjoni fuq is-sit",
+    "p4_text": "Inwasslu l-ħitan fuq is-sit u ninstallawhom hemmhekk."
   },
   "modules": {
     "eyebrow": "Moduli",
