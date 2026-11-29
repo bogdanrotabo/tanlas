@@ -55,7 +55,7 @@
     "complete_title": "Perete de instalații pentru baie",
     "complete_text": "Pentru WC, lavoar și duș pe un singur perete de instalații. Pozițiile bateriilor și ale scurgerilor se stabilesc în plan.",
     "premium_title": "Perete de instalații cu încălzire în perete",
-    "premium_text": "Adaugă la COMPLETE un circuit de încălzire în perete, țevi de scurgere izolate fonic și pregătirea pentru un WC cu funcție de bideu.",
+    "premium_text": "Adaugă la STANDARD un circuit de încălzire în perete, țevi de scurgere izolate fonic și pregătirea pentru un WC cu funcție de bideu.",
     "link": "Vezi dotarea",
     "addon": "Placare cu panou Geberit și montajul obiectelor sanitare la cerere."
   },
@@ -150,5 +150,10 @@
     "title": "Pagină negăsită",
     "text": "Pagina pe care o căutați nu există sau a fost mutată.",
     "home": "Înapoi la pagina principală"
+  },
+  "lines": {
+    "basic": "BASIC",
+    "standard": "STANDARD",
+    "custom": "PERSONALIZATĂ"
   }
 }

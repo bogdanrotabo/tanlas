@@ -55,7 +55,7 @@
     "complete_title": "Instalācijas siena vannas istabai",
     "complete_text": "Tualetes podam, izlietnei un dušai uz vienas instalācijas sienas. Armatūras un noteku vietas tiek saskaņotas plānā.",
     "premium_title": "Instalācijas siena ar sienas apkuri",
-    "premium_text": "Papildina COMPLETE ar apkures loku sienā, skaņu slāpējošām kanalizācijas caurulēm un sagatavošanu tualetes podam ar bidē funkciju.",
+    "premium_text": "Papildina STANDARD ar apkures loku sienā, skaņu slāpējošām kanalizācijas caurulēm un sagatavošanu tualetes podam ar bidē funkciju.",
     "link": "Skatīt aprīkojumu",
     "addon": "Apdare ar Geberit paneli un santehnikas uzstādīšana pēc pieprasījuma."
   },
@@ -150,5 +150,10 @@
     "title": "Lapa nav atrasta",
     "text": "Lapa, kuru meklējat, neeksistē vai ir pārvietota.",
     "home": "Atpakaļ uz sākumlapu"
+  },
+  "lines": {
+    "basic": "BASIC",
+    "standard": "STANDARD",
+    "custom": "PIELĀGOTA"
   }
 }

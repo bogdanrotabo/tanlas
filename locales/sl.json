@@ -55,7 +55,7 @@
     "complete_title": "Inštalacijska stena za kopalnico",
     "complete_text": "Za stranišče, umivalnik in prho na eni inštalacijski steni. Položaji armatur in odtokov se uskladijo v načrtu.",
     "premium_title": "Inštalacijska stena s stenskim ogrevanjem",
-    "premium_text": "Liniji COMPLETE doda ogrevalni krog v steni, zvočno izolirane odtočne cevi in pripravo za stranišče s prho.",
+    "premium_text": "Liniji STANDARD doda ogrevalni krog v steni, zvočno izolirane odtočne cevi in pripravo za stranišče s prho.",
     "link": "Oglejte si opremo",
     "addon": "Obloga s ploščo Geberit in montaža sanitarne opreme na zahtevo."
   },
@@ -150,5 +150,10 @@
     "title": "Strani ni mogoče najti",
     "text": "Stran, ki jo iščete, ne obstaja ali je bila premaknjena.",
     "home": "Nazaj na domačo stran"
+  },
+  "lines": {
+    "basic": "BASIC",
+    "standard": "STANDARD",
+    "custom": "PO MERI"
   }
 }

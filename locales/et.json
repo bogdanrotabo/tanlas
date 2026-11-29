@@ -55,7 +55,7 @@
     "complete_title": "Paigaldussein vannituppa",
     "complete_text": "WC, valamu ja duši jaoks ühel paigaldusseinal. Segistite ja äravoolude asukohad kooskõlastatakse plaanis.",
     "premium_title": "Paigaldussein seinaküttega",
-    "premium_text": "Lisab COMPLETE-tasemele seinas oleva kütteringi, mürasummutusega kanalisatsioonitorud ja ettevalmistuse dušš-WC jaoks.",
+    "premium_text": "Lisab STANDARD-tasemele seinas oleva kütteringi, mürasummutusega kanalisatsioonitorud ja ettevalmistuse dušš-WC jaoks.",
     "link": "Vaata varustust",
     "addon": "Geberiti paneeliga viimistlus ja sanitaartehnika paigaldus soovi korral."
   },
@@ -150,5 +150,10 @@
     "title": "Lehte ei leitud",
     "text": "Otsitavat lehte ei ole olemas või see on teisaldatud.",
     "home": "Tagasi avalehele"
+  },
+  "lines": {
+    "basic": "BASIC",
+    "standard": "STANDARD",
+    "custom": "KOHANDATUD"
   }
 }

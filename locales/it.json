@@ -55,7 +55,7 @@
     "complete_title": "Parete attrezzata per il bagno",
     "complete_text": "Per riunire gli attacchi di WC, lavabo e doccia su una parete. Le posizioni della rubinetteria e degli scarichi si concordano sul disegno.",
     "premium_title": "Parete con riscaldamento radiante",
-    "premium_text": "Alla configurazione COMPLETE si aggiungono un circuito di riscaldamento nella parete, scarichi a bassa emissione sonora e la predisposizione per WC doccia.",
+    "premium_text": "Alla configurazione STANDARD si aggiungono un circuito di riscaldamento nella parete, scarichi a bassa emissione sonora e la predisposizione per WC doccia.",
     "link": "Vedi la dotazione",
     "addon": "Rivestimento con pannello Geberit e installazione dei sanitari a richiesta."
   },
@@ -150,5 +150,10 @@
     "title": "Pagina non trovata",
     "text": "La pagina che cercate non esiste o è stata spostata.",
     "home": "Torna alla home"
+  },
+  "lines": {
+    "basic": "BASIC",
+    "standard": "STANDARD",
+    "custom": "PERSONALIZZATA"
   }
 }

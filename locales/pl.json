@@ -55,7 +55,7 @@
     "complete_title": "Ściana instalacyjna do łazienki",
     "complete_text": "Do WC, umywalki i prysznica na jednej ścianie instalacyjnej. Położenie armatury i odpływów uzgadnia się na planie.",
     "premium_title": "Ściana instalacyjna z ogrzewaniem ściennym",
-    "premium_text": "Uzupełnia COMPLETE o obieg grzewczy w ścianie, wyciszone rury kanalizacyjne i przygotowanie pod toaletę myjącą.",
+    "premium_text": "Uzupełnia STANDARD o obieg grzewczy w ścianie, wyciszone rury kanalizacyjne i przygotowanie pod toaletę myjącą.",
     "link": "Zobacz wyposażenie",
     "addon": "Okładzina z panelu Geberit i montaż ceramiki sanitarnej na życzenie."
   },
@@ -150,5 +150,10 @@
     "title": "Nie znaleziono strony",
     "text": "Strona, której szukasz, nie istnieje lub została przeniesiona.",
     "home": "Wróć na stronę główną"
+  },
+  "lines": {
+    "basic": "BASIC",
+    "standard": "STANDARD",
+    "custom": "INDYWIDUALNA"
   }
 }

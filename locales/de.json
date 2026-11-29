@@ -55,7 +55,7 @@
     "complete_title": "Installationswand für das Bad",
     "complete_text": "Für WC, Waschtisch und Dusche an einer Installationswand. Die Positionen von Armaturen und Abläufen werden im Plan abgestimmt.",
     "premium_title": "Installationswand mit Wandheizung",
-    "premium_text": "Ergänzt COMPLETE um einen Heizkreis in der Wand, schallgedämmte Abwasserleitungen und die Vorbereitung für ein Dusch-WC.",
+    "premium_text": "Ergänzt STANDARD um einen Heizkreis in der Wand, schallgedämmte Abwasserleitungen und die Vorbereitung für ein Dusch-WC.",
     "link": "Ausstattung ansehen",
     "addon": "Verkleidung mit Geberit-Paneel und Montage der Sanitärobjekte auf Wunsch."
   },
@@ -150,5 +150,10 @@
     "title": "Seite nicht gefunden",
     "text": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
     "home": "Zur Startseite"
+  },
+  "lines": {
+    "basic": "BASIC",
+    "standard": "STANDARD",
+    "custom": "INDIVIDUELL"
   }
 }

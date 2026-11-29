@@ -55,7 +55,7 @@
     "complete_title": "Installationsvägg för badrummet",
     "complete_text": "För toalett, tvättställ och dusch på en installationsvägg. Placeringen av blandare och avlopp stäms av i planen.",
     "premium_title": "Installationsvägg med väggvärme",
-    "premium_text": "Kompletterar COMPLETE med en värmekrets i väggen, ljuddämpade avloppsrör och förberedelse för en duschtoalett.",
+    "premium_text": "Kompletterar STANDARD med en värmekrets i väggen, ljuddämpade avloppsrör och förberedelse för en duschtoalett.",
     "link": "Visa utrustningen",
     "addon": "Beklädnad med Geberit-panel och montering av sanitetsporslin på begäran."
   },
@@ -150,5 +150,10 @@
     "title": "Sidan hittades inte",
     "text": "Sidan du letar efter finns inte eller har flyttats.",
     "home": "Tillbaka till startsidan"
+  },
+  "lines": {
+    "basic": "BASIC",
+    "standard": "STANDARD",
+    "custom": "SKRÄDDARSYDD"
   }
 }

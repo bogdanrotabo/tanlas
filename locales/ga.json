@@ -55,7 +55,7 @@
     "complete_title": "Balla suiteála don seomra folctha",
     "complete_text": "Don leithreas, don bháisín níocháin agus don chith ar aon bhalla suiteála amháin. Comhordaítear suíomhanna na sconnaí agus na ndraenacha sa phlean.",
     "premium_title": "Balla suiteála le téamh balla",
-    "premium_text": "Cuireann sé le COMPLETE ciorcad téimh sa bhalla, píopaí dramhuisce fuaim-inslithe agus an t-ullmhúchán do leithreas cithfholctha.",
+    "premium_text": "Cuireann sé le STANDARD ciorcad téimh sa bhalla, píopaí dramhuisce fuaim-inslithe agus an t-ullmhúchán do leithreas cithfholctha.",
     "link": "Féach ar an trealamh",
     "addon": "Cumhdach le painéal Geberit agus suiteáil na bhfeisteas sláintíochta ar iarratas."
   },
@@ -150,5 +150,10 @@
     "title": "Níor aimsíodh an leathanach",
     "text": "Níl an leathanach atá á lorg agat ann nó bogadh é.",
     "home": "Ar ais go dtí an leathanach baile"
+  },
+  "lines": {
+    "basic": "BASIC",
+    "standard": "STANDARD",
+    "custom": "SAINCHEAPTHA"
   }
 }

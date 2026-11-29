@@ -55,7 +55,7 @@
     "complete_title": "Installationsvæg til badeværelset",
     "complete_text": "Til toilet, håndvask og bruser på én installationsvæg. Placeringen af armaturer og afløb afstemmes i planen.",
     "premium_title": "Installationsvæg med vægvarme",
-    "premium_text": "Udvider COMPLETE med en varmekreds i væggen, lyddæmpede afløbsrør og forberedelse til et douchetoilet.",
+    "premium_text": "Udvider STANDARD med en varmekreds i væggen, lyddæmpede afløbsrør og forberedelse til et douchetoilet.",
     "link": "Se udstyret",
     "addon": "Beklædning med Geberit-panel og montering af sanitet efter ønske."
   },
@@ -150,5 +150,10 @@
     "title": "Siden blev ikke fundet",
     "text": "Den side, du leder efter, findes ikke eller er blevet flyttet.",
     "home": "Tilbage til forsiden"
+  },
+  "lines": {
+    "basic": "BASIC",
+    "standard": "STANDARD",
+    "custom": "SKRÆDDERSYET"
   }
 }

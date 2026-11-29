@@ -55,7 +55,7 @@
     "complete_title": "Ħajt tal-installazzjoni għall-kamra tal-banju",
     "complete_text": "Għat-toilet, is-sink u x-xawer fuq ħajt wieħed tal-installazzjoni. Il-pożizzjonijiet tal-viti u tad-drenaġġi jiġu kkoordinati fil-pjanta.",
     "premium_title": "Ħajt tal-installazzjoni bi tisħin fil-ħajt",
-    "premium_text": "Iżid ma' COMPLETE ċirkwit tat-tisħin fil-ħajt, pajpijiet tad-drenaġġ iżolati mill-ħoss u t-tħejjija għal toilet bix-xawer.",
+    "premium_text": "Iżid ma' STANDARD ċirkwit tat-tisħin fil-ħajt, pajpijiet tad-drenaġġ iżolati mill-ħoss u t-tħejjija għal toilet bix-xawer.",
     "link": "Ara t-tagħmir",
     "addon": "Kisja b'pannell Geberit u installazzjoni tas-sanitarji fuq talba."
   },
@@ -150,5 +150,10 @@
     "title": "Il-paġna ma nstabitx",
     "text": "Il-paġna li qed tfittex ma teżistix jew ġiet imċaqalqa.",
     "home": "Lura għall-paġna ewlenija"
+  },
+  "lines": {
+    "basic": "BASIC",
+    "standard": "STANDARD",
+    "custom": "PERSONALIZZATA"
   }
 }

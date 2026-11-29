@@ -55,7 +55,7 @@
     "complete_title": "Parede de instalação para a casa de banho",
     "complete_text": "Para sanita, lavatório e duche numa só parede de instalação. As posições das torneiras e dos esgotos são coordenadas no plano.",
     "premium_title": "Parede de instalação com aquecimento de parede",
-    "premium_text": "Acrescenta à COMPLETE um circuito de aquecimento na parede, tubagens de esgoto com isolamento acústico e a preparação para uma sanita com duche.",
+    "premium_text": "Acrescenta à STANDARD um circuito de aquecimento na parede, tubagens de esgoto com isolamento acústico e a preparação para uma sanita com duche.",
     "link": "Ver o equipamento",
     "addon": "Revestimento com painel Geberit e instalação das louças sanitárias a pedido."
   },
@@ -150,5 +150,10 @@
     "title": "Página não encontrada",
     "text": "A página que procura não existe ou foi movida.",
     "home": "Voltar à página inicial"
+  },
+  "lines": {
+    "basic": "BASIC",
+    "standard": "STANDARD",
+    "custom": "PERSONALIZADA"
   }
 }

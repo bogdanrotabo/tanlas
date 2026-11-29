@@ -55,7 +55,7 @@
     "complete_title": "浴室安装墙",
     "complete_text": "马桶、洗手盆和淋浴集中在同一面安装墙上。龙头和排水口的位置在图纸中协调确定。",
     "premium_title": "带墙面采暖的安装墙",
-    "premium_text": "在 COMPLETE 的基础上增加墙内采暖回路、隔音排水管，并为智能冲洗马桶预留接口。",
+    "premium_text": "在 STANDARD 的基础上增加墙内采暖回路、隔音排水管，并为智能冲洗马桶预留接口。",
     "link": "查看配置",
     "addon": "可按需提供 Geberit 面板饰面及卫浴洁具安装。"
   },
@@ -150,5 +150,10 @@
     "title": "页面未找到",
     "text": "您访问的页面不存在或已被移动。",
     "home": "返回首页"
+  },
+  "lines": {
+    "basic": "BASIC",
+    "standard": "STANDARD",
+    "custom": "定制"
   }
 }
