@@ -48,7 +48,7 @@
   },
   "modules": {
     "eyebrow": "Moduulit",
-    "title_strong": "Kolme varustelulinjaa",
+    "title_strong": "Neljä varustelulinjaa",
     "title_light": "Yksittäisestä WC:stä kokonaiseen kylpyhuoneeseen",
     "basic_title": "Esiseinä seinä-WC:lle",
     "basic_text": "WC-remontteihin, joissa kylpyhuoneen muu asennus säilyy ennallaan. Elementti sisältää piiloasennettavan huuhtelusäiliön, vesiliitännän ja viemäröinnin.",
@@ -56,6 +56,8 @@
     "complete_text": "WC:lle, pesualtaalle ja suihkulle samassa asennusseinässä. Hanojen ja viemäreiden paikat sovitaan suunnitelmassa.",
     "premium_title": "Asennusseinä seinälämmityksellä",
     "premium_text": "Täydentää STANDARD-linjaa seinään asennetulla lämmityspiirillä, äänieristetyillä viemäriputkilla ja pesevän WC:n valmiudella.",
+    "duofix_title": "Huonekorkuinen asennusseinä",
+    "duofix_text": "Kattoon asti ulottuva Duofix-seinä WC:lle, pesualtaalle, pesukoneelle ja kylpyammeelle. Pyynnöstä yhdistettynä GIS-elementteihin.",
     "link": "Katso varustelu",
     "addon": "Geberit-paneelilla tehty verhous ja saniteettikalusteiden asennus pyynnöstä."
   },
@@ -154,6 +156,7 @@
   "lines": {
     "basic": "BASIC",
     "standard": "STANDARD",
-    "custom": "PERSONOITU"
+    "custom": "PERSONOITU",
+    "duofix": "DUOFIX / GIS"
   }
 }

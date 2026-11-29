@@ -48,7 +48,7 @@
   },
   "modules": {
     "eyebrow": "Moduly",
-    "title_strong": "Tři řady vybavení",
+    "title_strong": "Čtyři řady vybavení",
     "title_light": "Od jednoho WC po kompletní koupelnu",
     "basic_title": "Předstěna pro závěsné WC",
     "basic_text": "Pro přestavby WC, při kterých zůstává ostatní instalace koupelny zachována. Prvek zahrnuje podomítkovou splachovací nádržku, přípojku vody a odpad.",
@@ -56,6 +56,8 @@
     "complete_text": "Pro WC, umyvadlo a sprchu na jedné instalační stěně. Polohy armatur a odpadů se odsouhlasí v plánu.",
     "premium_title": "Instalační stěna se stěnovým vytápěním",
     "premium_text": "Doplňuje STANDARD o topný okruh ve stěně, odhlučněné odpadní potrubí a přípravu pro sprchovací WC.",
+    "duofix_title": "Instalační stěna na výšku místnosti",
+    "duofix_text": "Stěna Duofix až ke stropu pro WC, umyvadlo, pračku a vanu. Na přání v kombinaci s prvky GIS.",
     "link": "Zobrazit vybavení",
     "addon": "Obklad panelem Geberit a montáž sanitární keramiky na přání."
   },
@@ -154,6 +156,7 @@
   "lines": {
     "basic": "BASIC",
     "standard": "STANDARD",
-    "custom": "PERSONALIZOVANÁ"
+    "custom": "PERSONALIZOVANÁ",
+    "duofix": "DUOFIX / GIS"
   }
 }

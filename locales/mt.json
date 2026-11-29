@@ -48,7 +48,7 @@
   },
   "modules": {
     "eyebrow": "Moduli",
-    "title_strong": "Tliet linji ta' tagħmir",
+    "title_strong": "Erba' linji ta' tagħmir",
     "title_light": "Minn toilet wieħed sal-kamra tal-banju kollha",
     "basic_title": "Ħajt għal toilet imdendel",
     "basic_text": "Għal tibdil tat-toilet fejn il-bqija tal-installazzjoni tal-kamra tal-banju tibqa' kif inhi. L-element jinkludi ċ-ċisterna moħbija, il-konnessjoni tal-ilma u d-drenaġġ.",
@@ -56,6 +56,8 @@
     "complete_text": "Għat-toilet, is-sink u x-xawer fuq ħajt wieħed tal-installazzjoni. Il-pożizzjonijiet tal-viti u tad-drenaġġi jiġu kkoordinati fil-pjanta.",
     "premium_title": "Ħajt tal-installazzjoni bi tisħin fil-ħajt",
     "premium_text": "Iżid ma' STANDARD ċirkwit tat-tisħin fil-ħajt, pajpijiet tad-drenaġġ iżolati mill-ħoss u t-tħejjija għal toilet bix-xawer.",
+    "duofix_title": "Ħajt tal-installazzjoni sas-saqaf",
+    "duofix_text": "Ħajt Duofix sas-saqaf għat-tojlit, il-lavandin, il-magna tal-ħasil u l-banju. Fuq talba kkombinat ma' elementi GIS.",
     "link": "Ara t-tagħmir",
     "addon": "Kisja b'pannell Geberit u installazzjoni tas-sanitarji fuq talba."
   },
@@ -154,6 +156,7 @@
   "lines": {
     "basic": "BASIC",
     "standard": "STANDARD",
-    "custom": "PERSONALIZZATA"
+    "custom": "PERSONALIZZATA",
+    "duofix": "DUOFIX / GIS"
   }
 }

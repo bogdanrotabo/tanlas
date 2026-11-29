@@ -48,7 +48,7 @@
   },
   "modules": {
     "eyebrow": "Moduļi",
-    "title_strong": "Trīs aprīkojuma līnijas",
+    "title_strong": "Četras aprīkojuma līnijas",
     "title_light": "No viena tualetes poda līdz pilnai vannas istabai",
     "basic_title": "Siena piekaramajam tualetes podam",
     "basic_text": "Tualetes pārbūvei, kad pārējā vannas istabas instalācija paliek. Elements ietver iebūvējamo skalojamo kasti, ūdens pieslēgumu un noteku.",
@@ -56,6 +56,8 @@
     "complete_text": "Tualetes podam, izlietnei un dušai uz vienas instalācijas sienas. Armatūras un noteku vietas tiek saskaņotas plānā.",
     "premium_title": "Instalācijas siena ar sienas apkuri",
     "premium_text": "Papildina STANDARD ar apkures loku sienā, skaņu slāpējošām kanalizācijas caurulēm un sagatavošanu tualetes podam ar bidē funkciju.",
+    "duofix_title": "Instalācijas siena līdz griestiem",
+    "duofix_text": "Duofix siena līdz griestiem tualetei, izlietnei, veļas mašīnai un vannai. Pēc pieprasījuma kopā ar GIS elementiem.",
     "link": "Skatīt aprīkojumu",
     "addon": "Apdare ar Geberit paneli un santehnikas uzstādīšana pēc pieprasījuma."
   },
@@ -154,6 +156,7 @@
   "lines": {
     "basic": "BASIC",
     "standard": "STANDARD",
-    "custom": "PERSONALIZĒTA"
+    "custom": "PERSONALIZĒTA",
+    "duofix": "DUOFIX / GIS"
   }
 }

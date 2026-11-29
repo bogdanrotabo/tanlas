@@ -48,7 +48,7 @@
   },
   "modules": {
     "eyebrow": "Modulok",
-    "title_strong": "Három felszereltségi szint",
+    "title_strong": "Négy felszereltségi szint",
     "title_light": "Az egyetlen WC-től a teljes fürdőszobáig",
     "basic_title": "Előtétfal fali WC-hez",
     "basic_text": "WC-átalakításokhoz, amikor a fürdőszoba többi szerelvénye megmarad. Az elem tartalmazza a falba építhető öblítőtartályt, a vízcsatlakozást és a lefolyót.",
@@ -56,6 +56,8 @@
     "complete_text": "WC, mosdó és zuhany egyetlen szerelőfalon. A csaptelepek és a lefolyók helyét a tervben egyeztetjük.",
     "premium_title": "Szerelőfal falfűtéssel",
     "premium_text": "A STANDARD szintet falba épített fűtőkörrel, hangszigetelt lefolyócsövekkel és a bidéfunkciós WC előkészítésével egészíti ki.",
+    "duofix_title": "Belmagasságú szerelőfal",
+    "duofix_text": "Mennyezetig érő Duofix fal WC-hez, mosdóhoz, mosógéphez és kádhoz. Igény szerint GIS elemekkel kombinálva.",
     "link": "Felszereltség megtekintése",
     "addon": "Geberit panelburkolat és a szaniterek beszerelése igény szerint."
   },
@@ -154,6 +156,7 @@
   "lines": {
     "basic": "BASIC",
     "standard": "STANDARD",
-    "custom": "SZEMÉLYRE SZABOTT"
+    "custom": "SZEMÉLYRE SZABOTT",
+    "duofix": "DUOFIX / GIS"
   }
 }

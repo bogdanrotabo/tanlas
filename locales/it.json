@@ -48,7 +48,7 @@
   },
   "modules": {
     "eyebrow": "Moduli",
-    "title_strong": "Tre linee di dotazione",
+    "title_strong": "Quattro linee di dotazione",
     "title_light": "Dal singolo WC al bagno completo",
     "basic_title": "Parete per WC sospeso",
     "basic_text": "Per ristrutturare il WC mantenendo gli altri impianti del bagno. Il telaio riunisce cassetta da incasso, alimentazione e scarico.",
@@ -56,6 +56,8 @@
     "complete_text": "Per riunire gli attacchi di WC, lavabo e doccia su una parete. Le posizioni della rubinetteria e degli scarichi si concordano sul disegno.",
     "premium_title": "Parete con riscaldamento radiante",
     "premium_text": "Alla configurazione STANDARD si aggiungono un circuito di riscaldamento nella parete, scarichi a bassa emissione sonora e la predisposizione per WC doccia.",
+    "duofix_title": "Parete attrezzata a tutta altezza",
+    "duofix_text": "Una parete Duofix fino al soffitto per WC, lavabo, lavatrice e vasca da bagno. Su richiesta combinata con elementi GIS.",
     "link": "Vedi la dotazione",
     "addon": "Rivestimento con pannello Geberit e installazione dei sanitari a richiesta."
   },
@@ -154,6 +156,7 @@
   "lines": {
     "basic": "BASIC",
     "standard": "STANDARD",
-    "custom": "PERSONALIZZATA"
+    "custom": "PERSONALIZZATA",
+    "duofix": "DUOFIX / GIS"
   }
 }

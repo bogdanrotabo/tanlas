@@ -48,7 +48,7 @@
   },
   "modules": {
     "eyebrow": "Moduły",
-    "title_strong": "Trzy linie wyposażenia",
+    "title_strong": "Cztery linie wyposażenia",
     "title_light": "Od pojedynczego WC po kompletną łazienkę",
     "basic_title": "Ściana do WC wiszącego",
     "basic_text": "Do przebudowy WC, gdy pozostała instalacja łazienki zostaje bez zmian. Element obejmuje spłuczkę podtynkową, przyłącze wody i odpływ.",
@@ -56,6 +56,8 @@
     "complete_text": "Do WC, umywalki i prysznica na jednej ścianie instalacyjnej. Położenie armatury i odpływów uzgadnia się na planie.",
     "premium_title": "Ściana instalacyjna z ogrzewaniem ściennym",
     "premium_text": "Uzupełnia STANDARD o obieg grzewczy w ścianie, wyciszone rury kanalizacyjne i przygotowanie pod toaletę myjącą.",
+    "duofix_title": "Ściana instalacyjna na wysokość pomieszczenia",
+    "duofix_text": "Ściana Duofix aż do sufitu na WC, umywalkę, pralkę i wannę. Na życzenie połączona z elementami GIS.",
     "link": "Zobacz wyposażenie",
     "addon": "Okładzina z panelu Geberit i montaż ceramiki sanitarnej na życzenie."
   },
@@ -154,6 +156,7 @@
   "lines": {
     "basic": "BASIC",
     "standard": "STANDARD",
-    "custom": "PERSONALIZOWANA"
+    "custom": "PERSONALIZOWANA",
+    "duofix": "DUOFIX / GIS"
   }
 }

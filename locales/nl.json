@@ -48,7 +48,7 @@
   },
   "modules": {
     "eyebrow": "Modules",
-    "title_strong": "Drie uitrustingslijnen",
+    "title_strong": "Vier uitrustingslijnen",
     "title_light": "Van één wc tot de complete badkamer",
     "basic_title": "Voorwand voor een wandcloset",
     "basic_text": "Voor wc-renovaties waarbij de overige badkamerinstallatie blijft bestaan. Het element omvat het inbouwreservoir, de wateraansluiting en de afvoer.",
@@ -56,6 +56,8 @@
     "complete_text": "Voor wc, wastafel en douche aan één installatiewand. De posities van kranen en afvoeren worden in het plan afgestemd.",
     "premium_title": "Installatiewand met wandverwarming",
     "premium_text": "Vult STANDARD aan met een verwarmingscircuit in de wand, geluidgedempte afvoerleidingen en de voorbereiding voor een douche-wc.",
+    "duofix_title": "Installatiewand tot het plafond",
+    "duofix_text": "Een Duofix-wand tot aan het plafond voor wc, wastafel, wasmachine en bad. Op aanvraag gecombineerd met GIS-elementen.",
     "link": "Bekijk de uitrusting",
     "addon": "Bekleding met Geberit-paneel en montage van het sanitair op aanvraag."
   },
@@ -154,6 +156,7 @@
   "lines": {
     "basic": "BASIC",
     "standard": "STANDARD",
-    "custom": "GEPERSONALISEERD"
+    "custom": "GEPERSONALISEERD",
+    "duofix": "DUOFIX / GIS"
   }
 }

@@ -48,7 +48,7 @@
   },
   "modules": {
     "eyebrow": "Moduler",
-    "title_strong": "Tre utrustningslinjer",
+    "title_strong": "Fyra utrustningslinjer",
     "title_light": "Från en enda toalett till hela badrummet",
     "basic_title": "Förvägg för vägghängd toalett",
     "basic_text": "För toalettrenoveringar där resten av badrummets installation finns kvar. Elementet omfattar inbyggnadscistern, vattenanslutning och avlopp.",
@@ -56,6 +56,8 @@
     "complete_text": "För toalett, tvättställ och dusch på en installationsvägg. Placeringen av blandare och avlopp stäms av i planen.",
     "premium_title": "Installationsvägg med väggvärme",
     "premium_text": "Kompletterar STANDARD med en värmekrets i väggen, ljuddämpade avloppsrör och förberedelse för en duschtoalett.",
+    "duofix_title": "Installationsvägg i full rumshöjd",
+    "duofix_text": "En Duofix-vägg ända upp till taket för wc, tvättställ, tvättmaskin och badkar. På begäran kombinerad med GIS-element.",
     "link": "Visa utrustningen",
     "addon": "Beklädnad med Geberit-panel och montering av sanitetsporslin på begäran."
   },
@@ -154,6 +156,7 @@
   "lines": {
     "basic": "BASIC",
     "standard": "STANDARD",
-    "custom": "PERSONANPASSAD"
+    "custom": "PERSONANPASSAD",
+    "duofix": "DUOFIX / GIS"
   }
 }

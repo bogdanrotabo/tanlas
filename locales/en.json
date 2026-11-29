@@ -48,7 +48,7 @@
   },
   "modules": {
     "eyebrow": "Modules",
-    "title_strong": "Three equipment lines",
+    "title_strong": "Four equipment lines",
     "title_light": "From a single WC to the complete bathroom",
     "basic_title": "Pre-wall for a wall-hung WC",
     "basic_text": "For WC conversions where the rest of the bathroom installation stays in place. The element comprises the concealed cistern, the water connection and the drain.",
@@ -56,6 +56,8 @@
     "complete_text": "For WC, washbasin and shower on one installation wall. The positions of fittings and drains are coordinated in the plan.",
     "premium_title": "Installation wall with wall heating",
     "premium_text": "Adds to STANDARD a heating circuit in the wall, sound-insulated waste pipes and the preparation for a shower toilet.",
+    "duofix_title": "Room-height installation wall",
+    "duofix_text": "A Duofix wall up to the ceiling for WC, washbasin, washing machine and bathtub. Combined with GIS elements on request.",
     "link": "View the equipment",
     "addon": "Geberit panel cladding and installation of the sanitary fixtures on request."
   },
@@ -154,6 +156,7 @@
   "lines": {
     "basic": "BASIC",
     "standard": "STANDARD",
-    "custom": "PERSONALISED"
+    "custom": "PERSONALISED",
+    "duofix": "DUOFIX / GIS"
   }
 }

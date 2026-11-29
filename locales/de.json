@@ -48,7 +48,7 @@
   },
   "modules": {
     "eyebrow": "Module",
-    "title_strong": "Drei Ausstattungslinien",
+    "title_strong": "Vier Ausstattungslinien",
     "title_light": "Vom einzelnen WC bis zum kompletten Bad",
     "basic_title": "Vorwand für ein Wand-WC",
     "basic_text": "Für WC-Umbauten, bei denen die übrige Badinstallation bestehen bleibt. Das Element umfasst Unterputzspülkasten, Wasseranschluss und Ablauf.",
@@ -56,6 +56,8 @@
     "complete_text": "Für WC, Waschtisch und Dusche an einer Installationswand. Die Positionen von Armaturen und Abläufen werden im Plan abgestimmt.",
     "premium_title": "Installationswand mit Wandheizung",
     "premium_text": "Ergänzt STANDARD um einen Heizkreis in der Wand, schallgedämmte Abwasserleitungen und die Vorbereitung für ein Dusch-WC.",
+    "duofix_title": "Raumhohe Installationswand",
+    "duofix_text": "Eine Duofix-Wand bis unter die Decke für WC, Waschtisch, Waschmaschine und Badewanne. Auf Wunsch mit GIS-Elementen kombiniert.",
     "link": "Ausstattung ansehen",
     "addon": "Verkleidung mit Geberit-Paneel und Montage der Sanitärobjekte auf Wunsch."
   },
@@ -154,6 +156,7 @@
   "lines": {
     "basic": "BASIC",
     "standard": "STANDARD",
-    "custom": "PERSONALISIERT"
+    "custom": "PERSONALISIERT",
+    "duofix": "DUOFIX / GIS"
   }
 }

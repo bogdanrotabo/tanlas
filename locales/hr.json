@@ -48,7 +48,7 @@
   },
   "modules": {
     "eyebrow": "Moduli",
-    "title_strong": "Tri linije opreme",
+    "title_strong": "Četiri linije opreme",
     "title_light": "Od jednog WC-a do kompletne kupaonice",
     "basic_title": "Predzid za viseći WC",
     "basic_text": "Za preuređenja WC-a kod kojih ostatak kupaonske instalacije ostaje. Element obuhvaća ugradbeni vodokotlić, priključak vode i odvod.",
@@ -56,6 +56,8 @@
     "complete_text": "Za WC, umivaonik i tuš na jednom instalacijskom zidu. Položaji armatura i odvoda usklađuju se u nacrtu.",
     "premium_title": "Instalacijski zid sa zidnim grijanjem",
     "premium_text": "Dopunjuje STANDARD krugom grijanja u zidu, zvučno izoliranim odvodnim cijevima i pripremom za tuš-WC.",
+    "duofix_title": "Instalacijski zid do stropa",
+    "duofix_text": "Zid Duofix do stropa za WC, umivaonik, perilicu rublja i kadu. Na zahtjev u kombinaciji s elementima GIS.",
     "link": "Pogledajte opremu",
     "addon": "Obloga pločom Geberit i ugradnja sanitarija na zahtjev."
   },
@@ -154,6 +156,7 @@
   "lines": {
     "basic": "BASIC",
     "standard": "STANDARD",
-    "custom": "PERSONALIZIRANA"
+    "custom": "PERSONALIZIRANA",
+    "duofix": "DUOFIX / GIS"
   }
 }

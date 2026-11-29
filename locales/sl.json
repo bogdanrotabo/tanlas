@@ -48,7 +48,7 @@
   },
   "modules": {
     "eyebrow": "Moduli",
-    "title_strong": "Tri linije opreme",
+    "title_strong": "Štiri linije opreme",
     "title_light": "Od enega stranišča do celotne kopalnice",
     "basic_title": "Predstena za viseče stranišče",
     "basic_text": "Za prenove stranišča, pri katerih preostala kopalniška inštalacija ostane. Element obsega podometni splakovalnik, priključek vode in odtok.",
@@ -56,6 +56,8 @@
     "complete_text": "Za stranišče, umivalnik in prho na eni inštalacijski steni. Položaji armatur in odtokov se uskladijo v načrtu.",
     "premium_title": "Inštalacijska stena s stenskim ogrevanjem",
     "premium_text": "Liniji STANDARD doda ogrevalni krog v steni, zvočno izolirane odtočne cevi in pripravo za stranišče s prho.",
+    "duofix_title": "Inštalacijska stena do stropa",
+    "duofix_text": "Stena Duofix do stropa za WC, umivalnik, pralni stroj in kad. Na zahtevo v kombinaciji z elementi GIS.",
     "link": "Oglejte si opremo",
     "addon": "Obloga s ploščo Geberit in montaža sanitarne opreme na zahtevo."
   },
@@ -154,6 +156,7 @@
   "lines": {
     "basic": "BASIC",
     "standard": "STANDARD",
-    "custom": "PERSONALIZIRANA"
+    "custom": "PERSONALIZIRANA",
+    "duofix": "DUOFIX / GIS"
   }
 }

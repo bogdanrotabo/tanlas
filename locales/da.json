@@ -48,7 +48,7 @@
   },
   "modules": {
     "eyebrow": "Moduler",
-    "title_strong": "Tre udstyrslinjer",
+    "title_strong": "Fire udstyrslinjer",
     "title_light": "Fra et enkelt toilet til det komplette badeværelse",
     "basic_title": "Forvæg til væghængt toilet",
     "basic_text": "Til toiletombygninger, hvor resten af badeværelsets installation bliver stående. Elementet omfatter indbygningscisterne, vandtilslutning og afløb.",
@@ -56,6 +56,8 @@
     "complete_text": "Til toilet, håndvask og bruser på én installationsvæg. Placeringen af armaturer og afløb afstemmes i planen.",
     "premium_title": "Installationsvæg med vægvarme",
     "premium_text": "Udvider STANDARD med en varmekreds i væggen, lyddæmpede afløbsrør og forberedelse til et douchetoilet.",
+    "duofix_title": "Installationsvæg i fuld rumhøjde",
+    "duofix_text": "En Duofix-væg helt op til loftet til toilet, håndvask, vaskemaskine og badekar. Efter ønske kombineret med GIS-elementer.",
     "link": "Se udstyret",
     "addon": "Beklædning med Geberit-panel og montering af sanitet efter ønske."
   },
@@ -154,6 +156,7 @@
   "lines": {
     "basic": "BASIC",
     "standard": "STANDARD",
-    "custom": "PERSONALISERET"
+    "custom": "PERSONALISERET",
+    "duofix": "DUOFIX / GIS"
   }
 }

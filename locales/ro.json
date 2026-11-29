@@ -48,7 +48,7 @@
   },
   "modules": {
     "eyebrow": "Module",
-    "title_strong": "Trei linii de dotare",
+    "title_strong": "Patru linii de dotare",
     "title_light": "De la un singur WC la baia completă",
     "basic_title": "Perete pentru WC suspendat",
     "basic_text": "Pentru renovarea WC-ului atunci când restul instalației din baie rămâne. Elementul cuprinde rezervorul încastrat, racordul de apă și scurgerea.",
@@ -56,6 +56,8 @@
     "complete_text": "Pentru WC, lavoar și duș pe un singur perete de instalații. Pozițiile bateriilor și ale scurgerilor se stabilesc în plan.",
     "premium_title": "Perete de instalații cu încălzire în perete",
     "premium_text": "Adaugă la STANDARD un circuit de încălzire în perete, țevi de scurgere izolate fonic și pregătirea pentru un WC cu funcție de bideu.",
+    "duofix_title": "Perete de instalații până la tavan",
+    "duofix_text": "Un perete Duofix până sub tavan pentru WC, lavoar, mașină de spălat și cadă. La cerere, combinat cu elemente GIS.",
     "link": "Vezi dotarea",
     "addon": "Placare cu panou Geberit și montajul obiectelor sanitare la cerere."
   },
@@ -154,6 +156,7 @@
   "lines": {
     "basic": "BASIC",
     "standard": "STANDARD",
-    "custom": "PERSONALIZATĂ"
+    "custom": "PERSONALIZATĂ",
+    "duofix": "DUOFIX / GIS"
   }
 }

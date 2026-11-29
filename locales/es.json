@@ -48,7 +48,7 @@
   },
   "modules": {
     "eyebrow": "Módulos",
-    "title_strong": "Tres líneas de equipamiento",
+    "title_strong": "Cuatro líneas de equipamiento",
     "title_light": "De un solo inodoro al baño completo",
     "basic_title": "Pared para inodoro suspendido",
     "basic_text": "Para reformas del inodoro en las que el resto de la instalación del baño se mantiene. El elemento incluye la cisterna empotrada, la toma de agua y el desagüe.",
@@ -56,6 +56,8 @@
     "complete_text": "Para inodoro, lavabo y ducha en una misma pared de instalación. Las posiciones de la grifería y de los desagües se coordinan en el plano.",
     "premium_title": "Pared de instalación con calefacción mural",
     "premium_text": "Añade a STANDARD un circuito de calefacción en la pared, tuberías de desagüe insonorizadas y la preinstalación para un inodoro con ducha.",
+    "duofix_title": "Pared técnica de altura completa",
+    "duofix_text": "Una pared Duofix hasta el techo para WC, lavabo, lavadora y bañera. Combinada con elementos GIS bajo pedido.",
     "link": "Ver el equipamiento",
     "addon": "Revestimiento con panel Geberit e instalación de los sanitarios bajo pedido."
   },
@@ -154,6 +156,7 @@
   "lines": {
     "basic": "BASIC",
     "standard": "STANDARD",
-    "custom": "PERSONALIZADA"
+    "custom": "PERSONALIZADA",
+    "duofix": "DUOFIX / GIS"
   }
 }

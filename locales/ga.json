@@ -48,7 +48,7 @@
   },
   "modules": {
     "eyebrow": "Modúil",
-    "title_strong": "Trí líne trealaimh",
+    "title_strong": "Ceithre líne trealaimh",
     "title_light": "Ó leithreas amháin go dtí an seomra folctha iomlán",
     "basic_title": "Balla do leithreas balla-chrochta",
     "basic_text": "D'athchóiriú leithris nuair a fhanann an chuid eile de shuiteáil an tseomra folctha mar atá. Cuimsíonn an eilimint an sistéal folaithe, an nasc uisce agus an draein.",
@@ -56,6 +56,8 @@
     "complete_text": "Don leithreas, don bháisín níocháin agus don chith ar aon bhalla suiteála amháin. Comhordaítear suíomhanna na sconnaí agus na ndraenacha sa phlean.",
     "premium_title": "Balla suiteála le téamh balla",
     "premium_text": "Cuireann sé le STANDARD ciorcad téimh sa bhalla, píopaí dramhuisce fuaim-inslithe agus an t-ullmhúchán do leithreas cithfholctha.",
+    "duofix_title": "Balla suiteála go dtí an tsíleáil",
+    "duofix_text": "Balla Duofix suas go dtí an tsíleáil don leithreas, don doirteal, don mheaisín níocháin agus don fholcadán. Ar iarratas in éineacht le heilimintí GIS.",
     "link": "Féach ar an trealamh",
     "addon": "Cumhdach le painéal Geberit agus suiteáil na bhfeisteas sláintíochta ar iarratas."
   },
@@ -154,6 +156,7 @@
   "lines": {
     "basic": "BASIC",
     "standard": "STANDARD",
-    "custom": "PEARSANTAITHE"
+    "custom": "PEARSANTAITHE",
+    "duofix": "DUOFIX / GIS"
   }
 }

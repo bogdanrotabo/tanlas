@@ -48,7 +48,7 @@
   },
   "modules": {
     "eyebrow": "Moduliai",
-    "title_strong": "Trys komplektacijos linijos",
+    "title_strong": "Keturios komplektacijos linijos",
     "title_light": "Nuo vieno unitazo iki viso vonios kambario",
     "basic_title": "Siena pakabinamam unitazui",
     "basic_text": "Unitazo pertvarkymui, kai likusi vonios kambario instaliacija lieka. Elementą sudaro potinkinis bakelis, vandens jungtis ir nuotakas.",
@@ -56,6 +56,8 @@
     "complete_text": "Unitazui, praustuvui ir dušui ant vienos instaliacinės sienos. Maišytuvų ir nuotakų vietos suderinamos plane.",
     "premium_title": "Instaliacinė siena su sieniniu šildymu",
     "premium_text": "Papildo STANDARD šildymo kontūru sienoje, garsą slopinančiais nuotekų vamzdžiais ir paruošimu unitazui su bidė funkcija.",
+    "duofix_title": "Instaliacinė siena iki lubų",
+    "duofix_text": "Duofix siena iki lubų unitazui, praustuvui, skalbimo mašinai ir voniai. Pageidaujant derinama su GIS elementais.",
     "link": "Peržiūrėti komplektaciją",
     "addon": "Apdaila Geberit plokšte ir santechnikos montavimas pagal pageidavimą."
   },
@@ -154,6 +156,7 @@
   "lines": {
     "basic": "BASIC",
     "standard": "STANDARD",
-    "custom": "PERSONALIZUOTA"
+    "custom": "PERSONALIZUOTA",
+    "duofix": "DUOFIX / GIS"
   }
 }

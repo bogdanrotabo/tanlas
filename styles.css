@@ -667,3 +667,17 @@ html[dir="rtl"] .checks li::before { transform: rotate(45deg); }
   .hdr, .totop, .lang-switcher { display: none; }
   .js [data-reveal] { opacity: 1; transform: none; }
 }
+
+/* The fourth line: the room-height Duofix wall. Four tiles sit in one row on
+   a wide screen, two by two in between, one under the other on a phone. */
+.tile--duofix .tile__body { background: var(--tq-soft); }
+.tile--duofix .tile__tag { color: var(--tq-ink); }
+.w-el .w-tubline { fill: none; stroke: #eef5f6; stroke-width: 1.7; stroke-dasharray: 6 6; }
+@media (min-width: 1181px) {
+  .tiles { grid-template-columns: repeat(4, 1fr); }
+  .tile__title { font-size: 1.2rem; }
+}
+@media (min-width: 701px) and (max-width: 1180px) {
+  .tiles { grid-template-columns: repeat(2, 1fr); }
+}
+.tiles [data-reveal]:nth-child(4) { transition-delay: .27s; }
