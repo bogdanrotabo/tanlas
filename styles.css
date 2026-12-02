@@ -346,13 +346,26 @@ html[dir="rtl"] .arrow:hover svg { transform: scaleX(-1) translateX(5px); }
 
 /* ------------------------------------------------------------- hero -- */
 
-.hero { position: relative; overflow: hidden; min-height: clamp(560px, 80vh, 760px); display: flex; align-items: center; }
+/* Two rows: the tagline across the top, then the drawing and the panel laid
+   over each other. The drawing is size-contained so it fills the row the
+   panel and the min-height make, instead of making the row taller. */
+.hero { position: relative; overflow: hidden; min-height: clamp(560px, 80vh, 760px); display: grid; grid-template-rows: auto 1fr; }
+.hero-tagline {
+  grid-row: 1; grid-column: 1; position: relative;
+  padding: clamp(28px, 4vw, 48px) var(--gut) 0;
+  text-align: center; text-transform: uppercase;
+  font-size: clamp(1.4rem, 1rem + 2vw, 2.6rem); font-weight: 800; line-height: 1.15; letter-spacing: .04em;
+  color: var(--tq);
+  /* Breaks only between words; the no-break space before each dot keeps a
+     dot from starting a line. */
+  overflow-wrap: normal; word-break: normal; hyphens: manual; text-wrap: balance;
+}
 .hero__art {
-  position: absolute; inset-block: 0; inset-inline-end: 0; width: 58%;
+  grid-row: 2; grid-column: 1; justify-self: end; position: relative; width: 58%; contain: size;
   display: flex; align-items: center; padding: 40px clamp(16px, 3vw, 48px) 56px;
 }
 .hero__art .wall { max-height: 100%; }
-.hero__wrap { position: relative; width: 100%; padding-block: 56px 72px; }
+.hero__wrap { grid-row: 2; grid-column: 1; align-self: center; position: relative; width: 100%; padding-block: 56px 72px; }
 .hero__panel {
   width: min(560px, 45%);
   background: rgba(250, 251, 245, .96);
@@ -617,7 +630,7 @@ html[dir="rtl"] .checks li::before { transform: rotate(45deg); }
   .hdr__nav .btn { margin-top: 18px; }
 
   .hero { display: block; min-height: 0; }
-  .hero__art { position: relative; width: 100%; padding: 28px var(--gut) 0; }
+  .hero__art { position: relative; width: 100%; padding: 28px var(--gut) 0; contain: none; }
   .hero__wrap { padding-block: 0 56px; margin-top: 12px; }
   .hero__panel { width: 100%; }
   .hero__caption { position: static; padding-bottom: 22px; margin-top: -34px; text-align: start; }
