@@ -78,4 +78,9 @@ await sharp(Buffer.from(og)).png({ compressionLevel: 9 }).toFile(join(root, "og-
 await sharp(icon, { density: 400 }).resize(180, 180).png().toFile(join(root, "icons", "apple-touch-icon.png"));
 await sharp(icon, { density: 400 }).resize(32, 32).png().toFile(join(root, "icons", "favicon-32.png"));
 await sharp(icon, { density: 400 }).resize(192, 192).png().toFile(join(root, "icons", "icon-192.png"));
-console.log("og-image.png, icons/apple-touch-icon.png, icons/favicon-32.png, icons/icon-192.png");
+await sharp(icon, { density: 800 }).resize(512, 512).png().toFile(join(root, "icons", "icon-512.png"));
+// The maskable icon is cut to a circle or a squircle by the phone, so the
+// mark sits inside the middle 80% (the "safe zone") on the same background.
+const maskable = icon.toString().replace(/<path/, '<g transform="translate(6.4 6.4) scale(.8)"><path').replace(/<\/svg>/, "</g></svg>");
+await sharp(Buffer.from(maskable), { density: 800 }).resize(512, 512).png().toFile(join(root, "icons", "icon-512-maskable.png"));
+console.log("og-image.png, icons/apple-touch-icon.png, icons/favicon-32.png, icons/icon-192.png, icons/icon-512.png, icons/icon-512-maskable.png");
