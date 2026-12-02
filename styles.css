@@ -404,6 +404,7 @@ html[dir="rtl"] .arrow:hover svg { transform: scaleX(-1) translateX(5px); }
 .facts li { display: flex; gap: 22px; padding-block: 24px; border-bottom: 1px solid var(--line); }
 .facts svg { width: 48px; height: 48px; flex: none; fill: none; stroke: var(--tq-ink); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .facts h3 { font-size: 1.12rem; font-weight: 700; margin-bottom: 4px; }
+.facts h3.facts__lines { white-space: pre-line; } /* the title's line break comes from the dictionary */
 .facts p { color: var(--graphite); font-size: 1rem; }
 
 /* modules */

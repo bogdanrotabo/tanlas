@@ -47,7 +47,8 @@
     "p3_title": "Provad enligt överenskommelse",
     "p3_text": "Offerten anger vilka rörkretsar som provas i verkstaden och kontrollerna av de anslutningar som görs på byggplatsen.",
     "p4_title": "Leverans och montering på byggarbetsplatsen",
-    "p4_text": "Vi levererar väggarna till byggarbetsplatsen och monterar dem på plats."
+    "p4_text": "Vi levererar väggarna till byggarbetsplatsen och monterar dem på plats.",
+    "p5_title": "Sanitetsutrustning\nmontering och service"
   },
   "modules": {
     "eyebrow": "Moduler",

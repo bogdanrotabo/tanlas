@@ -31,7 +31,7 @@
   ];
   var RTL_LANGS = ["ar"];
   var DEFAULT = (window.TanlasLang && window.TanlasLang.DEFAULT) || "de";
-  var VERSION = "15";
+  var VERSION = "16";
   var cache = {};
 
   function getPath(obj, path) {
