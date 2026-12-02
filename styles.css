@@ -360,6 +360,10 @@ html[dir="rtl"] .arrow:hover svg { transform: scaleX(-1) translateX(5px); }
      dot from starting a line. */
   overflow-wrap: normal; word-break: normal; hyphens: manual; text-wrap: balance;
 }
+.hero-tagline__w { white-space: nowrap; }
+/* A dot at the end of a line (set by app.js): it goes, and becomes the line
+   break itself, so the words keep the lines they had. */
+.hero-tagline__dot.is-end { display: block; height: 0; overflow: hidden; }
 .hero__art {
   grid-row: 2; grid-column: 1; justify-self: end; position: relative; width: 58%; contain: size;
   display: flex; align-items: center; padding: 40px clamp(16px, 3vw, 48px) 56px;

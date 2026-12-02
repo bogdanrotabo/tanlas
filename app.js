@@ -352,9 +352,60 @@
     });
   }
 
+  /* ------------------------------------------------- hero tagline -- */
+
+  // PLANUNG · MONTAGE · SERVICE: a dot stands only between two words on the
+  // same line. Where the line breaks, the dot at its end is taken out and the
+  // break is kept as it was, so the next word does not climb back up.
+  // The text comes from the dictionary as one string, and comes again
+  // whole on every change of language; it is split into words here.
+  var tagline = $(".hero-tagline");
+
+  function buildTagline() {
+    if (!tagline) return;
+    var words = tagline.textContent.split("·")
+      .map(function (w) { return w.trim(); }).filter(Boolean);
+    tagline.textContent = "";
+    words.forEach(function (w, i) {
+      if (i) {
+        var dot = doc.createElement("span");
+        dot.className = "hero-tagline__dot";
+        dot.setAttribute("aria-hidden", "true");
+        dot.textContent = " ·";
+        tagline.appendChild(dot);
+        tagline.appendChild(doc.createTextNode(" "));
+      }
+      var word = doc.createElement("span");
+      word.className = "hero-tagline__w";
+      word.textContent = w;
+      tagline.appendChild(word);
+    });
+    fitTagline();
+  }
+
+  function fitTagline() {
+    if (!tagline) return;
+    var words = $$(".hero-tagline__w", tagline);
+    var dots = $$(".hero-tagline__dot", tagline);
+    dots.forEach(function (d) { d.classList.remove("is-end"); });
+    // In order: taking one dot out can move the lines after it.
+    dots.forEach(function (d, i) {
+      var before = words[i].getBoundingClientRect();
+      var after = words[i + 1].getBoundingClientRect();
+      if (after.top > before.top + before.height / 2) d.classList.add("is-end");
+    });
+  }
+
+  var taglineFrame = 0;
+  window.addEventListener("resize", function () {
+    cancelAnimationFrame(taglineFrame);
+    taglineFrame = requestAnimationFrame(fitTagline);
+  });
+
   /* -------------------------------------------------------- start -- */
 
   function start() {
+    buildTagline();
     copyWall();
     animateHero();
     wireExplorer();
@@ -367,6 +418,7 @@
   // A new language repaints the explorer's text, which is written here
   // rather than in the markup, and the subject line of the mail link.
   doc.addEventListener("tanlas:translated", function () {
+    buildTagline();
     paint();
     refreshMail();
   });
