@@ -31,7 +31,7 @@
   ];
   var RTL_LANGS = ["ar"];
   var DEFAULT = (window.TanlasLang && window.TanlasLang.DEFAULT) || "de";
-  var VERSION = "17";
+  var VERSION = "18";
   var cache = {};
 
   function getPath(obj, path) {
@@ -162,8 +162,13 @@
   function closePanel() {
     var panel = document.getElementById("langPanel");
     if (!panel) return;
+    // Focus inside the panel would be left on a hidden element and dropped
+    // to the top of the page; hand it back to the button that opened it.
+    var hadFocus = panel.contains(document.activeElement);
     panel.classList.remove("open");
-    document.getElementById("langBtn").setAttribute("aria-expanded", "false");
+    var btn = document.getElementById("langBtn");
+    btn.setAttribute("aria-expanded", "false");
+    if (hadFocus) btn.focus();
   }
   function togglePanel() {
     document.getElementById("langPanel").classList.contains("open") ? closePanel() : openPanel();
