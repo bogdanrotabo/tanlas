@@ -59,6 +59,12 @@ export const PANEL_HTML = `${HEAD("Panou admin · Tanlas")}
 <main class="wrap" id="app">
   <p class="muted" id="loading">Se încarcă…</p>
   <section class="kpis" id="kpis"></section>
+  <section class="box">
+    <h2>Vizitatori <span class="muted small">— din ce țară, cât au stat și când (ora Elveției). Apasă pe un rând ca să vezi ce a făcut.</span></h2>
+    <div class="tablewrap"><table class="visits"><thead><tr>
+      <th>Când</th><th>Țară</th><th>Cât a stat</th><th>Pagini</th><th>Acțiuni</th><th>Dispozitiv</th><th>Limbă</th><th>Venit de la</th>
+    </tr></thead><tbody id="recent"></tbody></table></div>
+  </section>
   <section class="box"><h2>Vizite pe zi</h2><div id="chart" class="chart"></div></section>
   <div class="grid">
     <section class="box"><h2>Țări</h2><div id="countries"></div></section>
@@ -68,12 +74,6 @@ export const PANEL_HTML = `${HEAD("Panou admin · Tanlas")}
     <section class="box"><h2>De unde au venit</h2><div id="referrers"></div></section>
     <section class="box"><h2>Dispozitive și limbă</h2><div id="devices"></div><div id="langs"></div></section>
   </div>
-  <section class="box">
-    <h2>Ultimele vizite <span class="muted small">(apasă pe o vizită ca să vezi pașii)</span></h2>
-    <div class="tablewrap"><table class="visits"><thead><tr>
-      <th>Început</th><th>Țară</th><th>Durată</th><th>Pagini</th><th>Acțiuni</th><th>Dispozitiv</th><th>Limbă</th><th>Sursă</th><th>Intrare</th>
-    </tr></thead><tbody id="recent"></tbody></table></div>
-  </section>
   <p class="muted small privacy">Statistici fără cookie-uri și fără adrese IP stocate. O vizită este recunoscută printr-un cod care se schimbă zilnic; „vizitatori” înseamnă persoane distincte pe zi. Vizitele voastre, când sunteți logați, nu se numără. Datele se șterg automat după 13 luni.</p>
 </main>
 <dialog id="dlg"><div class="dlg__head"><h2 id="dlgTitle">Vizită</h2><button type="button" class="link" id="dlgClose">Închide ✕</button></div><div id="dlgBody"></div></dialog>
@@ -168,8 +168,9 @@ var DN;try{DN=new Intl.DisplayNames(["ro"],{type:"region"})}catch(e){}
 function country(c){if(!c||c==="??"||c==="XX"||c==="T1")return"necunoscută";var n=c;try{n=DN?DN.of(c):c}catch(e){}return flag(c)+" "+n}
 function flag(c){if(!/^[A-Z]{2}$/.test(c))return"";return String.fromCodePoint(127397+c.charCodeAt(0),127397+c.charCodeAt(1))}
 function dur(ms){ms=Math.round(ms||0);var s=Math.round(ms/1000);if(s<60)return s+" s";var m=Math.floor(s/60);if(m<60)return m+" min "+(s%60)+" s";return Math.floor(m/60)+" h "+(m%60)+" min"}
-function dt(ms){return new Date(ms).toLocaleString("ro-CH",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})}
-function tm(ms){return new Date(ms).toLocaleTimeString("ro-CH",{hour:"2-digit",minute:"2-digit",second:"2-digit"})}
+var TZ="Europe/Zurich";
+function dt(ms){return new Date(ms).toLocaleString("ro-RO",{timeZone:TZ,weekday:"short",day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit"})}
+function tm(ms){return new Date(ms).toLocaleTimeString("ro-RO",{timeZone:TZ,hour:"2-digit",minute:"2-digit",second:"2-digit"})}
 var SECT={principle:"Principiu",modules:"Module",explore:"În perete (explorare)",compare:"Comparație",planning:"Planificare",process:"Proces",contact:"Contact / ofertă",about:"Despre noi"};
 var PAGE={"/":"Pagina principală","/planer/":"Planificator (configurator)","/404.html":"Pagină inexistentă"};
 var DEV={wc:"WC",bidet:"bideu",basin:"lavoar",double:"lavoar dublu",shower:"duș",bathtub:"cadă",urinal:"pisoar",washer:"mașină de spălat",sink:"chiuvetă bucătărie",slop:"chiuvetă serviciu",grab:"bară de sprijin",mirror:"oglindă"};
@@ -215,7 +216,7 @@ function render(d){
   bars($("devices"),d.devices,function(r){return r.device},function(r){return r.visits});
   bars($("langs"),d.langs,function(r){return"Limbă: "+lang(r.lang)},function(r){return r.visits});
   $("recent").innerHTML=d.recent.length?d.recent.map(function(v){
-    return'<tr data-id="'+esc(v.id)+'"><td>'+dt(v.started)+'</td><td>'+esc(country(v.country))+(v.region?' <span class="muted small">'+esc(v.region)+'</span>':'')+'</td><td>'+dur(v.engaged_ms)+'</td><td>'+v.pages+'</td><td>'+v.actions+'</td><td>'+esc(v.device+" · "+v.browser)+'</td><td>'+esc(lang(v.lang))+'</td><td>'+esc(v.referrer||v.utm_source||"direct")+'</td><td>'+esc(PAGE[v.entry]||v.entry)+'</td></tr>'}).join(""):'<tr><td colspan="9" class="empty">Încă nu sunt vizite în perioada aleasă.</td></tr>';
+    return'<tr data-id="'+esc(v.id)+'"><td>'+esc(dt(v.started))+'</td><td>'+esc(country(v.country))+(v.region?' <span class="muted small">'+esc(v.region)+'</span>':'')+'</td><td><b>'+dur(v.engaged_ms)+'</b></td><td>'+v.pages+'</td><td>'+v.actions+'</td><td>'+esc(v.device+" · "+v.browser)+'</td><td>'+esc(lang(v.lang))+'</td><td>'+esc(v.referrer||v.utm_source||"direct")+'</td></tr>'}).join(""):'<tr><td colspan="8" class="empty">Încă nu sunt vizite în perioada aleasă.</td></tr>';
 }
 document.querySelectorAll(".range button").forEach(function(b){b.addEventListener("click",function(){
   document.querySelectorAll(".range button").forEach(function(o){o.setAttribute("aria-pressed",o===b?"true":"false")});
