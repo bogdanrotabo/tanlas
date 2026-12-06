@@ -21,7 +21,7 @@ export const LOGIN_HTML = `${HEAD("Admin · Tanlas")}
   <!--MSG-->
   <form id="loginForm" novalidate>
     <label for="email">Adresa de email</label>
-    <input id="email" name="email" type="email" autocomplete="email" required placeholder="nume@tanlas.ch">
+    <input id="email" name="email" type="email" autocomplete="email" required placeholder="adresa@exemplu.ch">
     <button class="btn" type="submit">Trimite linkul de acces</button>
   </form>
   <p class="note" id="loginMsg" role="status" aria-live="polite" hidden></p>
@@ -172,6 +172,8 @@ function dt(ms){return new Date(ms).toLocaleString("ro-CH",{day:"2-digit",month:
 function tm(ms){return new Date(ms).toLocaleTimeString("ro-CH",{hour:"2-digit",minute:"2-digit",second:"2-digit"})}
 var SECT={principle:"Principiu",modules:"Module",explore:"În perete (explorare)",compare:"Comparație",planning:"Planificare",process:"Proces",contact:"Contact / ofertă",about:"Despre noi"};
 var PAGE={"/":"Pagina principală","/planer/":"Planificator (configurator)","/404.html":"Pagină inexistentă"};
+var DEV={wc:"WC",bidet:"bideu",basin:"lavoar",double:"lavoar dublu",shower:"duș",bathtub:"cadă",urinal:"pisoar",washer:"mașină de spălat",sink:"chiuvetă bucătărie",slop:"chiuvetă serviciu",grab:"bară de sprijin",mirror:"oglindă"};
+function devs(s){return String(s||"").replace(/\\b(wc|bidet|basin|double|shower|bathtub|urinal|washer|sink|slop|grab|mirror)\\b/g,function(m){return DEV[m]})}
 var LANGN;try{LANGN=new Intl.DisplayNames(["ro"],{type:"language"})}catch(e){}
 function lang(l){if(!l||l==="?")return"?";try{return LANGN?LANGN.of(l):l}catch(e){return l}}
 
@@ -225,7 +227,7 @@ $("recent").addEventListener("click",function(e){var tr=e.target.closest("tr[dat
     var html='<dl class="meta">'+meta.map(function(m){return"<dt>"+esc(m[0])+"</dt><dd>"+esc(m[1])+"</dd>"}).join("")+"</dl>";
     html+='<ol class="tl">'+d.events.map(function(e){
       var what=e.type==="pageview"?"Pagină: "+(PAGE[e.path]||e.path):e.type==="section"?"A văzut secțiunea: "+(SECT[e.detail]||e.detail):e.name;
-      var det=e.type==="action"&&e.detail?' <span class="d">('+esc(e.detail)+')</span>':"";
+      var det=e.type==="action"&&e.detail?' <span class="d">('+esc(devs(e.detail))+')</span>':"";
       return'<li class="'+e.type+'"><time>'+tm(e.ts)+'</time>'+esc(what)+det+'</li>'}).join("")+"</ol>";
     $("dlgBody").innerHTML=html;$("dlg").showModal();})});
 $("dlgClose").addEventListener("click",function(){$("dlg").close()});
