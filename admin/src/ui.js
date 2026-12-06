@@ -143,6 +143,21 @@ dialog::backdrop{background:rgba(12,43,48,.4)}
 .tl time{color:var(--muted);font-variant-numeric:tabular-nums;margin-right:8px}
 .tl .d{color:var(--muted)}
 .privacy{margin-top:8px}
+/* On a tablet the eight-column visitor table ran 259px past its box (portrait)
+   and 3px (landscape). Between 641 and 1100px the cells are tighter, the
+   language column steps out (it stays in the visit's detail) and the source is
+   cut to one width; below 900px the actions count steps out too. */
+@media (min-width:641px) and (max-width:1100px){
+.wrap{padding:16px}
+table.visits th,table.visits td{padding:7px 7px;font-size:13px}
+table.visits th:nth-child(7),table.visits td:nth-child(7){display:none}
+table.visits td:nth-child(8){max-width:140px;overflow:hidden;text-overflow:ellipsis}
+}
+@media (min-width:641px) and (max-width:900px){
+table.visits th:nth-child(5),table.visits td:nth-child(5){display:none}
+table.visits td:nth-child(2){max-width:170px;overflow:hidden;text-overflow:ellipsis}
+table.visits td:nth-child(8){max-width:110px}
+}
 /* On a phone the visitor table becomes three short lines per visit instead of
    eight columns scrolling sideways: who and how long, when and how many pages,
    on what and from where. Actions and language stay in the visit's detail. */
