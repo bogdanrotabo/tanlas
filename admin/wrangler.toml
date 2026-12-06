@@ -19,7 +19,7 @@ RETENTION_DAYS = "395"
 [[d1_databases]]
 binding = "DB"
 database_name = "tanlas-analytics"
-database_id = "REPLACE_WITH_D1_ID"
+database_id = "832668af-1f57-4d94-8f38-b186b626e35e"
 
 [triggers]
 crons = ["17 3 * * *"]
