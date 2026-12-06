@@ -143,6 +143,29 @@ dialog::backdrop{background:rgba(12,43,48,.4)}
 .tl time{color:var(--muted);font-variant-numeric:tabular-nums;margin-right:8px}
 .tl .d{color:var(--muted)}
 .privacy{margin-top:8px}
+/* On a phone the visitor table becomes three short lines per visit instead of
+   eight columns scrolling sideways: who and how long, when and how many pages,
+   on what and from where. Actions and language stay in the visit's detail. */
+@media (max-width:640px){
+.top{padding:10px 12px;gap:8px}.range button{padding:6px 9px}.who{font-size:13px}.wrap{padding:12px}
+.tablewrap{overflow:visible}
+table.visits thead{display:none}
+table.visits,table.visits tbody{display:block}
+table.visits tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:10px 2px;border-bottom:1px solid var(--line)}
+table.visits td{display:block;padding:0;border:0;min-width:0;overflow:hidden;text-overflow:ellipsis}
+table.visits td:nth-child(2){grid-row:1;grid-column:1;font-weight:600}
+table.visits td:nth-child(3){grid-row:1;grid-column:2;text-align:right}
+table.visits td:nth-child(1){grid-row:2;grid-column:1;color:var(--muted);font-size:13px}
+table.visits td:nth-child(4){grid-row:2;grid-column:2;text-align:right;color:var(--muted);font-size:13px}
+table.visits td:nth-child(4)::after{content:" pag."}
+table.visits td:nth-child(6){grid-row:3;grid-column:1;color:var(--muted);font-size:13px}
+table.visits td:nth-child(8){grid-row:3;grid-column:2;text-align:right;color:var(--muted);font-size:13px;max-width:150px}
+table.visits td:nth-child(5),table.visits td:nth-child(7){display:none}
+table.visits td.empty{grid-column:1/-1;grid-row:1}
+table.visits:not(.all) tbody tr:nth-child(n+16){display:none}
+.more{display:block;margin:10px auto 0;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+}
+@media (min-width:641px){.more{display:none}}
 `;
 
 export const APP_JS = `(function(){"use strict";
@@ -217,6 +240,13 @@ function render(d){
   bars($("langs"),d.langs,function(r){return"Limbă: "+lang(r.lang)},function(r){return r.visits});
   $("recent").innerHTML=d.recent.length?d.recent.map(function(v){
     return'<tr data-id="'+esc(v.id)+'"><td>'+esc(dt(v.started))+'</td><td>'+esc(country(v.country))+(v.region?' <span class="muted small">'+esc(v.region)+'</span>':'')+'</td><td><b>'+dur(v.engaged_ms)+'</b></td><td>'+v.pages+'</td><td>'+v.actions+'</td><td>'+esc(v.device+" · "+v.browser)+'</td><td>'+esc(lang(v.lang))+'</td><td>'+esc(v.referrer||v.utm_source||"direct")+'</td></tr>'}).join(""):'<tr><td colspan="8" class="empty">Încă nu sunt vizite în perioada aleasă.</td></tr>';
+  // On a phone only the first 15 visits show until asked, so the chart and the
+  // rankings below are not pushed thousands of pixels down.
+  var tbl=$("recent").closest("table"),more=document.getElementById("more");tbl.classList.remove("all");
+  if(d.recent.length>15){if(!more){more=document.createElement("button");more.type="button";more.id="more";more.className="more";
+    more.addEventListener("click",function(){tbl.classList.add("all");more.hidden=true});tbl.parentNode.after(more)}
+    more.hidden=false;more.textContent="Arată toate cele "+d.recent.length+" vizite"}
+  else if(more)more.hidden=true;
 }
 document.querySelectorAll(".range button").forEach(function(b){b.addEventListener("click",function(){
   document.querySelectorAll(".range button").forEach(function(o){o.setAttribute("aria-pressed",o===b?"true":"false")});
