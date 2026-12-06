@@ -83,7 +83,8 @@
     if (!w.segs.length) w.segs.push({ w: 300, full: false });
     w.segs.forEach(function (g) { g.w = clamp(num(g.w, 100), 20, 800); g.full = !!g.full; });
     var W = widthOf(w);
-    w.objs = w.objs.filter(function (o) { return TYPES[o.type]; });
+    // Own keys only: a shared link could name "constructor" or "toString".
+    w.objs = w.objs.filter(function (o) { return Object.prototype.hasOwnProperty.call(TYPES, o.type); });
     w.objs.forEach(function (o) {
       var T = TYPES[o.type], half = T.fw / 2;
       o.x = clamp(num(o.x, half), half, Math.max(half, W - half));
