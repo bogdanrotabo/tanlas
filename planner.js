@@ -407,7 +407,7 @@
       pal.setAttribute("data-lang", doc.documentElement.lang);
       ORDER.forEach(function (k) {
         var b = doc.createElement("button");
-        b.type = "button"; b.className = "pl-add";
+        b.type = "button"; b.className = "pl-add"; b.setAttribute("data-type", k);
         var ic = doc.createElementNS(SVGNS, "svg");
         ic.setAttribute("viewBox", "-80 -215 160 220"); ic.setAttribute("aria-hidden", "true");
         var gg = el("g", {}, ic); symbol(gg, k, TYPES[k].h, 200);

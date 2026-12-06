@@ -187,6 +187,15 @@ html[dir="rtl"] .arrow:hover svg { transform: scaleX(-1) translateX(5px); }
 .flagimg { height: 14px; width: auto; display: block; border: 1px solid rgba(0, 0, 0, .14); }
 
 .lang-switcher { position: relative; }
+
+/* Admin: a small box at the top, for Bogdan and Claudiu. Sign-in is checked on the server. */
+.hdr__admin {
+  display: inline-flex; align-items: center; min-height: 34px; padding: 4px 10px;
+  border: 1px solid var(--line); border-radius: 6px; font-size: .8rem; font-weight: 600;
+  letter-spacing: .04em; text-decoration: none; color: var(--graphite, inherit);
+}
+.hdr__admin:hover, .hdr__admin:focus-visible { border-color: var(--tq-ink); color: var(--tq-ink); }
+@media (max-width: 640px) { .hdr__admin { padding: 4px 8px; font-size: .74rem; } }
 .lang-btn {
   display: flex; align-items: center; gap: 8px;
   min-height: 44px; padding: 8px 14px;

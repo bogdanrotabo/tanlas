@@ -2,5 +2,6 @@
 # the maintenance scripts and the README stay in the repository.
 exclude:
   - scripts
+  - admin
   - README.md
   - .gitignore

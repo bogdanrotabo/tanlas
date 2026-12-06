@@ -152,7 +152,8 @@
     "tagline": "Prefabricerade sanitetsväggar, efter mått.",
     "col_company": "Företag",
     "rights": "Tanlas Modul · Schaffhausen, Schweiz",
-    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 och AquaClean är varumärken som tillhör respektive ägare. Tanlas Modul är ett oberoende företag."
+    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 och AquaClean är varumärken som tillhör respektive ägare. Tanlas Modul är ett oberoende företag.",
+    "stats": "Anonym besöksstatistik utan cookies: IP-adresser sparas inte, endast land, besökta sidor och klick."
   },
   "notfound": {
     "title": "Sidan hittades inte",
