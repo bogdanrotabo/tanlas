@@ -152,7 +152,8 @@
     "tagline": "Eeltoodetud sanitaarseinad mõõtude järgi.",
     "col_company": "Ettevõte",
     "rights": "Tanlas Modul · Schaffhausen, Šveits",
-    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 ja AquaClean on nende omanike kaubamärgid. Tanlas Modul on sõltumatu ettevõte."
+    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 ja AquaClean on nende omanike kaubamärgid. Tanlas Modul on sõltumatu ettevõte.",
+    "stats": "Anonüümne külastusstatistika ilma küpsisteta: IP-aadresse ei salvestata, ainult riik, külastatud lehed ja klikid."
   },
   "notfound": {
     "title": "Lehte ei leitud",

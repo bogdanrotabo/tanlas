@@ -152,7 +152,8 @@
     "tagline": "Сглобяеми санитарни стени, по мярка.",
     "col_company": "Фирма",
     "rights": "Tanlas Modul · Шафхаузен, Швейцария",
-    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 и AquaClean са търговски марки на съответните им собственици. Tanlas Modul е независима фирма."
+    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 и AquaClean са търговски марки на съответните им собственици. Tanlas Modul е независима фирма.",
+    "stats": "Анонимна статистика на посещенията без бисквитки: IP адресите не се съхраняват, само държава, посетени страници и кликвания."
   },
   "notfound": {
     "title": "Страницата не е намерена",

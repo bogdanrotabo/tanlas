@@ -152,7 +152,8 @@
     "tagline": "Predizdelane sanitarne stene, po meri.",
     "col_company": "Podjetje",
     "rights": "Tanlas Modul · Schaffhausen, Švica",
-    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 in AquaClean so blagovne znamke svojih lastnikov. Tanlas Modul je neodvisno podjetje."
+    "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 in AquaClean so blagovne znamke svojih lastnikov. Tanlas Modul je neodvisno podjetje.",
+    "stats": "Anonimna statistika obiskov brez piškotkov: naslovi IP se ne shranjujejo, le država, obiskane strani in kliki."
   },
   "notfound": {
     "title": "Strani ni mogoče najti",
