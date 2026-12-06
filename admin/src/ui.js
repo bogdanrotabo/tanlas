@@ -231,6 +231,6 @@ $("recent").addEventListener("click",function(e){var tr=e.target.closest("tr[dat
       return'<li class="'+e.type+'"><time>'+tm(e.ts)+'</time>'+esc(what)+det+'</li>'}).join("")+"</ol>";
     $("dlgBody").innerHTML=html;$("dlg").showModal();})});
 $("dlgClose").addEventListener("click",function(){$("dlg").close()});
-$("logout").addEventListener("click",function(){fetch("/api/admin/logout",{method:"POST"}).then(function(){location.href="/admin"})});
+$("logout").addEventListener("click",function(){fetch("/api/admin/logout",{method:"POST"}).then(function(){location.href="/"})});
 load();
 })();`;
