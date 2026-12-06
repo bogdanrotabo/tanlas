@@ -67,7 +67,7 @@ function secHeaders(extra) {
   return Object.assign({
     "Cache-Control": "no-store",
     "X-Content-Type-Options": "nosniff",
-    "Referrer-Policy": "no-referrer",
+    "Referrer-Policy": "same-origin", // "no-referrer" makes browsers send Origin: null on our own form posts
     "X-Frame-Options": "DENY",
     "X-Robots-Tag": "noindex, nofollow",
   }, extra || {});
@@ -102,8 +102,12 @@ function getCookie(request, name) {
   return "";
 }
 function sameOrigin(request) {
+  // Browsers say where a request comes from in Sec-Fetch-Site; it is reliable even
+  // when Origin is "null" (a page served with a strict referrer policy).
+  const site = request.headers.get("Sec-Fetch-Site");
+  if (site) return site === "same-origin" || site === "none";
   const o = request.headers.get("Origin");
-  if (!o) return true; // sendBeacon from older browsers; cookies are SameSite=Strict anyway
+  if (!o || o === "null") return true; // older browsers / sendBeacon; cookies are SameSite=Strict anyway
   try { return new URL(o).host === new URL(request.url).host; } catch (e) { return false; }
 }
 function clip(s, n) { return s == null ? null : String(s).slice(0, n); }
