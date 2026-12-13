@@ -52,8 +52,8 @@
   },
   "modules": {
     "eyebrow": "Moduļi",
-    "title_strong": "Četras aprīkojuma līnijas",
-    "title_light": "No viena tualetes poda līdz pilnai vannas istabai",
+    "title_strong": "Piecas aprīkojuma līnijas",
+    "title_light": "No viena tualetes poda līdz vannas istabai un virtuvei",
     "basic_title": "Siena piekaramajam tualetes podam",
     "basic_text": "Tualetes pārbūvei, kad pārējā vannas istabas instalācija paliek. Elements ietver iebūvējamo skalojamo kasti, ūdens pieslēgumu un noteku.",
     "complete_title": "Instalācijas siena vannas istabai",
@@ -62,6 +62,14 @@
     "premium_text": "Papildina STANDARD ar apkures loku sienā, skaņu slāpējošām kanalizācijas caurulēm un sagatavošanu tualetes podam ar bidē funkciju.",
     "duofix_title": "Instalācijas siena līdz griestiem",
     "duofix_text": "Duofix siena līdz griestiem tualetei, izlietnei, veļas mašīnai un vannai.",
+    "kitchen_title": "Instalācijas siena virtuvei",
+    "kitchen_text": "Siena līdz griestiem ar visiem pieslēgumiem aiz virtuves mēbelēm. Izmērus un novietojumu nosaka virtuves plāns.",
+    "kitchen_1": "Rāmis līdz griestiem",
+    "kitchen_2": "Ūdens un noteka izlietnei",
+    "kitchen_3": "Pieslēgums trauku mazgājamajai mašīnai",
+    "kitchen_4": "Pastiprinājums augšējiem skapīšiem",
+    "kitchen_5": "Atvere tvaika nosūcējam",
+    "kitchen_6": "Pieslēgums veļas mazgājamajai mašīnai",
     "link": "Skatīt aprīkojumu",
     "plan_link": "Plānojiet sienu",
     "addon": "Apdare ar Geberit paneli un santehnikas uzstādīšana pēc pieprasījuma.",
@@ -164,7 +172,8 @@
     "basic": "BASIC",
     "standard": "STANDARD",
     "custom": "PERSONALIZĒTA",
-    "duofix": "DUOFIX"
+    "duofix": "DUOFIX",
+    "kitchen": "VIRTUVE"
   },
   "planner": {
     "meta_title": "Sienas plānotājs — Tanlas Modul",

@@ -18,7 +18,7 @@ Served by GitHub Pages from `main`, behind Cloudflare.
 | `404.html` | Served by GitHub Pages for any address that does not exist. |
 
 The wall is drawn once, inside `<svg id="xSvg">` in `index.html`, and copied by
-`app.js` into the hero and the three module tiles. Change the drawing there and
+`app.js` into the hero and the first three module tiles. Change the drawing there and
 all five pictures change.
 
 ## Changing a text

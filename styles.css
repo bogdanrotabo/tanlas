@@ -713,6 +713,28 @@ html[dir="rtl"] .checks li::before { transform: rotate(45deg); }
 }
 .tiles [data-reveal]:nth-child(4) { transition-delay: .27s; }
 
+/* The fifth line: the kitchen wall. A kitchen wall is long, so its tile runs
+   across the whole row, drawing beside text. What Tanlas does not build (the
+   furniture) is only dashed in, so the wall reads as a kitchen. */
+.tile--kitchen { grid-column: 1 / -1; }
+.tile--kitchen .tile__art { aspect-ratio: auto; }
+.tile--kitchen .tile__body { background: var(--petrol-2); color: #fff; }
+.tile--kitchen .tile__tag { color: var(--tq); }
+.tile--kitchen .tile__text { margin-bottom: 20px; color: rgba(255, 255, 255, .8); }
+.k-list { list-style: none; padding: 0; margin-bottom: 26px; border-top: 1px solid rgba(255, 255, 255, .16); }
+.k-list li { display: flex; gap: 12px; align-items: center; padding: 9px 0; border-bottom: 1px solid rgba(255, 255, 255, .16); font-size: .98rem; }
+.k-list b { flex: none; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--tq); color: var(--ink); font-size: .85rem; }
+.w-el .k-plate { fill: rgba(1, 190, 184, .32); stroke: var(--tq); }
+.k-furn path, .k-ghost { fill: none; stroke: rgba(255, 255, 255, .72); stroke-width: 1.8; stroke-dasharray: 7 5; }
+.k-furn .k-solid { stroke: #eef5f6; stroke-width: 2.4; stroke-dasharray: none; }
+.k-furn .k-top { stroke: #eef5f6; stroke-width: 4; stroke-dasharray: none; }
+.k-marks circle { fill: var(--tq); stroke: var(--petrol); stroke-width: 2; }
+.k-marks text { fill: var(--ink); font-size: 18px; font-weight: 800; text-anchor: middle; }
+@media (max-width: 640px) { .k-marks circle { r: 27px; } .k-marks text { font-size: 32px; transform: translateY(5px); } }
+@media (min-width: 901px) {
+  .tile--kitchen { display: grid; grid-template-columns: 1.7fr 1fr; }
+}
+
 /* ======================================================= wall planner -- */
 /* /planer/: the drawing on the blueprint ground on the left, the steps on
    the right; one under the other on a phone. */

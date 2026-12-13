@@ -52,8 +52,8 @@
   },
   "modules": {
     "eyebrow": "Módulos",
-    "title_strong": "Quatro linhas de equipamento",
-    "title_light": "De uma só sanita à casa de banho completa",
+    "title_strong": "Cinco linhas de equipamento",
+    "title_light": "De uma só sanita à casa de banho e à cozinha",
     "basic_title": "Parede para sanita suspensa",
     "basic_text": "Para remodelações da sanita em que a restante instalação da casa de banho se mantém. O elemento inclui o autoclismo de encastrar, a ligação de água e o esgoto.",
     "complete_title": "Parede de instalação para a casa de banho",
@@ -62,6 +62,14 @@
     "premium_text": "Acrescenta à STANDARD um circuito de aquecimento na parede, tubagens de esgoto com isolamento acústico e a preparação para uma sanita com duche.",
     "duofix_title": "Parede técnica até ao teto",
     "duofix_text": "Uma parede Duofix até ao teto para sanita, lavatório, máquina de lavar e banheira.",
+    "kitchen_title": "Parede técnica para a cozinha",
+    "kitchen_text": "Uma parede até ao teto com todas as ligações atrás dos móveis de cozinha. As medidas e as posições seguem o projeto da cozinha.",
+    "kitchen_1": "Estrutura até ao teto",
+    "kitchen_2": "Água e esgoto para o lava-loiça",
+    "kitchen_3": "Ligação para a máquina de lavar loiça",
+    "kitchen_4": "Reforço para os armários superiores",
+    "kitchen_5": "Abertura para o exaustor",
+    "kitchen_6": "Ligação para a máquina de lavar roupa",
     "link": "Ver o equipamento",
     "plan_link": "Planear a parede",
     "addon": "Revestimento com painel Geberit e instalação das louças sanitárias a pedido.",
@@ -164,7 +172,8 @@
     "basic": "BASIC",
     "standard": "STANDARD",
     "custom": "PERSONALIZADA",
-    "duofix": "DUOFIX"
+    "duofix": "DUOFIX",
+    "kitchen": "COZINHA"
   },
   "planner": {
     "meta_title": "Planeador de paredes — Tanlas Modul",

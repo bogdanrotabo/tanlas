@@ -52,8 +52,8 @@
   },
   "modules": {
     "eyebrow": "Moduliai",
-    "title_strong": "Keturios komplektacijos linijos",
-    "title_light": "Nuo vieno unitazo iki viso vonios kambario",
+    "title_strong": "Penkios komplektacijos linijos",
+    "title_light": "Nuo vieno unitazo iki vonios kambario ir virtuvės",
     "basic_title": "Siena pakabinamam unitazui",
     "basic_text": "Unitazo pertvarkymui, kai likusi vonios kambario instaliacija lieka. Elementą sudaro potinkinis bakelis, vandens jungtis ir nuotakas.",
     "complete_title": "Instaliacinė siena vonios kambariui",
@@ -62,6 +62,14 @@
     "premium_text": "Papildo STANDARD šildymo kontūru sienoje, garsą slopinančiais nuotekų vamzdžiais ir paruošimu unitazui su bidė funkcija.",
     "duofix_title": "Instaliacinė siena iki lubų",
     "duofix_text": "Duofix siena iki lubų unitazui, praustuvui, skalbimo mašinai ir voniai.",
+    "kitchen_title": "Instaliacinė siena virtuvei",
+    "kitchen_text": "Siena iki lubų su visomis jungtimis už virtuvės baldų. Matmenys ir vietos parenkami pagal virtuvės planą.",
+    "kitchen_1": "Rėmas iki lubų",
+    "kitchen_2": "Vanduo ir nuotekos plautuvei",
+    "kitchen_3": "Jungtis indaplovei",
+    "kitchen_4": "Sutvirtinimas pakabinamoms spintelėms",
+    "kitchen_5": "Anga gartraukiui",
+    "kitchen_6": "Jungtis skalbimo mašinai",
     "link": "Peržiūrėti komplektaciją",
     "plan_link": "Suplanuokite sieną",
     "addon": "Apdaila Geberit plokšte ir santechnikos montavimas pagal pageidavimą.",
@@ -164,7 +172,8 @@
     "basic": "BASIC",
     "standard": "STANDARD",
     "custom": "PERSONALIZUOTA",
-    "duofix": "DUOFIX"
+    "duofix": "DUOFIX",
+    "kitchen": "VIRTUVĖ"
   },
   "planner": {
     "meta_title": "Sienos planuotojas — Tanlas Modul",

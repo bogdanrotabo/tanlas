@@ -52,8 +52,8 @@
   },
   "modules": {
     "eyebrow": "模块",
-    "title_strong": "四条配置系列",
-    "title_light": "从单个马桶到完整浴室",
+    "title_strong": "五条配置系列",
+    "title_light": "从单个马桶到浴室和厨房",
     "basic_title": "壁挂式马桶安装墙",
     "basic_text": "适用于仅改造马桶、浴室其余管线保持不变的情况。该构件包含隐藏式水箱、进水接口和排水口。",
     "complete_title": "浴室安装墙",
@@ -62,6 +62,14 @@
     "premium_text": "在 STANDARD 的基础上增加墙内采暖回路、隔音排水管，并为智能冲洗马桶预留接口。",
     "duofix_title": "通高安装墙",
     "duofix_text": "一面直达天花板的 Duofix 墙体，用于坐便器、洗脸盆、洗衣机和浴缸。",
+    "kitchen_title": "厨房安装墙",
+    "kitchen_text": "一面通高墙体，所有接口都在橱柜后方。尺寸和位置以厨房平面图为准。",
+    "kitchen_1": "通高框架",
+    "kitchen_2": "水槽的给水和排水",
+    "kitchen_3": "洗碗机接口",
+    "kitchen_4": "吊柜加固",
+    "kitchen_5": "油烟机开口",
+    "kitchen_6": "洗衣机接口",
     "link": "查看配置",
     "plan_link": "自行规划墙体",
     "addon": "可按需提供 Geberit 面板饰面及卫浴洁具安装。",
@@ -164,7 +172,8 @@
     "basic": "BASIC",
     "standard": "STANDARD",
     "custom": "个性化",
-    "duofix": "DUOFIX"
+    "duofix": "DUOFIX",
+    "kitchen": "厨房"
   },
   "planner": {
     "meta_title": "墙体规划器 — Tanlas Modul",

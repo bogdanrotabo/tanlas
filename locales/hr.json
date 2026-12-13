@@ -52,8 +52,8 @@
   },
   "modules": {
     "eyebrow": "Moduli",
-    "title_strong": "Četiri linije opreme",
-    "title_light": "Od jednog WC-a do kompletne kupaonice",
+    "title_strong": "Pet linija opreme",
+    "title_light": "Od jednog WC-a do kupaonice i kuhinje",
     "basic_title": "Predzid za viseći WC",
     "basic_text": "Za preuređenja WC-a kod kojih ostatak kupaonske instalacije ostaje. Element obuhvaća ugradbeni vodokotlić, priključak vode i odvod.",
     "complete_title": "Instalacijski zid za kupaonicu",
@@ -62,6 +62,14 @@
     "premium_text": "Dopunjuje STANDARD krugom grijanja u zidu, zvučno izoliranim odvodnim cijevima i pripremom za tuš-WC.",
     "duofix_title": "Instalacijski zid do stropa",
     "duofix_text": "Zid Duofix do stropa za WC, umivaonik, perilicu rublja i kadu.",
+    "kitchen_title": "Instalacijski zid za kuhinju",
+    "kitchen_text": "Zid do stropa sa svim priključcima iza kuhinjskih elemenata. Dimenzije i položaji prate plan kuhinje.",
+    "kitchen_1": "Okvir do stropa",
+    "kitchen_2": "Voda i odvod za sudoper",
+    "kitchen_3": "Priključak za perilicu posuđa",
+    "kitchen_4": "Ojačanje za viseće ormariće",
+    "kitchen_5": "Otvor za napu",
+    "kitchen_6": "Priključak za perilicu rublja",
     "link": "Pogledajte opremu",
     "plan_link": "Isplanirajte zid",
     "addon": "Obloga pločom Geberit i ugradnja sanitarija na zahtjev.",
@@ -164,7 +172,8 @@
     "basic": "BASIC",
     "standard": "STANDARD",
     "custom": "PERSONALIZIRANA",
-    "duofix": "DUOFIX"
+    "duofix": "DUOFIX",
+    "kitchen": "KUHINJA"
   },
   "planner": {
     "meta_title": "Planer zida — Tanlas Modul",

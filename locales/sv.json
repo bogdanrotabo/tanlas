@@ -52,8 +52,8 @@
   },
   "modules": {
     "eyebrow": "Moduler",
-    "title_strong": "Fyra utrustningslinjer",
-    "title_light": "Från en enda toalett till hela badrummet",
+    "title_strong": "Fem utrustningslinjer",
+    "title_light": "Från en enda toalett till badrum och kök",
     "basic_title": "Förvägg för vägghängd toalett",
     "basic_text": "För toalettrenoveringar där resten av badrummets installation finns kvar. Elementet omfattar inbyggnadscistern, vattenanslutning och avlopp.",
     "complete_title": "Installationsvägg för badrummet",
@@ -62,6 +62,14 @@
     "premium_text": "Kompletterar STANDARD med en värmekrets i väggen, ljuddämpade avloppsrör och förberedelse för en duschtoalett.",
     "duofix_title": "Installationsvägg i full rumshöjd",
     "duofix_text": "En Duofix-vägg ända upp till taket för wc, tvättställ, tvättmaskin och badkar.",
+    "kitchen_title": "Installationsvägg för köket",
+    "kitchen_text": "En vägg i full rumshöjd med alla anslutningar bakom köksinredningen. Mått och placeringar följer köksritningen.",
+    "kitchen_1": "Ram i full rumshöjd",
+    "kitchen_2": "Vatten och avlopp för diskbänken",
+    "kitchen_3": "Anslutning för diskmaskinen",
+    "kitchen_4": "Förstärkning för väggskåp",
+    "kitchen_5": "Öppning för köksfläkten",
+    "kitchen_6": "Anslutning för tvättmaskinen",
     "link": "Visa utrustningen",
     "plan_link": "Planera väggen själv",
     "addon": "Beklädnad med Geberit-panel och montering av sanitetsporslin på begäran.",
@@ -164,7 +172,8 @@
     "basic": "BASIC",
     "standard": "STANDARD",
     "custom": "PERSONANPASSAD",
-    "duofix": "DUOFIX"
+    "duofix": "DUOFIX",
+    "kitchen": "KÖK"
   },
   "planner": {
     "meta_title": "Väggplanerare — Tanlas Modul",

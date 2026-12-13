@@ -52,8 +52,8 @@
   },
   "modules": {
     "eyebrow": "Module",
-    "title_strong": "Vier Ausstattungslinien",
-    "title_light": "Vom einzelnen WC bis zum kompletten Bad",
+    "title_strong": "Fünf Ausstattungslinien",
+    "title_light": "Vom einzelnen WC bis zu Bad und Küche",
     "basic_title": "Vorwand für ein Wand-WC",
     "basic_text": "Für WC-Umbauten, bei denen die übrige Badinstallation bestehen bleibt. Das Element umfasst Unterputzspülkasten, Wasseranschluss und Ablauf.",
     "complete_title": "Installationswand für das Bad",
@@ -62,6 +62,14 @@
     "premium_text": "Ergänzt STANDARD um einen Heizkreis in der Wand, schallgedämmte Abwasserleitungen und die Vorbereitung für ein Dusch-WC.",
     "duofix_title": "Raumhohe Installationswand",
     "duofix_text": "Eine Duofix-Wand bis unter die Decke für WC, Waschtisch, Waschmaschine und Badewanne.",
+    "kitchen_title": "Installationswand für die Küche",
+    "kitchen_text": "Eine raumhohe Wand mit allen Anschlüssen hinter der Küchenzeile. Masse und Positionen richten sich nach dem Küchenplan.",
+    "kitchen_1": "Raumhoher Rahmen",
+    "kitchen_2": "Wasser und Ablauf für die Spüle",
+    "kitchen_3": "Anschluss für den Geschirrspüler",
+    "kitchen_4": "Verstärkung für Oberschränke",
+    "kitchen_5": "Öffnung für den Dunstabzug",
+    "kitchen_6": "Anschluss für die Waschmaschine",
     "link": "Ausstattung ansehen",
     "plan_link": "Wand selbst planen",
     "addon": "Verkleidung mit Geberit-Paneel und Montage der Sanitärobjekte auf Wunsch.",
@@ -164,7 +172,8 @@
     "basic": "BASIC",
     "standard": "STANDARD",
     "custom": "PERSONALISIERT",
-    "duofix": "DUOFIX"
+    "duofix": "DUOFIX",
+    "kitchen": "KÜCHE"
   },
   "planner": {
     "meta_title": "Wandplaner — Tanlas Modul",

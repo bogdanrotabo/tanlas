@@ -52,8 +52,8 @@
   },
   "modules": {
     "eyebrow": "Moodulid",
-    "title_strong": "Neli varustustaset",
-    "title_light": "Ühest WC-st terve vannitoani",
+    "title_strong": "Viis varustustaset",
+    "title_light": "Ühest WC-st vannitoa ja köögini",
     "basic_title": "Eessein seina-WC jaoks",
     "basic_text": "WC ümberehituseks, kui ülejäänud vannitoa paigaldis jääb alles. Element sisaldab peitpaigaldusega loputuskasti, veeühendust ja äravoolu.",
     "complete_title": "Paigaldussein vannituppa",
@@ -62,6 +62,14 @@
     "premium_text": "Lisab STANDARD-tasemele seinas oleva kütteringi, mürasummutusega kanalisatsioonitorud ja ettevalmistuse dušš-WC jaoks.",
     "duofix_title": "Laeni ulatuv paigaldussein",
     "duofix_text": "Laeni ulatuv Duofix-sein WC, valamu, pesumasina ja vanni jaoks.",
+    "kitchen_title": "Paigaldussein köögile",
+    "kitchen_text": "Laeni ulatuv sein, kus kõik ühendused on köögimööbli taga. Mõõdud ja asukohad lähtuvad köögiplaanist.",
+    "kitchen_1": "Laeni ulatuv raam",
+    "kitchen_2": "Vesi ja äravool köögivalamule",
+    "kitchen_3": "Nõudepesumasina ühendus",
+    "kitchen_4": "Tugevdus seinakappidele",
+    "kitchen_5": "Ava õhupuhastile",
+    "kitchen_6": "Pesumasina ühendus",
     "link": "Vaata varustust",
     "plan_link": "Planeerige sein",
     "addon": "Geberiti paneeliga viimistlus ja sanitaartehnika paigaldus soovi korral.",
@@ -164,7 +172,8 @@
     "basic": "BASIC",
     "standard": "STANDARD",
     "custom": "ISIKUPÄRASTATUD",
-    "duofix": "DUOFIX"
+    "duofix": "DUOFIX",
+    "kitchen": "KÖÖK"
   },
   "planner": {
     "meta_title": "Seinaplaneerija — Tanlas Modul",

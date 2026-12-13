@@ -52,8 +52,8 @@
   },
   "modules": {
     "eyebrow": "Moduli",
-    "title_strong": "Štiri linije opreme",
-    "title_light": "Od enega stranišča do celotne kopalnice",
+    "title_strong": "Pet linij opreme",
+    "title_light": "Od enega stranišča do kopalnice in kuhinje",
     "basic_title": "Predstena za viseče stranišče",
     "basic_text": "Za prenove stranišča, pri katerih preostala kopalniška inštalacija ostane. Element obsega podometni splakovalnik, priključek vode in odtok.",
     "complete_title": "Inštalacijska stena za kopalnico",
@@ -62,6 +62,14 @@
     "premium_text": "Liniji STANDARD doda ogrevalni krog v steni, zvočno izolirane odtočne cevi in pripravo za stranišče s prho.",
     "duofix_title": "Inštalacijska stena do stropa",
     "duofix_text": "Stena Duofix do stropa za WC, umivalnik, pralni stroj in kad.",
+    "kitchen_title": "Inštalacijska stena za kuhinjo",
+    "kitchen_text": "Stena do stropa z vsemi priključki za kuhinjskimi elementi. Mere in položaji sledijo načrtu kuhinje.",
+    "kitchen_1": "Okvir do stropa",
+    "kitchen_2": "Voda in odtok za korito",
+    "kitchen_3": "Priključek za pomivalni stroj",
+    "kitchen_4": "Ojačitev za viseče omarice",
+    "kitchen_5": "Odprtina za napo",
+    "kitchen_6": "Priključek za pralni stroj",
     "link": "Oglejte si opremo",
     "plan_link": "Načrtujte steno",
     "addon": "Obloga s ploščo Geberit in montaža sanitarne opreme na zahtevo.",
@@ -164,7 +172,8 @@
     "basic": "BASIC",
     "standard": "STANDARD",
     "custom": "PERSONALIZIRANA",
-    "duofix": "DUOFIX"
+    "duofix": "DUOFIX",
+    "kitchen": "KUHINJA"
   },
   "planner": {
     "meta_title": "Načrtovalnik stene — Tanlas Modul",

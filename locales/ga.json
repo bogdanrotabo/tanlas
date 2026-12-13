@@ -52,8 +52,8 @@
   },
   "modules": {
     "eyebrow": "Modúil",
-    "title_strong": "Ceithre líne trealaimh",
-    "title_light": "Ó leithreas amháin go dtí an seomra folctha iomlán",
+    "title_strong": "Cúig líne trealaimh",
+    "title_light": "Ó leithreas amháin go dtí an seomra folctha agus an chistin",
     "basic_title": "Balla do leithreas balla-chrochta",
     "basic_text": "D'athchóiriú leithris nuair a fhanann an chuid eile de shuiteáil an tseomra folctha mar atá. Cuimsíonn an eilimint an sistéal folaithe, an nasc uisce agus an draein.",
     "complete_title": "Balla suiteála don seomra folctha",
@@ -62,6 +62,14 @@
     "premium_text": "Cuireann sé le STANDARD ciorcad téimh sa bhalla, píopaí dramhuisce fuaim-inslithe agus an t-ullmhúchán do leithreas cithfholctha.",
     "duofix_title": "Balla suiteála go dtí an tsíleáil",
     "duofix_text": "Balla Duofix suas go dtí an tsíleáil don leithreas, don doirteal, don mheaisín níocháin agus don fholcadán.",
+    "kitchen_title": "Balla suiteála don chistin",
+    "kitchen_text": "Balla suas go dtí an tsíleáil leis na naisc go léir taobh thiar de throscán na cistine. Leanann na toisí agus na suíomhanna plean na cistine.",
+    "kitchen_1": "Fráma suas go dtí an tsíleáil",
+    "kitchen_2": "Uisce agus draein don doirteal",
+    "kitchen_3": "Nasc don mhiasniteoir",
+    "kitchen_4": "Treisiú do na cófraí balla",
+    "kitchen_5": "Oscailt don chochall cócaireachta",
+    "kitchen_6": "Nasc don mheaisín níocháin",
     "link": "Féach ar an trealamh",
     "plan_link": "Pleanáil an balla",
     "addon": "Cumhdach le painéal Geberit agus suiteáil na bhfeisteas sláintíochta ar iarratas.",
@@ -164,7 +172,8 @@
     "basic": "BASIC",
     "standard": "STANDARD",
     "custom": "PEARSANTAITHE",
-    "duofix": "DUOFIX"
+    "duofix": "DUOFIX",
+    "kitchen": "CISTIN"
   },
   "planner": {
     "meta_title": "Pleanálaí balla — Tanlas Modul",

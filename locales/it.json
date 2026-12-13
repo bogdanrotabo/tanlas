@@ -52,8 +52,8 @@
   },
   "modules": {
     "eyebrow": "Moduli",
-    "title_strong": "Quattro linee di dotazione",
-    "title_light": "Dal singolo WC al bagno completo",
+    "title_strong": "Cinque linee di dotazione",
+    "title_light": "Dal singolo WC al bagno e alla cucina",
     "basic_title": "Parete per WC sospeso",
     "basic_text": "Per ristrutturare il WC mantenendo gli altri impianti del bagno. Il telaio riunisce cassetta da incasso, alimentazione e scarico.",
     "complete_title": "Parete attrezzata per il bagno",
@@ -62,6 +62,14 @@
     "premium_text": "Alla configurazione STANDARD si aggiungono un circuito di riscaldamento nella parete, scarichi a bassa emissione sonora e la predisposizione per WC doccia.",
     "duofix_title": "Parete attrezzata a tutta altezza",
     "duofix_text": "Una parete Duofix fino al soffitto per WC, lavabo, lavatrice e vasca da bagno.",
+    "kitchen_title": "Parete attrezzata per la cucina",
+    "kitchen_text": "Una parete a tutta altezza con tutti gli allacciamenti dietro i mobili della cucina. Misure e posizioni seguono il progetto della cucina.",
+    "kitchen_1": "Telaio a tutta altezza",
+    "kitchen_2": "Acqua e scarico per il lavello",
+    "kitchen_3": "Allacciamento per la lavastoviglie",
+    "kitchen_4": "Rinforzo per i pensili",
+    "kitchen_5": "Apertura per la cappa",
+    "kitchen_6": "Allacciamento per la lavatrice",
     "link": "Vedi la dotazione",
     "plan_link": "Progetta la parete",
     "addon": "Rivestimento con pannello Geberit e installazione dei sanitari a richiesta.",
@@ -164,7 +172,8 @@
     "basic": "BASIC",
     "standard": "STANDARD",
     "custom": "PERSONALIZZATA",
-    "duofix": "DUOFIX"
+    "duofix": "DUOFIX",
+    "kitchen": "CUCINA"
   },
   "planner": {
     "meta_title": "Planificatore pareti — Tanlas Modul",

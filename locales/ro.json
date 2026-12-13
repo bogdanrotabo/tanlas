@@ -52,8 +52,8 @@
   },
   "modules": {
     "eyebrow": "Module",
-    "title_strong": "Patru linii de dotare",
-    "title_light": "De la un singur WC la baia completă",
+    "title_strong": "Cinci linii de dotare",
+    "title_light": "De la un singur WC la baie și bucătărie",
     "basic_title": "Perete pentru WC suspendat",
     "basic_text": "Pentru renovarea WC-ului atunci când restul instalației din baie rămâne. Elementul cuprinde rezervorul încastrat, racordul de apă și scurgerea.",
     "complete_title": "Perete de instalații pentru baie",
@@ -62,6 +62,14 @@
     "premium_text": "Adaugă la STANDARD un circuit de încălzire în perete, țevi de scurgere izolate fonic și pregătirea pentru un WC cu funcție de bideu.",
     "duofix_title": "Perete de instalații până la tavan",
     "duofix_text": "Un perete Duofix până sub tavan pentru WC, lavoar, mașină de spălat și cadă.",
+    "kitchen_title": "Perete de instalații pentru bucătărie",
+    "kitchen_text": "Un perete până la tavan, cu toate racordurile în spatele mobilierului. Dimensiunile și pozițiile urmează planul bucătăriei.",
+    "kitchen_1": "Cadru până la tavan",
+    "kitchen_2": "Apă și scurgere pentru chiuvetă",
+    "kitchen_3": "Racord pentru mașina de spălat vase",
+    "kitchen_4": "Întăritură pentru dulapurile suspendate",
+    "kitchen_5": "Deschidere pentru hotă",
+    "kitchen_6": "Racord pentru mașina de spălat rufe",
     "link": "Vezi dotarea",
     "plan_link": "Planifică peretele",
     "addon": "Placare cu panou Geberit și montajul obiectelor sanitare la cerere.",
@@ -164,7 +172,8 @@
     "basic": "BASIC",
     "standard": "STANDARD",
     "custom": "PERSONALIZATĂ",
-    "duofix": "DUOFIX"
+    "duofix": "DUOFIX",
+    "kitchen": "BUCĂTĂRIE"
   },
   "planner": {
     "meta_title": "Planificator de pereți — Tanlas Modul",

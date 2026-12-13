@@ -52,8 +52,8 @@
   },
   "modules": {
     "eyebrow": "Moduulit",
-    "title_strong": "Neljä varustelulinjaa",
-    "title_light": "Yksittäisestä WC:stä kokonaiseen kylpyhuoneeseen",
+    "title_strong": "Viisi varustelulinjaa",
+    "title_light": "Yksittäisestä WC:stä kylpyhuoneeseen ja keittiöön",
     "basic_title": "Esiseinä seinä-WC:lle",
     "basic_text": "WC-remontteihin, joissa kylpyhuoneen muu asennus säilyy ennallaan. Elementti sisältää piiloasennettavan huuhtelusäiliön, vesiliitännän ja viemäröinnin.",
     "complete_title": "Asennusseinä kylpyhuoneeseen",
@@ -62,6 +62,14 @@
     "premium_text": "Täydentää STANDARD-linjaa seinään asennetulla lämmityspiirillä, äänieristetyillä viemäriputkilla ja pesevän WC:n valmiudella.",
     "duofix_title": "Huonekorkuinen asennusseinä",
     "duofix_text": "Kattoon asti ulottuva Duofix-seinä WC:lle, pesualtaalle, pesukoneelle ja kylpyammeelle.",
+    "kitchen_title": "Asennusseinä keittiöön",
+    "kitchen_text": "Huonekorkuinen seinä, jossa kaikki liitännät ovat keittiökalusteiden takana. Mitat ja sijainnit määräytyvät keittiösuunnitelman mukaan.",
+    "kitchen_1": "Huonekorkuinen runko",
+    "kitchen_2": "Vesi ja viemäri keittiöaltaalle",
+    "kitchen_3": "Liitäntä astianpesukoneelle",
+    "kitchen_4": "Vahvistus yläkaapeille",
+    "kitchen_5": "Aukko liesituulettimelle",
+    "kitchen_6": "Liitäntä pyykinkoneelle",
     "link": "Katso varustelu",
     "plan_link": "Suunnittele seinä",
     "addon": "Geberit-paneelilla tehty verhous ja saniteettikalusteiden asennus pyynnöstä.",
@@ -164,7 +172,8 @@
     "basic": "BASIC",
     "standard": "STANDARD",
     "custom": "PERSONOITU",
-    "duofix": "DUOFIX"
+    "duofix": "DUOFIX",
+    "kitchen": "KEITTIÖ"
   },
   "planner": {
     "meta_title": "Seinäsuunnittelija — Tanlas Modul",

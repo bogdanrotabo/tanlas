@@ -52,8 +52,8 @@
   },
   "modules": {
     "eyebrow": "Modules",
-    "title_strong": "Quatre lignes d'équipement",
-    "title_light": "Du WC seul à la salle de bains complète",
+    "title_strong": "Cinq lignes d'équipement",
+    "title_light": "Du WC seul à la salle de bains et à la cuisine",
     "basic_title": "Paroi pour WC suspendu",
     "basic_text": "Pour les rénovations de WC où le reste de l'installation de la salle de bains est conservé. L'élément comprend le réservoir encastré, l'arrivée d'eau et l'évacuation.",
     "complete_title": "Paroi d'installation pour la salle de bains",
@@ -62,6 +62,14 @@
     "premium_text": "Ajoute à STANDARD un circuit de chauffage dans la paroi, des conduites d'évacuation insonorisées et la préparation pour un WC lavant.",
     "duofix_title": "Paroi d'installation à hauteur de pièce",
     "duofix_text": "Une paroi Duofix jusqu'au plafond pour WC, lavabo, lave-linge et baignoire.",
+    "kitchen_title": "Paroi d'installation pour la cuisine",
+    "kitchen_text": "Une paroi à hauteur de pièce avec tous les raccordements derrière les meubles de cuisine. Les dimensions et les positions suivent le plan de la cuisine.",
+    "kitchen_1": "Bâti à hauteur de pièce",
+    "kitchen_2": "Eau et évacuation pour l'évier",
+    "kitchen_3": "Raccordement du lave-vaisselle",
+    "kitchen_4": "Renfort pour les meubles hauts",
+    "kitchen_5": "Ouverture pour la hotte",
+    "kitchen_6": "Raccordement du lave-linge",
     "link": "Voir l'équipement",
     "plan_link": "Planifier la paroi",
     "addon": "Habillage par panneau Geberit et pose des sanitaires sur demande.",
@@ -164,7 +172,8 @@
     "basic": "BASIC",
     "standard": "STANDARD",
     "custom": "PERSONNALISÉE",
-    "duofix": "DUOFIX"
+    "duofix": "DUOFIX",
+    "kitchen": "CUISINE"
   },
   "planner": {
     "meta_title": "Planificateur de paroi — Tanlas Modul",

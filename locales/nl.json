@@ -52,8 +52,8 @@
   },
   "modules": {
     "eyebrow": "Modules",
-    "title_strong": "Vier uitrustingslijnen",
-    "title_light": "Van één wc tot de complete badkamer",
+    "title_strong": "Vijf uitrustingslijnen",
+    "title_light": "Van één wc tot badkamer en keuken",
     "basic_title": "Voorwand voor een wandcloset",
     "basic_text": "Voor wc-renovaties waarbij de overige badkamerinstallatie blijft bestaan. Het element omvat het inbouwreservoir, de wateraansluiting en de afvoer.",
     "complete_title": "Installatiewand voor de badkamer",
@@ -62,6 +62,14 @@
     "premium_text": "Vult STANDARD aan met een verwarmingscircuit in de wand, geluidgedempte afvoerleidingen en de voorbereiding voor een douche-wc.",
     "duofix_title": "Installatiewand tot het plafond",
     "duofix_text": "Een Duofix-wand tot aan het plafond voor wc, wastafel, wasmachine en bad.",
+    "kitchen_title": "Installatiewand voor de keuken",
+    "kitchen_text": "Een wand tot aan het plafond met alle aansluitingen achter de keukenkasten. Maten en posities volgen het keukenplan.",
+    "kitchen_1": "Frame tot aan het plafond",
+    "kitchen_2": "Water en afvoer voor de spoelbak",
+    "kitchen_3": "Aansluiting voor de vaatwasser",
+    "kitchen_4": "Versteviging voor bovenkasten",
+    "kitchen_5": "Opening voor de afzuigkap",
+    "kitchen_6": "Aansluiting voor de wasmachine",
     "link": "Bekijk de uitrusting",
     "plan_link": "Zelf de wand plannen",
     "addon": "Bekleding met Geberit-paneel en montage van het sanitair op aanvraag.",
@@ -164,7 +172,8 @@
     "basic": "BASIC",
     "standard": "STANDARD",
     "custom": "GEPERSONALISEERD",
-    "duofix": "DUOFIX"
+    "duofix": "DUOFIX",
+    "kitchen": "KEUKEN"
   },
   "planner": {
     "meta_title": "Wandplanner — Tanlas Modul",

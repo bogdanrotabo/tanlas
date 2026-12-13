@@ -52,8 +52,8 @@
   },
   "modules": {
     "eyebrow": "Modulok",
-    "title_strong": "Négy felszereltségi szint",
-    "title_light": "Az egyetlen WC-től a teljes fürdőszobáig",
+    "title_strong": "Öt felszereltségi szint",
+    "title_light": "Az egyetlen WC-től a fürdőszobáig és a konyháig",
     "basic_title": "Előtétfal fali WC-hez",
     "basic_text": "WC-átalakításokhoz, amikor a fürdőszoba többi szerelvénye megmarad. Az elem tartalmazza a falba építhető öblítőtartályt, a vízcsatlakozást és a lefolyót.",
     "complete_title": "Szerelőfal a fürdőszobához",
@@ -62,6 +62,14 @@
     "premium_text": "A STANDARD szintet falba épített fűtőkörrel, hangszigetelt lefolyócsövekkel és a bidéfunkciós WC előkészítésével egészíti ki.",
     "duofix_title": "Belmagasságú szerelőfal",
     "duofix_text": "Mennyezetig érő Duofix fal WC-hez, mosdóhoz, mosógéphez és kádhoz.",
+    "kitchen_title": "Szerelőfal a konyhához",
+    "kitchen_text": "Belmagasságú fal, minden csatlakozással a konyhabútor mögött. A méretek és a pozíciók a konyhatervhez igazodnak.",
+    "kitchen_1": "Belmagasságú váz",
+    "kitchen_2": "Víz és lefolyó a mosogatóhoz",
+    "kitchen_3": "Csatlakozás a mosogatógéphez",
+    "kitchen_4": "Megerősítés a felső szekrényekhez",
+    "kitchen_5": "Nyílás a páraelszívóhoz",
+    "kitchen_6": "Csatlakozás a mosógéphez",
     "link": "Felszereltség megtekintése",
     "plan_link": "Tervezze meg a falat",
     "addon": "Geberit panelburkolat és a szaniterek beszerelése igény szerint.",
@@ -164,7 +172,8 @@
     "basic": "BASIC",
     "standard": "STANDARD",
     "custom": "SZEMÉLYRE SZABOTT",
-    "duofix": "DUOFIX"
+    "duofix": "DUOFIX",
+    "kitchen": "KONYHA"
   },
   "planner": {
     "meta_title": "Faltervező — Tanlas Modul",

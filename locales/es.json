@@ -52,8 +52,8 @@
   },
   "modules": {
     "eyebrow": "Módulos",
-    "title_strong": "Cuatro líneas de equipamiento",
-    "title_light": "De un solo inodoro al baño completo",
+    "title_strong": "Cinco líneas de equipamiento",
+    "title_light": "De un solo inodoro al baño y la cocina",
     "basic_title": "Pared para inodoro suspendido",
     "basic_text": "Para reformas del inodoro en las que el resto de la instalación del baño se mantiene. El elemento incluye la cisterna empotrada, la toma de agua y el desagüe.",
     "complete_title": "Pared de instalación para el baño",
@@ -62,6 +62,14 @@
     "premium_text": "Añade a STANDARD un circuito de calefacción en la pared, tuberías de desagüe insonorizadas y la preinstalación para un inodoro con ducha.",
     "duofix_title": "Pared técnica de altura completa",
     "duofix_text": "Una pared Duofix hasta el techo para WC, lavabo, lavadora y bañera.",
+    "kitchen_title": "Pared técnica para la cocina",
+    "kitchen_text": "Una pared de altura completa con todas las conexiones detrás de los muebles de cocina. Las medidas y posiciones siguen el plano de la cocina.",
+    "kitchen_1": "Bastidor de altura completa",
+    "kitchen_2": "Agua y desagüe para el fregadero",
+    "kitchen_3": "Conexión para el lavavajillas",
+    "kitchen_4": "Refuerzo para los muebles altos",
+    "kitchen_5": "Abertura para la campana extractora",
+    "kitchen_6": "Conexión para la lavadora",
     "link": "Ver el equipamiento",
     "plan_link": "Planificar la pared",
     "addon": "Revestimiento con panel Geberit e instalación de los sanitarios bajo pedido.",
@@ -164,7 +172,8 @@
     "basic": "BASIC",
     "standard": "STANDARD",
     "custom": "PERSONALIZADA",
-    "duofix": "DUOFIX"
+    "duofix": "DUOFIX",
+    "kitchen": "COCINA"
   },
   "planner": {
     "meta_title": "Planificador de paredes — Tanlas Modul",

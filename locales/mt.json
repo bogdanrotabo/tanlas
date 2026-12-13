@@ -52,8 +52,8 @@
   },
   "modules": {
     "eyebrow": "Moduli",
-    "title_strong": "Erba' linji ta' tagħmir",
-    "title_light": "Minn toilet wieħed sal-kamra tal-banju kollha",
+    "title_strong": "Ħames linji ta' tagħmir",
+    "title_light": "Minn toilet wieħed sal-kamra tal-banju u l-kċina",
     "basic_title": "Ħajt għal toilet imdendel",
     "basic_text": "Għal tibdil tat-toilet fejn il-bqija tal-installazzjoni tal-kamra tal-banju tibqa' kif inhi. L-element jinkludi ċ-ċisterna moħbija, il-konnessjoni tal-ilma u d-drenaġġ.",
     "complete_title": "Ħajt tal-installazzjoni għall-kamra tal-banju",
@@ -62,6 +62,14 @@
     "premium_text": "Iżid ma' STANDARD ċirkwit tat-tisħin fil-ħajt, pajpijiet tad-drenaġġ iżolati mill-ħoss u t-tħejjija għal toilet bix-xawer.",
     "duofix_title": "Ħajt tal-installazzjoni sas-saqaf",
     "duofix_text": "Ħajt Duofix sas-saqaf għat-tojlit, il-lavandin, il-magna tal-ħasil u l-banju.",
+    "kitchen_title": "Ħajt tal-installazzjoni għall-kċina",
+    "kitchen_text": "Ħajt sas-saqaf bil-konnessjonijiet kollha wara l-għamara tal-kċina. Il-qisien u l-pożizzjonijiet isegwu l-pjanta tal-kċina.",
+    "kitchen_1": "Qafas sas-saqaf",
+    "kitchen_2": "Ilma u drenaġġ għas-sink",
+    "kitchen_3": "Konnessjoni għall-magna tal-ħasil tal-platti",
+    "kitchen_4": "Rinforz għall-kabinetti ta' fuq",
+    "kitchen_5": "Fetħa għall-estrattur",
+    "kitchen_6": "Konnessjoni għall-magna tal-ħasil tal-ħwejjeġ",
     "link": "Ara t-tagħmir",
     "plan_link": "Ippjana l-ħajt",
     "addon": "Kisja b'pannell Geberit u installazzjoni tas-sanitarji fuq talba.",
@@ -164,7 +172,8 @@
     "basic": "BASIC",
     "standard": "STANDARD",
     "custom": "PERSONALIZZATA",
-    "duofix": "DUOFIX"
+    "duofix": "DUOFIX",
+    "kitchen": "KĊINA"
   },
   "planner": {
     "meta_title": "Ippjanar tal-ħajt — Tanlas Modul",

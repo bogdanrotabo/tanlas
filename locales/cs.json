@@ -52,8 +52,8 @@
   },
   "modules": {
     "eyebrow": "Moduly",
-    "title_strong": "Čtyři řady vybavení",
-    "title_light": "Od jednoho WC po kompletní koupelnu",
+    "title_strong": "Pět řad vybavení",
+    "title_light": "Od jednoho WC po koupelnu a kuchyň",
     "basic_title": "Předstěna pro závěsné WC",
     "basic_text": "Pro přestavby WC, při kterých zůstává ostatní instalace koupelny zachována. Prvek zahrnuje podomítkovou splachovací nádržku, přípojku vody a odpad.",
     "complete_title": "Instalační stěna pro koupelnu",
@@ -62,6 +62,14 @@
     "premium_text": "Doplňuje STANDARD o topný okruh ve stěně, odhlučněné odpadní potrubí a přípravu pro sprchovací WC.",
     "duofix_title": "Instalační stěna na výšku místnosti",
     "duofix_text": "Stěna Duofix až ke stropu pro WC, umyvadlo, pračku a vanu.",
+    "kitchen_title": "Instalační stěna pro kuchyň",
+    "kitchen_text": "Stěna na výšku místnosti se všemi přípojkami za kuchyňskou linkou. Rozměry a polohy se řídí plánem kuchyně.",
+    "kitchen_1": "Rám na výšku místnosti",
+    "kitchen_2": "Voda a odpad pro dřez",
+    "kitchen_3": "Přípojka pro myčku nádobí",
+    "kitchen_4": "Výztuha pro horní skříňky",
+    "kitchen_5": "Otvor pro digestoř",
+    "kitchen_6": "Přípojka pro pračku",
     "link": "Zobrazit vybavení",
     "plan_link": "Naplánovat stěnu",
     "addon": "Obklad panelem Geberit a montáž sanitární keramiky na přání.",
@@ -164,7 +172,8 @@
     "basic": "BASIC",
     "standard": "STANDARD",
     "custom": "PERSONALIZOVANÁ",
-    "duofix": "DUOFIX"
+    "duofix": "DUOFIX",
+    "kitchen": "KUCHYNĚ"
   },
   "planner": {
     "meta_title": "Plánovač stěn — Tanlas Modul",

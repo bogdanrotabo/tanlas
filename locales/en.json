@@ -52,8 +52,8 @@
   },
   "modules": {
     "eyebrow": "Modules",
-    "title_strong": "Four equipment lines",
-    "title_light": "From a single WC to the complete bathroom",
+    "title_strong": "Five equipment lines",
+    "title_light": "From a single WC to bathroom and kitchen",
     "basic_title": "Pre-wall for a wall-hung WC",
     "basic_text": "For WC conversions where the rest of the bathroom installation stays in place. The element comprises the concealed cistern, the water connection and the drain.",
     "complete_title": "Installation wall for the bathroom",
@@ -62,6 +62,14 @@
     "premium_text": "Adds to STANDARD a heating circuit in the wall, sound-insulated waste pipes and the preparation for a shower toilet.",
     "duofix_title": "Room-height installation wall",
     "duofix_text": "A Duofix wall up to the ceiling for WC, washbasin, washing machine and bathtub.",
+    "kitchen_title": "Installation wall for the kitchen",
+    "kitchen_text": "A room-height wall with every connection behind the kitchen units. Dimensions and positions follow the kitchen plan.",
+    "kitchen_1": "Room-height frame",
+    "kitchen_2": "Water and drain for the sink",
+    "kitchen_3": "Dishwasher connection",
+    "kitchen_4": "Reinforcement for wall cabinets",
+    "kitchen_5": "Opening for the extractor hood",
+    "kitchen_6": "Washing machine connection",
     "link": "View the equipment",
     "plan_link": "Plan the wall yourself",
     "addon": "Geberit panel cladding and installation of the sanitary fixtures on request.",
@@ -164,7 +172,8 @@
     "basic": "BASIC",
     "standard": "STANDARD",
     "custom": "PERSONALISED",
-    "duofix": "DUOFIX"
+    "duofix": "DUOFIX",
+    "kitchen": "KITCHEN"
   },
   "planner": {
     "meta_title": "Wall planner — Tanlas Modul",
