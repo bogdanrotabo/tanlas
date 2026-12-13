@@ -1,9 +1,9 @@
 /*
  * Which language the site opens in.
  *
- * Always German, which is also the language the page is written in. The one
- * exception is ?lang=xx in the address: somebody was sent a link in another
- * language on purpose, and that link has to open in it.
+ * German at /, and the language of the address under /<code>/ (/fr/,
+ * /ja/planer/), where scripts/build-pages.py writes each language into pages
+ * of its own. An older link with ?lang=xx is sent on to that address.
  *
  * Neither the browser's language nor an earlier pick from the menu decides
  * anything here: Tanlas Modul is a Swiss company in German-speaking
@@ -24,6 +24,13 @@
     "ru","tr","hi","bn","ur","id","ms","vi","th","sw"
   ];
 
+  // /fr/, /fr/planer/: the page is that language, written into the markup
+  // by scripts/build-pages.py.
+  function fromPath(supported) {
+    var m = /^\/([a-z]{2})\//.exec(global.location.pathname || "");
+    return m && supported.indexOf(m[1]) !== -1 ? m[1] : null;
+  }
+
   function fromAddress(supported) {
     try {
       var m = /[?&]lang=([a-zA-Z-]{2,10})/.exec(global.location.search || "");
@@ -39,7 +46,23 @@
     // supported: optional list of codes the calling page actually offers.
     preferred: function (supported) {
       var list = (supported && supported.length) ? supported : CODES;
-      return fromAddress(list) || DEFAULT;
+      return fromPath(list) || fromAddress(list) || DEFAULT;
+    },
+    // The address of the page being read in another language: /planer/ in
+    // French is /fr/planer/. Null where the page has no copies per language.
+    path: function (code) {
+      var page = global.document.documentElement.getAttribute("data-page");
+      if (page !== "home" && page !== "planner") return null;
+      return (code === DEFAULT ? "/" : "/" + code + "/") + (page === "planner" ? "planer/" : "");
     }
   };
+
+  // An old link, /?lang=fr, opens the French page at its own address.
+  var page = global.document.documentElement.getAttribute("data-page");
+  var asked = fromAddress(CODES);
+  if (asked && !fromPath(CODES) && (page === "home" || page === "planner")) {
+    var target = global.TanlasLang.path(asked);
+    var rest = (global.location.search || "").replace(/([?&])lang=[^&]*&?/, "$1").replace(/[?&]$/, "");
+    if (target) global.location.replace(target + rest + (global.location.hash || ""));
+  }
 })(window);

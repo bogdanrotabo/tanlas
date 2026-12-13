@@ -37,7 +37,7 @@
   ];
   var RTL_LANGS = ["ar", "ur"];
   var DEFAULT = (window.TanlasLang && window.TanlasLang.DEFAULT) || "de";
-  var VERSION = "21";
+  var VERSION = "22";
   var cache = {};
 
   function getPath(obj, path) {
@@ -103,6 +103,7 @@
       btn.setAttribute("aria-current", on ? "true" : "false");
     });
     document.documentElement.setAttribute("lang", code);
+    if (document.documentElement.getAttribute("data-page") !== "notfound") relink(code);
     document.documentElement.setAttribute("dir", RTL_LANGS.indexOf(code) !== -1 ? "rtl" : "ltr");
   }
 
@@ -150,9 +151,27 @@
 
   // A pick from the menu applies to the page being read and is not stored:
   // the next visit opens in German again, as every visit does.
+  // The page switches in place, so nothing typed or drawn is lost, and the
+  // address becomes that language's own (/fr/, /fr/planer/), so a reload, a
+  // bookmark or a shared link stays in it.
   function selectLang(code) {
     loadLang(code);
     closePanel();
+    var path = window.TanlasLang && window.TanlasLang.path ? window.TanlasLang.path(code) : null;
+    if (!path) return;
+    try {
+      var search = location.search.replace(/([?&])lang=[^&]*&?/, "$1").replace(/[?&]$/, "");
+      history.replaceState(history.state, "", path + search + location.hash);
+    } catch (e) { /* the page is still in the new language */ }
+  }
+
+  // Links between the site's own pages follow the language being read.
+  function relink(code) {
+    var p = code === DEFAULT ? "/" : "/" + code + "/";
+    document.querySelectorAll("a[href^='/']").forEach(function (a) {
+      var m = /^\/(?:[a-z]{2}\/)?(planer\/.*|#.*|)$/.exec(a.getAttribute("href"));
+      if (m) a.setAttribute("href", p + m[1]);
+    });
   }
 
   function openPanel() {

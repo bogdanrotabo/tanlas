@@ -133,7 +133,7 @@
       return unpack(JSON.parse(decodeURIComponent(escape(atob(b)))));
     } catch (e) { return null; }
   }
-  function shareLink() { return location.origin + "/planer/#p=" + encode(); }
+  function shareLink() { return location.origin + location.pathname + "#p=" + encode(); }
 
   function save() {
     try { localStorage.setItem(STORE, encode()); } catch (e) { /* private mode: the link still works */ }

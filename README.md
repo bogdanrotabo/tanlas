@@ -8,9 +8,10 @@ Served by GitHub Pages from `main`, behind Cloudflare.
 
 | File | What it is |
 | --- | --- |
-| `index.html` | The page. German is written into the markup (see below). |
+| `index.html` | The page. German is written into the markup (see below). It is also the template for every other language. |
+| `<code>/index.html`, `<code>/planer/index.html` | The same pages in each of the other 37 languages (`/fr/`, `/ja/planer/`, …), so a search engine finds every language at its own address. Generated: never edit them by hand. |
 | `styles.css` | All styling. Logical properties throughout, so Arabic mirrors the layout. |
-| `lang.js` | Which language the page opens in: always German, unless the address carries `?lang=xx`. A pick from the menu lasts for that visit only. |
+| `lang.js` | Which language the page is in: German at `/`, otherwise the language of the address (`/fr/`). An old `?lang=xx` link is sent on to that address. |
 | `i18n.js` | Loads `locales/<code>.json`, fills every `data-i18n` element, runs the language menu. |
 | `app.js` | The drawings, the wall explorer, the menu, the reveal on scroll. |
 | `locales/` | 38 dictionaries, the same set as rotabo.app: the 24 EU languages, Chinese, Arabic, Japanese, Korean, Russian, Turkish, Hindi, Bengali, Urdu, Indonesian, Malay, Vietnamese, Thai and Swahili. |
@@ -26,11 +27,14 @@ all five pictures change.
 1. Edit the key in `locales/de.json`, `locales/en.json` and the other 36 files
    under `locales/`. The dictionaries are the source; never edit a text in
    `index.html` by hand.
-2. Write the German into the pages, so the page opens in it:
+2. Write every language into its pages (German at `/`, the others under
+   `/<code>/`), with the hreflang list and the sitemap:
 
    ```
-   python scripts/apply-german.py
+   python scripts/build-pages.py
    ```
+
+   Do the same after any change to `index.html` or `planer/index.html`.
 
 3. Run the check:
 
@@ -48,7 +52,8 @@ it is used for anything contractual.
 ## Adding a language
 
 Add `locales/<code>.json`, a flag under `flags/`, and the code to the lists in
-`lang.js` (`CODES`) and `i18n.js` (`LANGS`). The check confirms the three agree.
+`lang.js` (`CODES`), `i18n.js` (`LANGS`) and `scripts/build-pages.py` (`LANGS`,
+`OG_LOCALE`), then run the build. The check confirms they agree.
 
 ## Pictures
 
@@ -64,4 +69,4 @@ SHARP_FROM=C:/dev/topten/package.json node scripts/make-images.mjs
 python -m http.server 4173
 ```
 
-then open `http://localhost:4173/?lang=de`.
+then open `http://localhost:4173/` (German) or `http://localhost:4173/fr/`.
