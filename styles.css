@@ -302,8 +302,9 @@ html[dir="rtl"] .arrow:hover svg { transform: scaleX(-1) translateX(5px); }
 .wall--tile[data-line="basic"] .in-premium,
 .wall--tile[data-line="complete"] .in-premium,
 .wall--hero[data-line="complete"] .in-premium { opacity: 0; }
-/* The premium card shows the wall without the orange heating loops. */
-.wall--tile[data-line="premium"] .w-heat { display: none; }
+/* The premium card shows the wall without the orange heating loops and electrical box. */
+.wall--tile[data-line="premium"] .w-heat,
+.wall--tile[data-line="premium"] .w-prep { display: none; }
 
 .wall--x .in-complete, .wall--x .in-premium, .wall--x [class*="part-"] { transition: opacity .45s ease; }
 .wall--x[data-spot="1"] [class*="part-"]:not(.part-1),
