@@ -858,3 +858,21 @@ html[dir="rtl"] .checks li::before { transform: rotate(45deg); }
   #plPane_finish { display: grid !important; }
   .pl-sum { max-height: none; }
 }
+
+/* ------------------------------------------------------------ share -- */
+/* The bar above the footer: the home page, sent on. Petrol ground, the
+ * logo's turquoise for the label, as on the blueprint sections. */
+
+.sharebar { background: var(--petrol); border-block: 1px solid rgba(255, 255, 255, .12); padding-block: 12px; color: #fff; }
+.sharebar__in { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.sb-k { font-size: .76rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--tq); margin-inline-end: 6px; }
+.sb-btn {
+  display: inline-flex; align-items: center; min-height: 36px; padding: 0 13px;
+  border-radius: 999px; border: 1px solid rgba(255, 255, 255, .3); background: none;
+  color: #fff; font-size: .86rem; font-weight: 600; line-height: 1.2; text-decoration: none;
+  cursor: pointer; white-space: nowrap;
+}
+.sb-btn:hover { border-color: var(--tq); color: var(--tq); }
+.sb-btn[hidden] { display: none; }
+.sb-msg { font-size: .84rem; color: rgba(255, 255, 255, .8); }
+.sb-msg:empty { display: none; }

@@ -163,6 +163,13 @@
     "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 ja AquaClean on nende omanike kaubamärgid. Tanlas Modul on sõltumatu ettevõte.",
     "stats": "Anonüümne külastusstatistika ilma küpsisteta: IP-aadresse ei salvestata, ainult riik, külastatud lehed ja klikid."
   },
+  "share": {
+    "label": "Jaga Tanlas Modulit",
+    "copy": "Kopeeri link",
+    "copied": "Link kopeeritud.",
+    "tiktok": "Link kopeeritud. Kleebi see oma TikToki pealdisse või biosse.",
+    "more": "Veel"
+  },
   "notfound": {
     "title": "Lehte ei leitud",
     "text": "Otsitavat lehte ei ole olemas või see on teisaldatud.",

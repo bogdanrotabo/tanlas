@@ -12,6 +12,7 @@ Served by GitHub Pages from `main`, behind Cloudflare.
 | `styles.css` | All styling. Logical properties throughout, so Arabic mirrors the layout. |
 | `lang.js` | Which language the page opens in: always German, unless the address carries `?lang=xx`. A pick from the menu lasts for that visit only. |
 | `i18n.js` | Loads `locales/<code>.json`, fills every `data-i18n` element, runs the language menu. |
+| `share.js` | The share bar above the footer on every page: copy link, the networks, TikTok, the phone's share sheet. |
 | `app.js` | The drawings, the wall explorer, the menu, the reveal on scroll. |
 | `locales/` | 26 dictionaries: the 24 EU languages, Chinese and Arabic. |
 | `flags/` | One flag per language, for the menu. |

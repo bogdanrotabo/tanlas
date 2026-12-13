@@ -90,6 +90,12 @@
       if (/^pl(Mail|Gmail|Outlook|CopyText|CopyLink|Print|SvgDl)$/.test(el.id)) d = planSummary();
       return act(IDS[el.id], d);
     }
+    // The share bar: counted as a share, not as a contact (its Email is a mailto: too).
+    if (el.closest(".sharebar")) {
+      var net = el.getAttribute("data-share-net") || (el.hasAttribute("data-share-copy") ? "copy" :
+        el.hasAttribute("data-share-tiktok") ? "tiktok" : el.hasAttribute("data-share-sheet") ? "sheet" : "");
+      return act("Distribuire site", net);
+    }
     if (el.classList.contains("pl-add")) return act("Aparat adăugat", el.getAttribute("data-type") || el.textContent.trim());
     if (el.classList.contains("x-item")) return act("Explorare perete", el.textContent.replace(/^\d+/, "").trim(), true);
     if (el.hasAttribute("data-line")) return act("Linie produs", el.getAttribute("data-line"));
