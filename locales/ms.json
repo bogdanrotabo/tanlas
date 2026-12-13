@@ -165,6 +165,13 @@
     "imprint": "Notis undang-undang",
     "privacy": "Privasi"
   },
+  "share": {
+    "label": "Kongsi Tanlas Modul",
+    "copy": "Salin pautan",
+    "copied": "Pautan disalin.",
+    "tiktok": "Pautan disalin. Tampalkannya dalam kapsyen atau bio TikTok anda.",
+    "more": "Lagi"
+  },
   "notfound": {
     "title": "Halaman tidak ditemui",
     "text": "Halaman yang anda cari tidak wujud atau telah dipindahkan.",

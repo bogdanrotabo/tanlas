@@ -165,6 +165,13 @@
     "imprint": "Juridiskā informācija",
     "privacy": "Privātums"
   },
+  "share": {
+    "label": "Kopīgot Tanlas Modul",
+    "copy": "Kopēt saiti",
+    "copied": "Saite nokopēta.",
+    "tiktok": "Saite nokopēta. Ielīmējiet to TikTok aprakstā vai biogrāfijā.",
+    "more": "Vairāk"
+  },
   "notfound": {
     "title": "Lapa nav atrasta",
     "text": "Lapa, kuru meklējat, neeksistē vai ir pārvietota.",

@@ -165,6 +165,13 @@
     "imprint": "Note legali",
     "privacy": "Privacy"
   },
+  "share": {
+    "label": "Condividi Tanlas Modul",
+    "copy": "Copia link",
+    "copied": "Link copiato.",
+    "tiktok": "Link copiato. Incollalo nella didascalia o nella bio di TikTok.",
+    "more": "Altro"
+  },
   "notfound": {
     "title": "Pagina non trovata",
     "text": "La pagina che cercate non esiste o è stata spostata.",

@@ -13,6 +13,7 @@ Served by GitHub Pages from `main`, behind Cloudflare.
 | `styles.css` | All styling. Logical properties throughout, so Arabic mirrors the layout. |
 | `lang.js` | Which language the page is in: German at `/`, otherwise the language of the address (`/fr/`). An old `?lang=xx` link is sent on to that address. |
 | `i18n.js` | Loads `locales/<code>.json`, fills every `data-i18n` element, runs the language menu. |
+| `share.js` | The share bar above the footer on every page: copy link, the networks, TikTok, the phone's share sheet. |
 | `app.js` | The drawings, the wall explorer, the menu, the reveal on scroll. |
 | `locales/` | 38 dictionaries, the same set as rotabo.app: the 24 EU languages, Chinese, Arabic, Japanese, Korean, Russian, Turkish, Hindi, Bengali, Urdu, Indonesian, Malay, Vietnamese, Thai and Swahili. |
 | `flags/` | One flag per language, for the menu. |

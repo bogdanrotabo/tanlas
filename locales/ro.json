@@ -165,6 +165,13 @@
     "imprint": "Informații legale",
     "privacy": "Confidențialitate"
   },
+  "share": {
+    "label": "Distribuie Tanlas Modul",
+    "copy": "Copiază linkul",
+    "copied": "Link copiat.",
+    "tiktok": "Link copiat. Lipește-l în descrierea sau în bio-ul de pe TikTok.",
+    "more": "Mai mult"
+  },
   "notfound": {
     "title": "Pagină negăsită",
     "text": "Pagina pe care o căutați nu există sau a fost mutată.",

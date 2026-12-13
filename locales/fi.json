@@ -165,6 +165,13 @@
     "imprint": "Oikeudelliset tiedot",
     "privacy": "Tietosuoja"
   },
+  "share": {
+    "label": "Jaa Tanlas Modul",
+    "copy": "Kopioi linkki",
+    "copied": "Linkki kopioitu.",
+    "tiktok": "Linkki kopioitu. Liitä se TikTok-kuvatekstiisi tai bioosi.",
+    "more": "Lisää"
+  },
   "notfound": {
     "title": "Sivua ei löytynyt",
     "text": "Etsimääsi sivua ei ole tai se on siirretty.",

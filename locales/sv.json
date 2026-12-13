@@ -165,6 +165,13 @@
     "imprint": "Juridisk information",
     "privacy": "Integritet"
   },
+  "share": {
+    "label": "Dela Tanlas Modul",
+    "copy": "Kopiera länk",
+    "copied": "Länken har kopierats.",
+    "tiktok": "Länken har kopierats. Klistra in den i din TikTok-bildtext eller bio.",
+    "more": "Mer"
+  },
   "notfound": {
     "title": "Sidan hittades inte",
     "text": "Sidan du letar efter finns inte eller har flyttats.",

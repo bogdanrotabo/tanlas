@@ -165,6 +165,13 @@
     "imprint": "Yasal bilgiler",
     "privacy": "Gizlilik"
   },
+  "share": {
+    "label": "Tanlas Modul'ü paylaşın",
+    "copy": "Bağlantıyı kopyala",
+    "copied": "Bağlantı kopyalandı.",
+    "tiktok": "Bağlantı kopyalandı. TikTok açıklamanıza veya biyografinize yapıştırın.",
+    "more": "Diğer"
+  },
   "notfound": {
     "title": "Sayfa bulunamadı",
     "text": "Aradığınız sayfa mevcut değil veya taşınmış.",

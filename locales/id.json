@@ -165,6 +165,13 @@
     "imprint": "Informasi hukum",
     "privacy": "Privasi"
   },
+  "share": {
+    "label": "Bagikan Tanlas Modul",
+    "copy": "Salin tautan",
+    "copied": "Tautan disalin.",
+    "tiktok": "Tautan disalin. Tempelkan di keterangan atau bio TikTok Anda.",
+    "more": "Lainnya"
+  },
   "notfound": {
     "title": "Halaman tidak ditemukan",
     "text": "Halaman yang Anda cari tidak ada atau telah dipindahkan.",

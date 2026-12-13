@@ -165,6 +165,13 @@
     "imprint": "Teisinė informacija",
     "privacy": "Privatumas"
   },
+  "share": {
+    "label": "Bendrinti Tanlas Modul",
+    "copy": "Kopijuoti nuorodą",
+    "copied": "Nuoroda nukopijuota.",
+    "tiktok": "Nuoroda nukopijuota. Įklijuokite ją į TikTok aprašymą arba biografiją.",
+    "more": "Daugiau"
+  },
   "notfound": {
     "title": "Puslapis nerastas",
     "text": "Puslapis, kurio ieškote, neegzistuoja arba buvo perkeltas.",

@@ -165,6 +165,13 @@
     "imprint": "Õigusteave",
     "privacy": "Privaatsus"
   },
+  "share": {
+    "label": "Jaga Tanlas Modulit",
+    "copy": "Kopeeri link",
+    "copied": "Link kopeeritud.",
+    "tiktok": "Link kopeeritud. Kleebi see oma TikToki pealdisse või biosse.",
+    "more": "Veel"
+  },
   "notfound": {
     "title": "Lehte ei leitud",
     "text": "Otsitavat lehte ei ole olemas või see on teisaldatud.",

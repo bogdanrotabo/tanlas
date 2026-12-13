@@ -165,6 +165,13 @@
     "imprint": "Taarifa za kisheria",
     "privacy": "Faragha"
   },
+  "share": {
+    "label": "Shiriki Tanlas Modul",
+    "copy": "Nakili kiungo",
+    "copied": "Kiungo kimenakiliwa.",
+    "tiktok": "Kiungo kimenakiliwa. Kibandike kwenye maelezo au wasifu wako wa TikTok.",
+    "more": "Zaidi"
+  },
   "notfound": {
     "title": "Ukurasa haukupatikana",
     "text": "Ukurasa mnaoutafuta haupo au umehamishwa.",

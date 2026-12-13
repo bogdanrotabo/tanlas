@@ -165,6 +165,13 @@
     "imprint": "Právne informácie",
     "privacy": "Ochrana údajov"
   },
+  "share": {
+    "label": "Zdieľať Tanlas Modul",
+    "copy": "Kopírovať odkaz",
+    "copied": "Odkaz bol skopírovaný.",
+    "tiktok": "Odkaz bol skopírovaný. Vložte ho do popisu alebo bia na TikToku.",
+    "more": "Viac"
+  },
   "notfound": {
     "title": "Stránka sa nenašla",
     "text": "Stránka, ktorú hľadáte, neexistuje alebo bola presunutá.",

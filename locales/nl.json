@@ -165,6 +165,13 @@
     "imprint": "Colofon",
     "privacy": "Privacy"
   },
+  "share": {
+    "label": "Tanlas Modul delen",
+    "copy": "Link kopiëren",
+    "copied": "Link gekopieerd.",
+    "tiktok": "Link gekopieerd. Plak hem in je TikTok-bijschrift of bio.",
+    "more": "Meer"
+  },
   "notfound": {
     "title": "Pagina niet gevonden",
     "text": "De pagina die u zoekt bestaat niet of is verplaatst.",

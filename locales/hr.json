@@ -165,6 +165,13 @@
     "imprint": "Impresum",
     "privacy": "Privatnost"
   },
+  "share": {
+    "label": "Podijeli Tanlas Modul",
+    "copy": "Kopiraj poveznicu",
+    "copied": "Poveznica je kopirana.",
+    "tiktok": "Poveznica je kopirana. Zalijepite je u opis ili biografiju na TikToku.",
+    "more": "Više"
+  },
   "notfound": {
     "title": "Stranica nije pronađena",
     "text": "Stranica koju tražite ne postoji ili je premještena.",

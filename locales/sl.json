@@ -165,6 +165,13 @@
     "imprint": "Pravno obvestilo",
     "privacy": "Zasebnost"
   },
+  "share": {
+    "label": "Deli Tanlas Modul",
+    "copy": "Kopiraj povezavo",
+    "copied": "Povezava je kopirana.",
+    "tiktok": "Povezava je kopirana. Prilepite jo v opis ali biografijo na TikToku.",
+    "more": "Več"
+  },
   "notfound": {
     "title": "Strani ni mogoče najti",
     "text": "Stran, ki jo iščete, ne obstaja ali je bila premaknjena.",

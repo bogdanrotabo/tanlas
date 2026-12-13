@@ -165,6 +165,13 @@
     "imprint": "Impresszum",
     "privacy": "Adatvédelem"
   },
+  "share": {
+    "label": "Tanlas Modul megosztása",
+    "copy": "Hivatkozás másolása",
+    "copied": "A hivatkozás átmásolva.",
+    "tiktok": "A hivatkozás átmásolva. Illessze be a TikTok-leírásba vagy a bióba.",
+    "more": "Továbbiak"
+  },
   "notfound": {
     "title": "Az oldal nem található",
     "text": "A keresett oldal nem létezik vagy áthelyezték.",

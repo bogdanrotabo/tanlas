@@ -165,6 +165,13 @@
     "imprint": "Thông tin pháp lý",
     "privacy": "Quyền riêng tư"
   },
+  "share": {
+    "label": "Chia sẻ Tanlas Modul",
+    "copy": "Sao chép liên kết",
+    "copied": "Đã sao chép liên kết.",
+    "tiktok": "Đã sao chép liên kết. Hãy dán vào chú thích hoặc tiểu sử TikTok của bạn.",
+    "more": "Thêm"
+  },
   "notfound": {
     "title": "Không tìm thấy trang",
     "text": "Trang Quý khách tìm không tồn tại hoặc đã được chuyển đi.",

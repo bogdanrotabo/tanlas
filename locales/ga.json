@@ -165,6 +165,13 @@
     "imprint": "Fógra dlíthiúil",
     "privacy": "Príobháideachas"
   },
+  "share": {
+    "label": "Comhroinn Tanlas Modul",
+    "copy": "Cóipeáil an nasc",
+    "copied": "Cóipeáladh an nasc.",
+    "tiktok": "Cóipeáladh an nasc. Greamaigh é i do cheannteideal nó i do bheathaisnéis TikTok.",
+    "more": "Tuilleadh"
+  },
   "notfound": {
     "title": "Níor aimsíodh an leathanach",
     "text": "Níl an leathanach atá á lorg agat ann nó bogadh é.",

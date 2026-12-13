@@ -166,6 +166,9 @@ def addresses(s, code, sub):
     else:
         s = re.sub(r'(<link rel="canonical" href="[^"]*">\n)', lambda m: m.group(1) + block, s, count=1)
 
+    # The share bar offers the home page in the language being read.
+    s = s.replace('data-share-url="https://tanlas.ch/"', 'data-share-url="%s"' % url(code, ""))
+    s = s.replace("https%3A%2F%2Ftanlas.ch%2F", url(code, "").replace(":", "%3A").replace("/", "%2F"))
     # Links to the home page and the planner stay in the language. The
     # template's links are always to the German addresses.
     p = prefix(code)

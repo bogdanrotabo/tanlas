@@ -165,6 +165,13 @@
     "imprint": "Juridisk information",
     "privacy": "Privatlivspolitik"
   },
+  "share": {
+    "label": "Del Tanlas Modul",
+    "copy": "Kopiér link",
+    "copied": "Linket er kopieret.",
+    "tiktok": "Linket er kopieret. Indsæt det i din TikTok-billedtekst eller bio.",
+    "more": "Mere"
+  },
   "notfound": {
     "title": "Siden blev ikke fundet",
     "text": "Den side, du leder efter, findes ikke eller er blevet flyttet.",

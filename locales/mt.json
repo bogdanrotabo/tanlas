@@ -165,6 +165,13 @@
     "imprint": "Avviż legali",
     "privacy": "Privatezza"
   },
+  "share": {
+    "label": "Aqsam Tanlas Modul",
+    "copy": "Ikkopja l-link",
+    "copied": "Il-link ġie kkopjat.",
+    "tiktok": "Il-link ġie kkopjat. Waħħlu fid-deskrizzjoni jew fil-bio tiegħek fuq TikTok.",
+    "more": "Aktar"
+  },
   "notfound": {
     "title": "Il-paġna ma nstabitx",
     "text": "Il-paġna li qed tfittex ma teżistix jew ġiet imċaqalqa.",
