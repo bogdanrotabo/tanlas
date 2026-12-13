@@ -161,7 +161,9 @@
     "col_company": "Azienda",
     "rights": "Tanlas Modul · Sciaffusa, Svizzera",
     "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 e AquaClean sono marchi dei rispettivi titolari. Tanlas Modul è un'azienda indipendente.",
-    "stats": "Statistiche anonime delle visite senza cookie: gli indirizzi IP non vengono salvati, solo paese, pagine visitate e clic."
+    "stats": "Statistiche anonime delle visite senza cookie: gli indirizzi IP non vengono salvati, solo paese, pagine visitate e clic.",
+    "imprint": "Note legali",
+    "privacy": "Privacy"
   },
   "notfound": {
     "title": "Pagina non trovata",

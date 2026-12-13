@@ -170,6 +170,10 @@ def addresses(s, code, sub):
     # template's links are always to the German addresses.
     p = prefix(code)
     s = re.sub(r'href="/(planer/[^"]*|#[^"]*|)"', lambda m: 'href="%s%s"' % (p, m.group(1)), s)
+    # The Impressum and the privacy policy exist in German and English only:
+    # every language but German links to the English ones.
+    s = re.sub(r'href="/(?:en/)?(impressum|datenschutz)/"',
+               lambda m: 'href="%s%s/"' % ("/" if code == DEFAULT else "/en/", m.group(1)), s)
     return s
 
 
@@ -214,6 +218,12 @@ def main():
             links = "".join('\n    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (c, url(c, sub)) for c in codes)
             links += '\n    <xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % url(DEFAULT, sub)
             entries.append("  <url>\n    <loc>%s</loc>%s\n  </url>" % (url(code, sub), links))
+    # The legal pages, German and English.
+    for sub in ("impressum/", "datenschutz/"):
+        links = "".join('\n    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (c, url(c, sub)) for c in ("de", "en"))
+        links += '\n    <xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % url(DEFAULT, sub)
+        for c in ("de", "en"):
+            entries.append("  <url>\n    <loc>%s</loc>%s\n  </url>" % (url(c, sub), links))
     write("sitemap.xml",
           '<?xml version="1.0" encoding="UTF-8"?>\n'
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'

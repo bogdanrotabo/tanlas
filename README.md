@@ -16,6 +16,7 @@ Served by GitHub Pages from `main`, behind Cloudflare.
 | `app.js` | The drawings, the wall explorer, the menu, the reveal on scroll. |
 | `locales/` | 38 dictionaries, the same set as rotabo.app: the 24 EU languages, Chinese, Arabic, Japanese, Korean, Russian, Turkish, Hindi, Bengali, Urdu, Indonesian, Malay, Vietnamese, Thai and Swahili. |
 | `flags/` | One flag per language, for the menu. |
+| `impressum/`, `datenschutz/` | Impressum and privacy policy in German (binding), with English under `/en/impressum/` and `/en/datenschutz/`. Written by hand, not from the dictionaries. Every language but German links to the English ones. |
 | `404.html` | Served by GitHub Pages for any address that does not exist. |
 
 The wall is drawn once, inside `<svg id="xSvg">` in `index.html`, and copied by

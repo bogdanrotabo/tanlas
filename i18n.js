@@ -37,7 +37,7 @@
   ];
   var RTL_LANGS = ["ar", "ur"];
   var DEFAULT = (window.TanlasLang && window.TanlasLang.DEFAULT) || "de";
-  var VERSION = "22";
+  var VERSION = "23";
   var cache = {};
 
   function getPath(obj, path) {
@@ -171,6 +171,9 @@
     document.querySelectorAll("a[href^='/']").forEach(function (a) {
       var m = /^\/(?:[a-z]{2}\/)?(planer\/.*|#.*|)$/.exec(a.getAttribute("href"));
       if (m) a.setAttribute("href", p + m[1]);
+      // The Impressum and the privacy policy are in German and English only.
+      var legal = /^\/(?:en\/)?(impressum|datenschutz)\/$/.exec(a.getAttribute("href"));
+      if (legal) a.setAttribute("href", (code === DEFAULT ? "/" : "/en/") + legal[1] + "/");
     });
   }
 
