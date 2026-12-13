@@ -3192,4 +3192,28 @@
     <xhtml:link rel="alternate" hreflang="ur" href="https://tanlas.ch/ur/planer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tanlas.ch/planer/"/>
   </url>
+  <url>
+    <loc>https://tanlas.ch/impressum/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tanlas.ch/impressum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tanlas.ch/en/impressum/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tanlas.ch/impressum/"/>
+  </url>
+  <url>
+    <loc>https://tanlas.ch/en/impressum/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tanlas.ch/impressum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tanlas.ch/en/impressum/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tanlas.ch/impressum/"/>
+  </url>
+  <url>
+    <loc>https://tanlas.ch/datenschutz/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tanlas.ch/datenschutz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tanlas.ch/en/datenschutz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tanlas.ch/datenschutz/"/>
+  </url>
+  <url>
+    <loc>https://tanlas.ch/en/datenschutz/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tanlas.ch/datenschutz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tanlas.ch/en/datenschutz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tanlas.ch/datenschutz/"/>
+  </url>
 </urlset>

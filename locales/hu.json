@@ -161,7 +161,9 @@
     "col_company": "Cég",
     "rights": "Tanlas Modul · Schaffhausen, Svájc",
     "trademarks": "A Geberit, a GIS, a Duofix, a Mepla, a FlowFit, a Silent-db20 és az AquaClean a megfelelő tulajdonosok védjegyei. A Tanlas Modul független vállalkozás.",
-    "stats": "Névtelen látogatási statisztika sütik nélkül: az IP-címeket nem tároljuk, csak az országot, a megtekintett oldalakat és a kattintásokat."
+    "stats": "Névtelen látogatási statisztika sütik nélkül: az IP-címeket nem tároljuk, csak az országot, a megtekintett oldalakat és a kattintásokat.",
+    "imprint": "Impresszum",
+    "privacy": "Adatvédelem"
   },
   "share": {
     "label": "Tanlas Modul megosztása",

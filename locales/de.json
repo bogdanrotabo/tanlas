@@ -161,7 +161,9 @@
     "col_company": "Unternehmen",
     "rights": "Tanlas Modul · Schaffhausen, Schweiz",
     "trademarks": "Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 und AquaClean sind Marken ihrer jeweiligen Inhaber. Tanlas Modul ist ein unabhängiges Unternehmen.",
-    "stats": "Anonyme Besucherstatistik ohne Cookies: IP-Adressen werden nicht gespeichert, nur Land, besuchte Seiten und Klicks."
+    "stats": "Anonyme Besucherstatistik ohne Cookies: IP-Adressen werden nicht gespeichert, nur Land, besuchte Seiten und Klicks.",
+    "imprint": "Impressum",
+    "privacy": "Datenschutz"
   },
   "share": {
     "label": "Tanlas Modul teilen",

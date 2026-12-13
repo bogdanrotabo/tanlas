@@ -155,6 +155,9 @@ def translate(s, d, code, path, group, name, flag):
     prefix = "/" + code
     s = re.sub(r'href="/"', 'href="%s/"' % prefix, s)
     s = re.sub(r'href="/planer/', 'href="%s/planer/' % prefix, s)
+    # The Impressum and the privacy policy exist in German and English only:
+    # every other language links to the English ones.
+    s = re.sub(r'href="/(impressum|datenschutz)/"', r'href="/en/\1/"', s)
 
     # The language button.
     s = one(r'(<span id="langBtnFlag"><img class="flagimg" src="/flags/)[a-z]+(\.png")', lambda m: m.group(1) + flag + m.group(2), s)
@@ -183,6 +186,15 @@ def sitemap(all_codes):
             out.append("  <url>")
             out.append("    <loc>%s</loc>" % address(code, path))
             for c in all_codes:
+                out.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (c, address(c, path)))
+            out.append('    <xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % address(DEFAULT, path))
+            out.append("  </url>")
+    # The legal pages, German (binding) and English.
+    for path in ("/impressum/", "/datenschutz/"):
+        for code in ("de", "en"):
+            out.append("  <url>")
+            out.append("    <loc>%s</loc>" % address(code, path))
+            for c in ("de", "en"):
                 out.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (c, address(c, path)))
             out.append('    <xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % address(DEFAULT, path))
             out.append("  </url>")

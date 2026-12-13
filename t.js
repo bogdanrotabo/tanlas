@@ -102,7 +102,7 @@
     var href = el.getAttribute("href") || "";
     if (href.indexOf("tel:") === 0) return act("Telefon apăsat");
     if (href.indexOf("mailto:") === 0) return act("Email apăsat");
-    if (href.indexOf("/planer") === 0) return act("Deschis planificatorul", el.textContent.trim().slice(0, 40));
+    if (/^\/([a-z]{2}\/)?planer/.test(href)) return act("Deschis planificatorul", el.textContent.trim().slice(0, 40));
     if (href === "#contact") return act("Buton ofertă / contact");
   }, true);
 
