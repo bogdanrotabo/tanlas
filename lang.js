@@ -8,17 +8,20 @@
  * Neither the browser's language nor an earlier pick from the menu decides
  * anything here: Tanlas Modul is a Swiss company in German-speaking
  * Schaffhausen, and every visit starts in German. The menu still switches the
- * page to any of the other 25 languages for as long as the visitor reads it.
+ * page to any of the other 37 languages for as long as the visitor reads it.
  */
 (function (global) {
   var DEFAULT = "de";
 
-  // Every locale that exists under /locales: the 24 official languages of
-  // the European Union, plus Chinese and Arabic. Kept in step with that
+  // Every locale that exists under /locales: the 38 languages of
+  // rotabo.app -- the 24 official languages of the European Union, plus
+  // Chinese, Arabic, Japanese, Korean, Russian, Turkish, Hindi, Bengali,
+  // Urdu, Indonesian, Malay, Vietnamese, Thai and Swahili. Kept in step with that
   // directory by scripts/check-locales.mjs, which fails if they disagree.
   var CODES = [
     "de","en","fr","it","es","pt","nl","ro","pl","cs","sk","hu","bg","el",
-    "hr","sl","da","sv","fi","et","lv","lt","mt","ga","zh","ar"
+    "hr","sl","da","sv","fi","et","lv","lt","mt","ga","zh","ar","ja","ko",
+    "ru","tr","hi","bn","ur","id","ms","vi","th","sw"
   ];
 
   function fromAddress(supported) {

@@ -4,7 +4,7 @@
  * This is the mechanism rotabo.app uses, carried over as it is: one JSON
  * file per language under /locales, elements that name their string with
  * data-i18n, a menu with a search box that becomes a bottom sheet on a
- * phone, and Arabic turning the whole document right-to-left.
+ * phone, and Arabic and Urdu turning the whole document right-to-left.
  *
  * German is written into the markup -- it is the language every visit opens
  * in -- so the page reads correctly before any dictionary has arrived, still
@@ -27,11 +27,17 @@
     { code: "fi", name: "Suomi",       flag: "fi" }, { code: "et", name: "Eesti",       flag: "ee" },
     { code: "lv", name: "Latviešu",    flag: "lv" }, { code: "lt", name: "Lietuvių",    flag: "lt" },
     { code: "mt", name: "Malti",       flag: "mt" }, { code: "ga", name: "Gaeilge",     flag: "ie" },
-    { code: "zh", name: "中文",         flag: "cn" }, { code: "ar", name: "العربية",     flag: "sa" }
+    { code: "zh", name: "中文",         flag: "cn" }, { code: "ar", name: "العربية",     flag: "sa" },
+    { code: "ja", name: "日本語",       flag: "jp" }, { code: "ko", name: "한국어",       flag: "kr" },
+    { code: "ru", name: "Русский",     flag: "ru" }, { code: "tr", name: "Türkçe",      flag: "tr" },
+    { code: "hi", name: "हिन्दी",        flag: "in" }, { code: "bn", name: "বাংলা",        flag: "bd" },
+    { code: "ur", name: "اردو",        flag: "pk" }, { code: "id", name: "Bahasa Indonesia", flag: "id" },
+    { code: "ms", name: "Bahasa Melayu", flag: "my" }, { code: "vi", name: "Tiếng Việt", flag: "vn" },
+    { code: "th", name: "ไทย",          flag: "th" }, { code: "sw", name: "Kiswahili",   flag: "ke" }
   ];
-  var RTL_LANGS = ["ar"];
+  var RTL_LANGS = ["ar", "ur"];
   var DEFAULT = (window.TanlasLang && window.TanlasLang.DEFAULT) || "de";
-  var VERSION = "20";
+  var VERSION = "21";
   var cache = {};
 
   function getPath(obj, path) {

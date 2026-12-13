@@ -13,7 +13,7 @@ Served by GitHub Pages from `main`, behind Cloudflare.
 | `lang.js` | Which language the page opens in: always German, unless the address carries `?lang=xx`. A pick from the menu lasts for that visit only. |
 | `i18n.js` | Loads `locales/<code>.json`, fills every `data-i18n` element, runs the language menu. |
 | `app.js` | The drawings, the wall explorer, the menu, the reveal on scroll. |
-| `locales/` | 26 dictionaries: the 24 EU languages, Chinese and Arabic. |
+| `locales/` | 38 dictionaries, the same set as rotabo.app: the 24 EU languages, Chinese, Arabic, Japanese, Korean, Russian, Turkish, Hindi, Bengali, Urdu, Indonesian, Malay, Vietnamese, Thai and Swahili. |
 | `flags/` | One flag per language, for the menu. |
 | `404.html` | Served by GitHub Pages for any address that does not exist. |
 
@@ -23,7 +23,7 @@ all five pictures change.
 
 ## Changing a text
 
-1. Edit the key in `locales/de.json`, `locales/en.json` and the other 24 files
+1. Edit the key in `locales/de.json`, `locales/en.json` and the other 36 files
    under `locales/`. The dictionaries are the source; never edit a text in
    `index.html` by hand.
 2. Write the German into the pages, so the page opens in it:
