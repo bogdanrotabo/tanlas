@@ -355,7 +355,7 @@ html[dir="rtl"] .arrow:hover svg { transform: scaleX(-1) translateX(5px); }
 }
 .swiss .flagimg { width: 14px; height: 14px; border: 0; border-radius: 2px; flex: none; }
 .ftr .swiss { margin: 18px 0 0; max-width: none; border-color: rgba(255, 255, 255, .22); color: rgba(255, 255, 255, .82); }
-.swiss--dark { margin: 0; white-space: nowrap; border-color: rgba(255, 255, 255, .22); color: rgba(255, 255, 255, .82); }
+.swiss--dark { margin: 0; white-space: nowrap; background: var(--ink); border-color: rgba(255, 255, 255, .45); color: #fff; font-weight: 600; }
 
 /* ------------------------------------------------------------- hero -- */
 
