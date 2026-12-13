@@ -27,11 +27,17 @@
     { code: "fi", name: "Suomi",       flag: "fi" }, { code: "et", name: "Eesti",       flag: "ee" },
     { code: "lv", name: "Latviešu",    flag: "lv" }, { code: "lt", name: "Lietuvių",    flag: "lt" },
     { code: "mt", name: "Malti",       flag: "mt" }, { code: "ga", name: "Gaeilge",     flag: "ie" },
-    { code: "zh", name: "中文",         flag: "cn" }, { code: "ar", name: "العربية",     flag: "sa" }
+    { code: "zh", name: "中文",         flag: "cn" }, { code: "ar", name: "العربية",     flag: "sa" },
+    { code: "ja", name: "日本語",       flag: "jp" }, { code: "ko", name: "한국어",       flag: "kr" },
+    { code: "ru", name: "Русский",     flag: "ru" }, { code: "ms", name: "Bahasa Melayu", flag: "my" },
+    { code: "hi", name: "हिन्दी",        flag: "in" }, { code: "sw", name: "Kiswahili",   flag: "ke" },
+    { code: "vi", name: "Tiếng Việt",  flag: "vn" }, { code: "th", name: "ไทย",          flag: "th" },
+    { code: "id", name: "Bahasa Indonesia", flag: "id" }, { code: "tr", name: "Türkçe",  flag: "tr" },
+    { code: "bn", name: "বাংলা",         flag: "bd" }, { code: "ur", name: "اردو",         flag: "pk" }
   ];
-  var RTL_LANGS = ["ar"];
+  var RTL_LANGS = ["ar", "ur"];
   var DEFAULT = (window.TanlasLang && window.TanlasLang.DEFAULT) || "de";
-  var VERSION = "21";
+  var VERSION = "22";
   var cache = {};
 
   function getPath(obj, path) {
@@ -144,7 +150,17 @@
 
   // A pick from the menu applies to the page being read and is not stored:
   // the next visit opens in German again, as every visit does.
+  // Every language has its own address (lang.js), so a pick from the menu
+  // goes there. The 404 page has no copies and switches in place.
   function selectLang(code) {
+    var notFound = document.documentElement.getAttribute("data-page") === "notfound";
+    if (!notFound && window.TanlasLang && window.TanlasLang.addressFor) {
+      var target = window.TanlasLang.addressFor(code);
+      if (target !== location.pathname + location.search + location.hash) {
+        location.assign(target);
+        return;
+      }
+    }
     loadLang(code);
     closePanel();
   }

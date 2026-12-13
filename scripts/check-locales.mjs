@@ -63,6 +63,13 @@ const same = (a, b) => a.length === b.length && [...a].sort().join() === [...b].
 if (!same(fromLang, onDisk)) bad.push(`lang.js lists ${fromLang.length} languages, /locales has ${onDisk.length}`);
 if (!same(fromMenu.map((l) => l.code), onDisk)) bad.push(`i18n.js lists ${fromMenu.length} languages, /locales has ${onDisk.length}`);
 for (const l of fromMenu) if (!existsSync(join(root, "flags", l.flag + ".png"))) bad.push(`no flag for ${l.code} (flags/${l.flag}.png)`);
+// Every language has its own copy of each page (scripts/build-languages.py).
+for (const code of fromLang) {
+  if (code === "de") continue;
+  for (const page of ["index.html", "planer/index.html"]) {
+    if (!existsSync(join(root, code, page))) bad.push(`no ${code}/${page}: run python scripts/build-languages.py`);
+  }
+}
 
 for (const page of ["index.html", "404.html"]) {
   const html = read(page);
