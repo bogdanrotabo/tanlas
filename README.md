@@ -75,3 +75,7 @@ python -m http.server 4173
 ```
 
 then open `http://localhost:4173/?lang=de`.
+
+## Visit statistics
+
+`admin/` is the `tanlas-admin` Worker in front of GitHub Pages on `/api/*` and `/admin*`: it records visits in the D1 database `tanlas-analytics` and serves the admin panel. It also copies new and changed visits and events to the Supabase project `tanlas`, from the server only, so browsers still make no third-party requests. The daily cron removes rows older than `RETENTION_DAYS` from both. Sign-in tables and the daily salts are not copied. The Supabase schema is in `admin/supabase-mirror.sql`; the Worker needs the secret `SUPABASE_SYNC_SECRET`, whose SHA-256 hash is stored in `tma.sync_state.secret_hash`. Tests: `node --test 'admin/test/*.test.mjs'`.
