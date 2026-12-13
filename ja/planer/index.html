@@ -6,9 +6,9 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-WZRJfWvsnNCPcxzZwvyhovnZGqhZaC+8gPGPRbx6wTk='; style-src 'self'; img-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>壁プランナー — Tanlas Modul</title>
-<meta name="description" content="ライニング壁をご自身で計画できます：寸法、Geberit GIS または Duofix、天井高の部分、衛生器具の位置。作成した図面はお問い合わせとしてお送りください。">
+<meta name="description" content="設備壁をご自身で計画できます：寸法、Geberit GISまたはDuofix、天井高の部分、衛生器具の位置。計画図をそのままご依頼としてお送りください。">
 <link rel="canonical" href="https://tanlas.ch/ja/planer/">
-<!-- hreflang: written by scripts/build-pages.py -->
+<!-- hreflang: scripts/build-languages.py -->
 <link rel="alternate" hreflang="de" href="https://tanlas.ch/planer/">
 <link rel="alternate" hreflang="en" href="https://tanlas.ch/en/planer/">
 <link rel="alternate" hreflang="fr" href="https://tanlas.ch/fr/planer/">
@@ -38,15 +38,15 @@
 <link rel="alternate" hreflang="ja" href="https://tanlas.ch/ja/planer/">
 <link rel="alternate" hreflang="ko" href="https://tanlas.ch/ko/planer/">
 <link rel="alternate" hreflang="ru" href="https://tanlas.ch/ru/planer/">
-<link rel="alternate" hreflang="tr" href="https://tanlas.ch/tr/planer/">
-<link rel="alternate" hreflang="hi" href="https://tanlas.ch/hi/planer/">
-<link rel="alternate" hreflang="bn" href="https://tanlas.ch/bn/planer/">
-<link rel="alternate" hreflang="ur" href="https://tanlas.ch/ur/planer/">
-<link rel="alternate" hreflang="id" href="https://tanlas.ch/id/planer/">
 <link rel="alternate" hreflang="ms" href="https://tanlas.ch/ms/planer/">
+<link rel="alternate" hreflang="hi" href="https://tanlas.ch/hi/planer/">
+<link rel="alternate" hreflang="sw" href="https://tanlas.ch/sw/planer/">
 <link rel="alternate" hreflang="vi" href="https://tanlas.ch/vi/planer/">
 <link rel="alternate" hreflang="th" href="https://tanlas.ch/th/planer/">
-<link rel="alternate" hreflang="sw" href="https://tanlas.ch/sw/planer/">
+<link rel="alternate" hreflang="id" href="https://tanlas.ch/id/planer/">
+<link rel="alternate" hreflang="tr" href="https://tanlas.ch/tr/planer/">
+<link rel="alternate" hreflang="bn" href="https://tanlas.ch/bn/planer/">
+<link rel="alternate" hreflang="ur" href="https://tanlas.ch/ur/planer/">
 <link rel="alternate" hreflang="x-default" href="https://tanlas.ch/planer/">
 <!-- /hreflang -->
 <meta name="theme-color" content="#0c2b30">
@@ -54,7 +54,7 @@
 <meta property="og:site_name" content="Tanlas Modul">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="壁プランナー — Tanlas Modul">
-<meta property="og:description" content="ライニング壁をご自身で計画できます：寸法、Geberit GIS または Duofix、天井高の部分、衛生器具の位置。作成した図面はお問い合わせとしてお送りください。">
+<meta property="og:description" content="設備壁をご自身で計画できます：寸法、Geberit GISまたはDuofix、天井高の部分、衛生器具の位置。計画図をそのままご依頼としてお送りください。">
 <meta property="og:url" content="https://tanlas.ch/ja/planer/">
 <meta property="og:image" content="https://tanlas.ch/og-image.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -62,7 +62,7 @@
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <link rel="stylesheet" href="/styles.css?v=25">
 <script>document.documentElement.classList.add("js");</script>
-<script src="/lang.js?v=19"></script>
+<script src="/lang.js?v=18"></script>
 <link rel="manifest" href="/manifest.webmanifest">
 <script src="/pwa.js" defer></script>
 </head>
@@ -81,8 +81,8 @@
     </a>
 
     <nav class="hdr__meta" aria-label="Tanlas Modul">
-      <a href="/ja/#modules" data-i18n="nav.modules">モジュール</a>
-      <a href="/ja/#contact" data-i18n="nav.contact">お問い合わせ</a>
+      <a href="/#modules" data-i18n="nav.modules">モジュール</a>
+      <a href="/#contact" data-i18n="nav.contact">お問い合わせ</a>
     </nav>
 
     <a class="hdr__admin" href="/admin" rel="nofollow" aria-label="Admin">Admin</a>
@@ -110,8 +110,8 @@
       <strong data-i18n="planner.title_strong">壁を計画する</strong>
       <span data-i18n="planner.title_light">寸法、システム、器具</span>
     </h1>
-    <p class="lede" data-i18n="planner.intro">ライニング壁の寸法を設定し、Geberit GIS または Duofix を選んで、器具を所定の位置に配置してください。図面には寸法が随時記入されます。</p>
-    <p class="pl__noprice"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg><span data-i18n="planner.no_prices">プランナーには価格は表示されません。お見積りは図面を確認したうえで作成いたします。</span></p>
+    <p class="lede" data-i18n="planner.intro">設備壁の寸法を設定し、Geberit GISまたはDuofixを選んで、器具を配置します。図面には寸法が自動で記入されます。</p>
+    <p class="pl__noprice"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg><span data-i18n="planner.no_prices">プランナーには価格は表示されません。計画を確認した後にお見積もりを作成します。</span></p>
   </div>
 
   <div class="wrap pl__bar">
@@ -127,7 +127,7 @@
     <div class="pl__stage blueprint">
       <div class="band-origin"><p class="swiss swiss--dark" lang="en" dir="ltr" translate="no"><img class="flagimg" src="/flags/ch.png" alt="" width="14" height="14" decoding="async">Swiss made · Available worldwide</p></div>
       <svg class="pl-svg" id="plSvg" viewBox="0 0 400 300" role="img" focusable="false"></svg>
-      <p class="pl__tip" data-i18n="planner.drag_hint">器具をドラッグして移動できます。矢印キーで 1 cm、Shift キーを押しながら 10 cm。</p>
+      <p class="pl__tip" data-i18n="planner.drag_hint">器具をドラッグして移動できます。矢印キーで1 cm、Shiftキー併用で10 cm移動します。</p>
     </div>
 
     <div class="pl__panel">
@@ -139,7 +139,7 @@
 
       <!-- 1 · the wall -->
       <section class="pl-pane" id="plPane_wall" role="tabpanel" aria-labelledby="plStep_wall">
-        <label class="pl-f"><span data-i18n="planner.name">壁の名称</span><input type="text" id="plName" maxlength="40" autocomplete="off"></label>
+        <label class="pl-f"><span data-i18n="planner.name">壁の名前</span><input type="text" id="plName" maxlength="40" autocomplete="off"></label>
 
         <fieldset class="pl-f">
           <legend data-i18n="planner.system">設備システム</legend>
@@ -152,15 +152,15 @@
         <fieldset class="pl-f">
           <legend data-i18n="planner.base">背面の壁の種類</legend>
           <div class="pl-radios">
-            <label><input type="radio" name="plBase" id="plBaseSolid"> <span data-i18n="planner.base_solid">躯体壁（RC・組積造）</span></label>
-            <label><input type="radio" name="plBase" id="plBaseLight"> <span data-i18n="planner.base_light">軽量間仕切り壁</span></label>
+            <label><input type="radio" name="plBase" id="plBaseSolid"> <span data-i18n="planner.base_solid">躯体壁</span></label>
+            <label><input type="radio" name="plBase" id="plBaseLight"> <span data-i18n="planner.base_light">軽量壁</span></label>
           </div>
         </fieldset>
 
         <div class="pl-row">
           <label class="pl-f"><span data-i18n="planner.room_height">天井高</span><span class="pl-in"><input type="number" id="plRoom" min="200" max="400" step="1" inputmode="numeric"><i>cm</i></span></label>
-          <label class="pl-f"><span data-i18n="planner.prewall_height">ライニング壁の高さ</span><span class="pl-in"><input type="number" id="plPh" min="82" max="400" step="1" inputmode="numeric"><i>cm</i></span></label>
-          <label class="pl-f"><span data-i18n="planner.depth">ライニング壁の奥行き</span><span class="pl-in"><input type="number" id="plDepth" min="12" max="40" step="1" inputmode="numeric"><i>cm</i></span></label>
+          <label class="pl-f"><span data-i18n="planner.prewall_height">設備壁の高さ</span><span class="pl-in"><input type="number" id="plPh" min="82" max="400" step="1" inputmode="numeric"><i>cm</i></span></label>
+          <label class="pl-f"><span data-i18n="planner.depth">設備壁の奥行き</span><span class="pl-in"><input type="number" id="plDepth" min="12" max="40" step="1" inputmode="numeric"><i>cm</i></span></label>
         </div>
 
         <fieldset class="pl-f">
@@ -173,7 +173,7 @@
 
         <div class="pl-f">
           <p class="pl-legend"><span data-i18n="planner.segments">区画</span> · <span data-i18n="planner.total_width">全幅</span> <b id="plWidth"></b></p>
-          <p class="pl-help" data-i18n="planner.segments_help">各区画は腰高（ライニング壁の高さ）または天井高のいずれかです。天井高は、例えばシャワー用です。</p>
+          <p class="pl-help" data-i18n="planner.segments_help">各区画は、腰高（設備壁の高さ）または天井高（シャワー部分など）に設定できます。</p>
           <div id="plSegs"></div>
           <button type="button" class="pl-mini" id="plAddSeg"><span aria-hidden="true">+</span> <span data-i18n="planner.add_segment">区画を追加</span></button>
         </div>
@@ -187,35 +187,35 @@
         <div class="pl-palette" id="plPalette"></div>
 
         <div class="pl-sel">
-          <p class="pl-help" id="plNoSel" data-i18n="planner.none_selected">寸法を変更するには、図面上の器具を選択してください。</p>
+          <p class="pl-help" id="plNoSel" data-i18n="planner.none_selected">寸法を変更するには、図面で器具を選択してください。</p>
           <div id="plEdit" hidden>
             <p class="pl-legend"><b id="plSelName"></b></p>
             <div class="pl-row">
-              <label class="pl-f"><span data-i18n="planner.pos_x">左端からの芯</span><span class="pl-in"><input type="number" id="plX" step="1" inputmode="numeric"><i>cm</i></span></label>
-              <label class="pl-f"><span data-i18n="planner.height">仕上げ床からの取付け高さ</span><span class="pl-in"><input type="number" id="plH" step="1" inputmode="numeric"><i>cm</i></span></label>
+              <label class="pl-f"><span data-i18n="planner.pos_x">左端からの芯寸法</span><span class="pl-in"><input type="number" id="plX" step="1" inputmode="numeric"><i>cm</i></span></label>
+              <label class="pl-f"><span data-i18n="planner.height">仕上げ床からの取付高さ</span><span class="pl-in"><input type="number" id="plH" step="1" inputmode="numeric"><i>cm</i></span></label>
             </div>
-            <p class="pl-help"><span id="plHint"></span> <button type="button" class="pl-link" id="plRecH" data-i18n="planner.use_recommended">推奨高さを適用</button></p>
+            <p class="pl-help"><span id="plHint"></span> <button type="button" class="pl-link" id="plRecH" data-i18n="planner.use_recommended">推奨高さを使用</button></p>
             <button type="button" class="pl-mini pl-mini--warn" id="plDelObj" data-i18n="planner.delete_object">器具を削除</button>
           </div>
         </div>
 
         <ul class="pl-problems" id="plProblems" aria-live="polite"></ul>
-        <button type="button" class="btn btn--dark pl-next" id="plNext2"><span data-i18n="planner.next_finish">完了へ進む</span></button>
+        <button type="button" class="btn btn--dark pl-next" id="plNext2"><span data-i18n="planner.next_finish">仕上げへ</span></button>
       </section>
 
       <!-- 3 · the plan, and sending it -->
       <section class="pl-pane" id="plPane_finish" role="tabpanel" aria-labelledby="plStep_finish" hidden>
-        <p class="pl-legend" data-i18n="planner.summary_title">作成した図面</p>
+        <p class="pl-legend" data-i18n="planner.summary_title">あなたの計画</p>
         <div class="pl-sum" id="plSummary"></div>
 
         <div class="pl-out">
           <button type="button" class="pl-mini" id="plSvgDl" data-i18n="planner.download_svg">図面をダウンロード</button>
-          <button type="button" class="pl-mini" id="plPrint" data-i18n="planner.print">印刷または PDF で保存</button>
-          <button type="button" class="pl-mini" id="plCopyLink" data-i18n="planner.copy_link">図面へのリンクをコピー</button>
+          <button type="button" class="pl-mini" id="plPrint" data-i18n="planner.print">印刷またはPDFで保存</button>
+          <button type="button" class="pl-mini" id="plCopyLink" data-i18n="planner.copy_link">計画へのリンクをコピー</button>
         </div>
 
-        <p class="pl-legend" data-i18n="planner.send">問い合わせを送信</p>
-        <p class="pl-help" data-i18n="planner.send_help">メッセージには、図面と、描いたとおりに図面を開けるリンクが含まれます。ダウンロードした図面もぜひ添付してください。</p>
+        <p class="pl-legend" data-i18n="planner.send">依頼を送る</p>
+        <p class="pl-help" data-i18n="planner.send_help">メッセージには、計画内容と、描いたとおりに計画を開けるリンクが含まれます。ダウンロードした図面もぜひ添付してください。</p>
         <div class="pl-send">
           <a class="btn btn--tq" id="plMail" href="mailto:info@tanlas.ch"><span data-i18n="send.mail_app">この端末のメールアプリ</span></a>
           <a class="btn btn--line" id="plGmail" href="https://mail.google.com/" target="_blank" rel="noopener noreferrer">Gmail</a>
@@ -230,18 +230,18 @@
 </main>
 
 <!-- ===================================================== share ===== -->
-<div class="sharebar" data-share-url="https://tanlas.ch/ja/" data-share-text="Tanlas Modul — Vorgefertigte Sanitärwände nach Mass">
+<div class="sharebar" data-share-url="https://tanlas.ch/ja/" data-share-text="Tanlas Modul — オーダーメイドのプレハブ式サニタリーウォール">
   <div class="wrap sharebar__in">
-    <span class="sb-k" data-i18n="share.label">Tanlas Modulをシェア</span>
+    <span class="sb-k" data-i18n="share.label">Tanlas Modulを共有</span>
     <button class="sb-btn" type="button" data-share-copy data-i18n="share.copy">リンクをコピー</button>
-    <a class="sb-btn" data-share-net="x" href="https://x.com/intent/post?text=Tanlas%20Modul%20%E2%80%94%20Vorgefertigte%20Sanit%C3%A4rw%C3%A4nde%20nach%20Mass&amp;url=https%3A%2F%2Ftanlas.ch%2Fja%2F" target="_blank" rel="noopener" dir="ltr" translate="no">X</a>
-    <a class="sb-btn" data-share-net="whatsapp" href="https://wa.me/?text=Tanlas%20Modul%20%E2%80%94%20Vorgefertigte%20Sanit%C3%A4rw%C3%A4nde%20nach%20Mass%20https%3A%2F%2Ftanlas.ch%2Fja%2F" target="_blank" rel="noopener" dir="ltr" translate="no">WhatsApp</a>
-    <a class="sb-btn" data-share-net="telegram" href="https://t.me/share/url?url=https%3A%2F%2Ftanlas.ch%2Fja%2F&amp;text=Tanlas%20Modul%20%E2%80%94%20Vorgefertigte%20Sanit%C3%A4rw%C3%A4nde%20nach%20Mass" target="_blank" rel="noopener" dir="ltr" translate="no">Telegram</a>
+    <a class="sb-btn" data-share-net="x" href="https://x.com/intent/post?text=Tanlas%20Modul%20%E2%80%94%20%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%83%A1%E3%82%A4%E3%83%89%E3%81%AE%E3%83%97%E3%83%AC%E3%83%8F%E3%83%96%E5%BC%8F%E3%82%B5%E3%83%8B%E3%82%BF%E3%83%AA%E3%83%BC%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB&amp;url=https%3A%2F%2Ftanlas.ch%2Fja%2F" target="_blank" rel="noopener" dir="ltr" translate="no">X</a>
+    <a class="sb-btn" data-share-net="whatsapp" href="https://wa.me/?text=Tanlas%20Modul%20%E2%80%94%20%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%83%A1%E3%82%A4%E3%83%89%E3%81%AE%E3%83%97%E3%83%AC%E3%83%8F%E3%83%96%E5%BC%8F%E3%82%B5%E3%83%8B%E3%82%BF%E3%83%AA%E3%83%BC%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB%20https%3A%2F%2Ftanlas.ch%2Fja%2F" target="_blank" rel="noopener" dir="ltr" translate="no">WhatsApp</a>
+    <a class="sb-btn" data-share-net="telegram" href="https://t.me/share/url?url=https%3A%2F%2Ftanlas.ch%2Fja%2F&amp;text=Tanlas%20Modul%20%E2%80%94%20%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%83%A1%E3%82%A4%E3%83%89%E3%81%AE%E3%83%97%E3%83%AC%E3%83%8F%E3%83%96%E5%BC%8F%E3%82%B5%E3%83%8B%E3%82%BF%E3%83%AA%E3%83%BC%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB" target="_blank" rel="noopener" dir="ltr" translate="no">Telegram</a>
     <a class="sb-btn" data-share-net="facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftanlas.ch%2Fja%2F" target="_blank" rel="noopener" dir="ltr" translate="no">Facebook</a>
     <a class="sb-btn" data-share-net="linkedin" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Ftanlas.ch%2Fja%2F" target="_blank" rel="noopener" dir="ltr" translate="no">LinkedIn</a>
-    <a class="sb-btn" data-share-net="threads" href="https://www.threads.net/intent/post?text=Tanlas%20Modul%20%E2%80%94%20Vorgefertigte%20Sanit%C3%A4rw%C3%A4nde%20nach%20Mass%20https%3A%2F%2Ftanlas.ch%2Fja%2F" target="_blank" rel="noopener" dir="ltr" translate="no">Threads</a>
-    <a class="sb-btn" data-share-net="reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Ftanlas.ch%2Fja%2F&amp;title=Tanlas%20Modul%20%E2%80%94%20Vorgefertigte%20Sanit%C3%A4rw%C3%A4nde%20nach%20Mass" target="_blank" rel="noopener" dir="ltr" translate="no">Reddit</a>
-    <a class="sb-btn" data-share-net="email" href="mailto:?subject=Tanlas%20Modul&amp;body=Tanlas%20Modul%20%E2%80%94%20Vorgefertigte%20Sanit%C3%A4rw%C3%A4nde%20nach%20Mass%0A%0Ahttps%3A%2F%2Ftanlas.ch%2Fja%2F" dir="ltr" translate="no">Email</a>
+    <a class="sb-btn" data-share-net="threads" href="https://www.threads.net/intent/post?text=Tanlas%20Modul%20%E2%80%94%20%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%83%A1%E3%82%A4%E3%83%89%E3%81%AE%E3%83%97%E3%83%AC%E3%83%8F%E3%83%96%E5%BC%8F%E3%82%B5%E3%83%8B%E3%82%BF%E3%83%AA%E3%83%BC%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB%20https%3A%2F%2Ftanlas.ch%2Fja%2F" target="_blank" rel="noopener" dir="ltr" translate="no">Threads</a>
+    <a class="sb-btn" data-share-net="reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Ftanlas.ch%2Fja%2F&amp;title=Tanlas%20Modul%20%E2%80%94%20%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%83%A1%E3%82%A4%E3%83%89%E3%81%AE%E3%83%97%E3%83%AC%E3%83%8F%E3%83%96%E5%BC%8F%E3%82%B5%E3%83%8B%E3%82%BF%E3%83%AA%E3%83%BC%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB" target="_blank" rel="noopener" dir="ltr" translate="no">Reddit</a>
+    <a class="sb-btn" data-share-net="email" href="mailto:?subject=Tanlas%20Modul&amp;body=Tanlas%20Modul%20%E2%80%94%20%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%83%A1%E3%82%A4%E3%83%89%E3%81%AE%E3%83%97%E3%83%AC%E3%83%8F%E3%83%96%E5%BC%8F%E3%82%B5%E3%83%8B%E3%82%BF%E3%83%AA%E3%83%BC%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB%0A%0Ahttps%3A%2F%2Ftanlas.ch%2Fja%2F" dir="ltr" translate="no">Email</a>
     <button class="sb-btn" type="button" data-share-tiktok dir="ltr" translate="no">TikTok</button>
     <button class="sb-btn" type="button" data-share-sheet data-i18n="share.more" hidden>その他</button>
     <span class="sb-msg" role="status" aria-live="polite"></span>
@@ -250,15 +250,15 @@
 
 <footer class="pl-ftr wrap">
   <p class="swiss" lang="en" dir="ltr" translate="no"><img class="flagimg" src="/flags/ch.png" alt="" width="14" height="14" decoding="async">Swiss made · Available worldwide</p>
-  <a class="arrow" href="/ja/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span data-i18n="notfound.home">トップページへ戻る</span></a>
-  <p class="ftr__tm" data-i18n="footer.trademarks">Geberit、GIS、Duofix、Mepla、FlowFit、Silent-db20、AquaClean は各所有者の商標です。Tanlas Modul は独立した企業です。</p>
+  <a class="arrow" href="/ja/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span data-i18n="notfound.home">ホームページへ戻る</span></a>
+  <p class="ftr__tm" data-i18n="footer.trademarks">Geberit、GIS、Duofix、Mepla、FlowFit、Silent-db20、AquaCleanは各所有者の商標です。Tanlas Modulは独立した企業です。</p>
   <p class="ftr__legal"><a href="/en/impressum/" data-i18n="footer.imprint">法的表示</a> · <a href="/en/datenschutz/" data-i18n="footer.privacy">プライバシー</a></p>
-    <p class="ftr__tm" data-i18n="footer.stats">Cookie を使用しない匿名の訪問者統計：IP アドレスは保存せず、国、閲覧ページ、クリックのみを記録します。</p>
+    <p class="ftr__tm" data-i18n="footer.stats">Cookieを使用しない匿名の訪問者統計：IPアドレスは保存せず、国、閲覧ページ、クリックのみを記録します。</p>
 </footer>
 
 <script src="/share.js?v=1"></script>
-<script src="/i18n.js?v=24"></script>
+<script src="/i18n.js?v=23"></script>
 <script src="/planner.js?v=20"></script>
-<script src="/t.js?v=2" defer></script>
+<script src="/t.js?v=3" defer></script>
 </body>
 </html>

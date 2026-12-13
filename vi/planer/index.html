@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-WZRJfWvsnNCPcxzZwvyhovnZGqhZaC+8gPGPRbx6wTk='; style-src 'self'; img-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Công cụ thiết kế vách — Tanlas Modul</title>
-<meta name="description" content="Tự thiết kế vách kỹ thuật: kích thước, Geberit GIS hoặc Duofix, các phần cao kịch trần và vị trí thiết bị vệ sinh. Gửi bản vẽ cho chúng tôi dưới dạng yêu cầu.">
+<title>Công cụ thiết kế tường — Tanlas Modul</title>
+<meta name="description" content="Tự thiết kế tường kỹ thuật: kích thước, Geberit GIS hoặc Duofix, các phần cao hết tầng và vị trí thiết bị vệ sinh. Gửi bản vẽ cho chúng tôi dưới dạng yêu cầu.">
 <link rel="canonical" href="https://tanlas.ch/vi/planer/">
-<!-- hreflang: written by scripts/build-pages.py -->
+<!-- hreflang: scripts/build-languages.py -->
 <link rel="alternate" hreflang="de" href="https://tanlas.ch/planer/">
 <link rel="alternate" hreflang="en" href="https://tanlas.ch/en/planer/">
 <link rel="alternate" hreflang="fr" href="https://tanlas.ch/fr/planer/">
@@ -38,23 +38,23 @@
 <link rel="alternate" hreflang="ja" href="https://tanlas.ch/ja/planer/">
 <link rel="alternate" hreflang="ko" href="https://tanlas.ch/ko/planer/">
 <link rel="alternate" hreflang="ru" href="https://tanlas.ch/ru/planer/">
-<link rel="alternate" hreflang="tr" href="https://tanlas.ch/tr/planer/">
-<link rel="alternate" hreflang="hi" href="https://tanlas.ch/hi/planer/">
-<link rel="alternate" hreflang="bn" href="https://tanlas.ch/bn/planer/">
-<link rel="alternate" hreflang="ur" href="https://tanlas.ch/ur/planer/">
-<link rel="alternate" hreflang="id" href="https://tanlas.ch/id/planer/">
 <link rel="alternate" hreflang="ms" href="https://tanlas.ch/ms/planer/">
+<link rel="alternate" hreflang="hi" href="https://tanlas.ch/hi/planer/">
+<link rel="alternate" hreflang="sw" href="https://tanlas.ch/sw/planer/">
 <link rel="alternate" hreflang="vi" href="https://tanlas.ch/vi/planer/">
 <link rel="alternate" hreflang="th" href="https://tanlas.ch/th/planer/">
-<link rel="alternate" hreflang="sw" href="https://tanlas.ch/sw/planer/">
+<link rel="alternate" hreflang="id" href="https://tanlas.ch/id/planer/">
+<link rel="alternate" hreflang="tr" href="https://tanlas.ch/tr/planer/">
+<link rel="alternate" hreflang="bn" href="https://tanlas.ch/bn/planer/">
+<link rel="alternate" hreflang="ur" href="https://tanlas.ch/ur/planer/">
 <link rel="alternate" hreflang="x-default" href="https://tanlas.ch/planer/">
 <!-- /hreflang -->
 <meta name="theme-color" content="#0c2b30">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tanlas Modul">
 <meta property="og:locale" content="vi_VN">
-<meta property="og:title" content="Công cụ thiết kế vách — Tanlas Modul">
-<meta property="og:description" content="Tự thiết kế vách kỹ thuật: kích thước, Geberit GIS hoặc Duofix, các phần cao kịch trần và vị trí thiết bị vệ sinh. Gửi bản vẽ cho chúng tôi dưới dạng yêu cầu.">
+<meta property="og:title" content="Công cụ thiết kế tường — Tanlas Modul">
+<meta property="og:description" content="Tự thiết kế tường kỹ thuật: kích thước, Geberit GIS hoặc Duofix, các phần cao hết tầng và vị trí thiết bị vệ sinh. Gửi bản vẽ cho chúng tôi dưới dạng yêu cầu.">
 <meta property="og:url" content="https://tanlas.ch/vi/planer/">
 <meta property="og:image" content="https://tanlas.ch/og-image.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -62,7 +62,7 @@
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <link rel="stylesheet" href="/styles.css?v=25">
 <script>document.documentElement.classList.add("js");</script>
-<script src="/lang.js?v=19"></script>
+<script src="/lang.js?v=18"></script>
 <link rel="manifest" href="/manifest.webmanifest">
 <script src="/pwa.js" defer></script>
 </head>
@@ -81,8 +81,8 @@
     </a>
 
     <nav class="hdr__meta" aria-label="Tanlas Modul">
-      <a href="/vi/#modules" data-i18n="nav.modules">Mô-đun</a>
-      <a href="/vi/#contact" data-i18n="nav.contact">Liên hệ</a>
+      <a href="/#modules" data-i18n="nav.modules">Module</a>
+      <a href="/#contact" data-i18n="nav.contact">Liên hệ</a>
     </nav>
 
     <a class="hdr__admin" href="/admin" rel="nofollow" aria-label="Admin">Admin</a>
@@ -105,19 +105,19 @@
 
 <main id="main" class="pl">
   <div class="wrap pl__head">
-    <p class="eyebrow"><span class="eyebrow__n" data-i18n="lines.custom">CÁ NHÂN HÓA</span><span data-i18n="planner.eyebrow">Công cụ thiết kế vách</span></p>
+    <p class="eyebrow"><span class="eyebrow__n" data-i18n="lines.custom">TÙY CHỈNH</span><span data-i18n="planner.eyebrow">Thiết kế tường</span></p>
     <h1 class="h-pair">
-      <strong data-i18n="planner.title_strong">Thiết kế vách của bạn</strong>
+      <strong data-i18n="planner.title_strong">Thiết kế tường của bạn</strong>
       <span data-i18n="planner.title_light">Kích thước, hệ thống và thiết bị</span>
     </h1>
-    <p class="lede" data-i18n="planner.intro">Nhập kích thước vách kỹ thuật, chọn Geberit GIS hoặc Duofix và đặt các thiết bị vào vị trí. Bản vẽ được ghi kích thước liên tục trong quá trình thao tác.</p>
-    <p class="pl__noprice"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg><span data-i18n="planner.no_prices">Công cụ không hiển thị giá. Chúng tôi lập báo giá sau khi đã kiểm tra bản vẽ của Quý khách.</span></p>
+    <p class="lede" data-i18n="planner.intro">Nhập kích thước tường kỹ thuật, chọn Geberit GIS hoặc Duofix và đặt thiết bị vào vị trí. Bản vẽ được ghi kích thước ngay khi bạn thao tác.</p>
+    <p class="pl__noprice"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg><span data-i18n="planner.no_prices">Công cụ không hiển thị giá. Chúng tôi lập báo giá sau khi kiểm tra bản vẽ của bạn.</span></p>
   </div>
 
   <div class="wrap pl__bar">
-    <div class="pl-walls" id="plWalls" role="group" data-i18n-label="planner.walls" aria-label="Vách"></div>
+    <div class="pl-walls" id="plWalls" role="group" data-i18n-label="planner.walls" aria-label="Tường"></div>
     <div class="pl-wallbtns">
-      <button type="button" class="pl-mini" id="plAddWall"><span aria-hidden="true">+</span> <span data-i18n="planner.add_wall">Vách mới</span></button>
+      <button type="button" class="pl-mini" id="plAddWall"><span aria-hidden="true">+</span> <span data-i18n="planner.add_wall">Tường mới</span></button>
       <button type="button" class="pl-mini" id="plDupWall" data-i18n="planner.dup_wall">Nhân bản</button>
       <button type="button" class="pl-mini" id="plDelWall" data-i18n="planner.del_wall">Xóa</button>
     </div>
@@ -132,14 +132,14 @@
 
     <div class="pl__panel">
       <div class="pl-steps" id="plSteps" role="tablist" data-i18n-label="planner.steps" aria-label="Các bước">
-        <button type="button" role="tab" id="plStep_wall" aria-controls="plPane_wall"><b>1</b> <span data-i18n="planner.step_wall">Vách</span></button>
+        <button type="button" role="tab" id="plStep_wall" aria-controls="plPane_wall"><b>1</b> <span data-i18n="planner.step_wall">Tường</span></button>
         <button type="button" role="tab" id="plStep_objects" aria-controls="plPane_objects"><b>2</b> <span data-i18n="planner.step_objects">Thiết bị</span></button>
         <button type="button" role="tab" id="plStep_finish" aria-controls="plPane_finish"><b>3</b> <span data-i18n="planner.step_finish">Hoàn tất</span></button>
       </div>
 
       <!-- 1 · the wall -->
       <section class="pl-pane" id="plPane_wall" role="tabpanel" aria-labelledby="plStep_wall">
-        <label class="pl-f"><span data-i18n="planner.name">Tên vách</span><input type="text" id="plName" maxlength="40" autocomplete="off"></label>
+        <label class="pl-f"><span data-i18n="planner.name">Tên tường</span><input type="text" id="plName" maxlength="40" autocomplete="off"></label>
 
         <fieldset class="pl-f">
           <legend data-i18n="planner.system">Hệ thống lắp đặt</legend>
@@ -153,18 +153,18 @@
           <legend data-i18n="planner.base">Loại tường phía sau</legend>
           <div class="pl-radios">
             <label><input type="radio" name="plBase" id="plBaseSolid"> <span data-i18n="planner.base_solid">Tường xây</span></label>
-            <label><input type="radio" name="plBase" id="plBaseLight"> <span data-i18n="planner.base_light">Tường nhẹ</span></label>
+            <label><input type="radio" name="plBase" id="plBaseLight"> <span data-i18n="planner.base_light">Vách nhẹ</span></label>
           </div>
         </fieldset>
 
         <div class="pl-row">
           <label class="pl-f"><span data-i18n="planner.room_height">Chiều cao phòng</span><span class="pl-in"><input type="number" id="plRoom" min="200" max="400" step="1" inputmode="numeric"><i>cm</i></span></label>
-          <label class="pl-f"><span data-i18n="planner.prewall_height">Chiều cao vách kỹ thuật</span><span class="pl-in"><input type="number" id="plPh" min="82" max="400" step="1" inputmode="numeric"><i>cm</i></span></label>
-          <label class="pl-f"><span data-i18n="planner.depth">Chiều sâu vách kỹ thuật</span><span class="pl-in"><input type="number" id="plDepth" min="12" max="40" step="1" inputmode="numeric"><i>cm</i></span></label>
+          <label class="pl-f"><span data-i18n="planner.prewall_height">Chiều cao tường kỹ thuật</span><span class="pl-in"><input type="number" id="plPh" min="82" max="400" step="1" inputmode="numeric"><i>cm</i></span></label>
+          <label class="pl-f"><span data-i18n="planner.depth">Chiều sâu tường kỹ thuật</span><span class="pl-in"><input type="number" id="plDepth" min="12" max="40" step="1" inputmode="numeric"><i>cm</i></span></label>
         </div>
 
         <fieldset class="pl-f">
-          <legend data-i18n="planner.fixing">Cố định bên cạnh</legend>
+          <legend data-i18n="planner.fixing">Cố định ở cạnh bên</legend>
           <div class="pl-radios">
             <label><input type="checkbox" id="plFixL"> <span data-i18n="planner.fix_left">trái</span></label>
             <label><input type="checkbox" id="plFixR"> <span data-i18n="planner.fix_right">phải</span></label>
@@ -172,8 +172,8 @@
         </fieldset>
 
         <div class="pl-f">
-          <p class="pl-legend"><span data-i18n="planner.segments">Đoạn</span> · <span data-i18n="planner.total_width">Tổng chiều rộng</span> <b id="plWidth"></b></p>
-          <p class="pl-help" data-i18n="planner.segments_help">Mỗi đoạn có chiều cao một phần (bằng chiều cao vách kỹ thuật) hoặc cao kịch trần, ví dụ cho khu tắm vòi sen.</p>
+          <p class="pl-legend"><span data-i18n="planner.segments">Đoạn tường</span> · <span data-i18n="planner.total_width">Tổng chiều rộng</span> <b id="plWidth"></b></p>
+          <p class="pl-help" data-i18n="planner.segments_help">Mỗi đoạn có chiều cao lửng (bằng chiều cao tường kỹ thuật) hoặc cao hết tầng, ví dụ cho khu vòi sen.</p>
           <div id="plSegs"></div>
           <button type="button" class="pl-mini" id="plAddSeg"><span aria-hidden="true">+</span> <span data-i18n="planner.add_segment">Thêm đoạn</span></button>
         </div>
@@ -187,20 +187,20 @@
         <div class="pl-palette" id="plPalette"></div>
 
         <div class="pl-sel">
-          <p class="pl-help" id="plNoSel" data-i18n="planner.none_selected">Chọn một thiết bị trên bản vẽ để thay đổi kích thước.</p>
+          <p class="pl-help" id="plNoSel" data-i18n="planner.none_selected">Chọn một thiết bị trong bản vẽ để thay đổi kích thước.</p>
           <div id="plEdit" hidden>
             <p class="pl-legend"><b id="plSelName"></b></p>
             <div class="pl-row">
               <label class="pl-f"><span data-i18n="planner.pos_x">Trục tính từ mép trái</span><span class="pl-in"><input type="number" id="plX" step="1" inputmode="numeric"><i>cm</i></span></label>
-              <label class="pl-f"><span data-i18n="planner.height">Cao độ lắp đặt tính từ sàn hoàn thiện</span><span class="pl-in"><input type="number" id="plH" step="1" inputmode="numeric"><i>cm</i></span></label>
+              <label class="pl-f"><span data-i18n="planner.height">Cao độ lắp đặt so với sàn hoàn thiện</span><span class="pl-in"><input type="number" id="plH" step="1" inputmode="numeric"><i>cm</i></span></label>
             </div>
-            <p class="pl-help"><span id="plHint"></span> <button type="button" class="pl-link" id="plRecH" data-i18n="planner.use_recommended">Dùng chiều cao khuyến nghị</button></p>
+            <p class="pl-help"><span id="plHint"></span> <button type="button" class="pl-link" id="plRecH" data-i18n="planner.use_recommended">Dùng cao độ khuyến nghị</button></p>
             <button type="button" class="pl-mini pl-mini--warn" id="plDelObj" data-i18n="planner.delete_object">Xóa thiết bị</button>
           </div>
         </div>
 
         <ul class="pl-problems" id="plProblems" aria-live="polite"></ul>
-        <button type="button" class="btn btn--dark pl-next" id="plNext2"><span data-i18n="planner.next_finish">Tiếp tục để hoàn tất</span></button>
+        <button type="button" class="btn btn--dark pl-next" id="plNext2"><span data-i18n="planner.next_finish">Tiếp tục đến hoàn tất</span></button>
       </section>
 
       <!-- 3 · the plan, and sending it -->
@@ -209,39 +209,39 @@
         <div class="pl-sum" id="plSummary"></div>
 
         <div class="pl-out">
-          <button type="button" class="pl-mini" id="plSvgDl" data-i18n="planner.download_svg">Tải bản vẽ xuống</button>
-          <button type="button" class="pl-mini" id="plPrint" data-i18n="planner.print">In hoặc lưu thành PDF</button>
+          <button type="button" class="pl-mini" id="plSvgDl" data-i18n="planner.download_svg">Tải bản vẽ</button>
+          <button type="button" class="pl-mini" id="plPrint" data-i18n="planner.print">In hoặc lưu PDF</button>
           <button type="button" class="pl-mini" id="plCopyLink" data-i18n="planner.copy_link">Sao chép liên kết bản vẽ</button>
         </div>
 
         <p class="pl-legend" data-i18n="planner.send">Gửi yêu cầu</p>
-        <p class="pl-help" data-i18n="planner.send_help">Tin nhắn gồm bản vẽ của Quý khách và một liên kết mở lại đúng như Quý khách đã vẽ. Quý khách có thể đính kèm bản vẽ đã tải xuống.</p>
+        <p class="pl-help" data-i18n="planner.send_help">Tin nhắn gồm bản vẽ của bạn và một liên kết mở lại đúng như bạn đã vẽ. Bạn có thể đính kèm bản vẽ đã tải xuống.</p>
         <div class="pl-send">
           <a class="btn btn--tq" id="plMail" href="mailto:info@tanlas.ch"><span data-i18n="send.mail_app">Ứng dụng email trên thiết bị này</span></a>
           <a class="btn btn--line" id="plGmail" href="https://mail.google.com/" target="_blank" rel="noopener noreferrer">Gmail</a>
           <a class="btn btn--line" id="plOutlook" href="https://outlook.live.com/" target="_blank" rel="noopener noreferrer">Outlook</a>
-          <button type="button" class="btn btn--line" id="plCopyText"><span data-i18n="planner.copy_text">Sao chép văn bản</span></button>
+          <button type="button" class="btn btn--line" id="plCopyText"><span data-i18n="planner.copy_text">Sao chép nội dung</span></button>
         </div>
         <p class="pl-status" id="plStatus" role="status" aria-live="polite"></p>
-        <button type="button" class="pl-link pl-reset" id="plReset" data-i18n="planner.reset">Bắt đầu lại</button>
+        <button type="button" class="pl-link pl-reset" id="plReset" data-i18n="planner.reset">Làm lại từ đầu</button>
       </section>
     </div>
   </div>
 </main>
 
 <!-- ===================================================== share ===== -->
-<div class="sharebar" data-share-url="https://tanlas.ch/vi/" data-share-text="Tanlas Modul — Vorgefertigte Sanitärwände nach Mass">
+<div class="sharebar" data-share-url="https://tanlas.ch/vi/" data-share-text="Tanlas Modul — Tường kỹ thuật vệ sinh tiền chế, sản xuất theo kích thước">
   <div class="wrap sharebar__in">
     <span class="sb-k" data-i18n="share.label">Chia sẻ Tanlas Modul</span>
     <button class="sb-btn" type="button" data-share-copy data-i18n="share.copy">Sao chép liên kết</button>
-    <a class="sb-btn" data-share-net="x" href="https://x.com/intent/post?text=Tanlas%20Modul%20%E2%80%94%20Vorgefertigte%20Sanit%C3%A4rw%C3%A4nde%20nach%20Mass&amp;url=https%3A%2F%2Ftanlas.ch%2Fvi%2F" target="_blank" rel="noopener" dir="ltr" translate="no">X</a>
-    <a class="sb-btn" data-share-net="whatsapp" href="https://wa.me/?text=Tanlas%20Modul%20%E2%80%94%20Vorgefertigte%20Sanit%C3%A4rw%C3%A4nde%20nach%20Mass%20https%3A%2F%2Ftanlas.ch%2Fvi%2F" target="_blank" rel="noopener" dir="ltr" translate="no">WhatsApp</a>
-    <a class="sb-btn" data-share-net="telegram" href="https://t.me/share/url?url=https%3A%2F%2Ftanlas.ch%2Fvi%2F&amp;text=Tanlas%20Modul%20%E2%80%94%20Vorgefertigte%20Sanit%C3%A4rw%C3%A4nde%20nach%20Mass" target="_blank" rel="noopener" dir="ltr" translate="no">Telegram</a>
+    <a class="sb-btn" data-share-net="x" href="https://x.com/intent/post?text=Tanlas%20Modul%20%E2%80%94%20T%C6%B0%E1%BB%9Dng%20k%E1%BB%B9%20thu%E1%BA%ADt%20v%E1%BB%87%20sinh%20ti%E1%BB%81n%20ch%E1%BA%BF%2C%20s%E1%BA%A3n%20xu%E1%BA%A5t%20theo%20k%C3%ADch%20th%C6%B0%E1%BB%9Bc&amp;url=https%3A%2F%2Ftanlas.ch%2Fvi%2F" target="_blank" rel="noopener" dir="ltr" translate="no">X</a>
+    <a class="sb-btn" data-share-net="whatsapp" href="https://wa.me/?text=Tanlas%20Modul%20%E2%80%94%20T%C6%B0%E1%BB%9Dng%20k%E1%BB%B9%20thu%E1%BA%ADt%20v%E1%BB%87%20sinh%20ti%E1%BB%81n%20ch%E1%BA%BF%2C%20s%E1%BA%A3n%20xu%E1%BA%A5t%20theo%20k%C3%ADch%20th%C6%B0%E1%BB%9Bc%20https%3A%2F%2Ftanlas.ch%2Fvi%2F" target="_blank" rel="noopener" dir="ltr" translate="no">WhatsApp</a>
+    <a class="sb-btn" data-share-net="telegram" href="https://t.me/share/url?url=https%3A%2F%2Ftanlas.ch%2Fvi%2F&amp;text=Tanlas%20Modul%20%E2%80%94%20T%C6%B0%E1%BB%9Dng%20k%E1%BB%B9%20thu%E1%BA%ADt%20v%E1%BB%87%20sinh%20ti%E1%BB%81n%20ch%E1%BA%BF%2C%20s%E1%BA%A3n%20xu%E1%BA%A5t%20theo%20k%C3%ADch%20th%C6%B0%E1%BB%9Bc" target="_blank" rel="noopener" dir="ltr" translate="no">Telegram</a>
     <a class="sb-btn" data-share-net="facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftanlas.ch%2Fvi%2F" target="_blank" rel="noopener" dir="ltr" translate="no">Facebook</a>
     <a class="sb-btn" data-share-net="linkedin" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Ftanlas.ch%2Fvi%2F" target="_blank" rel="noopener" dir="ltr" translate="no">LinkedIn</a>
-    <a class="sb-btn" data-share-net="threads" href="https://www.threads.net/intent/post?text=Tanlas%20Modul%20%E2%80%94%20Vorgefertigte%20Sanit%C3%A4rw%C3%A4nde%20nach%20Mass%20https%3A%2F%2Ftanlas.ch%2Fvi%2F" target="_blank" rel="noopener" dir="ltr" translate="no">Threads</a>
-    <a class="sb-btn" data-share-net="reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Ftanlas.ch%2Fvi%2F&amp;title=Tanlas%20Modul%20%E2%80%94%20Vorgefertigte%20Sanit%C3%A4rw%C3%A4nde%20nach%20Mass" target="_blank" rel="noopener" dir="ltr" translate="no">Reddit</a>
-    <a class="sb-btn" data-share-net="email" href="mailto:?subject=Tanlas%20Modul&amp;body=Tanlas%20Modul%20%E2%80%94%20Vorgefertigte%20Sanit%C3%A4rw%C3%A4nde%20nach%20Mass%0A%0Ahttps%3A%2F%2Ftanlas.ch%2Fvi%2F" dir="ltr" translate="no">Email</a>
+    <a class="sb-btn" data-share-net="threads" href="https://www.threads.net/intent/post?text=Tanlas%20Modul%20%E2%80%94%20T%C6%B0%E1%BB%9Dng%20k%E1%BB%B9%20thu%E1%BA%ADt%20v%E1%BB%87%20sinh%20ti%E1%BB%81n%20ch%E1%BA%BF%2C%20s%E1%BA%A3n%20xu%E1%BA%A5t%20theo%20k%C3%ADch%20th%C6%B0%E1%BB%9Bc%20https%3A%2F%2Ftanlas.ch%2Fvi%2F" target="_blank" rel="noopener" dir="ltr" translate="no">Threads</a>
+    <a class="sb-btn" data-share-net="reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Ftanlas.ch%2Fvi%2F&amp;title=Tanlas%20Modul%20%E2%80%94%20T%C6%B0%E1%BB%9Dng%20k%E1%BB%B9%20thu%E1%BA%ADt%20v%E1%BB%87%20sinh%20ti%E1%BB%81n%20ch%E1%BA%BF%2C%20s%E1%BA%A3n%20xu%E1%BA%A5t%20theo%20k%C3%ADch%20th%C6%B0%E1%BB%9Bc" target="_blank" rel="noopener" dir="ltr" translate="no">Reddit</a>
+    <a class="sb-btn" data-share-net="email" href="mailto:?subject=Tanlas%20Modul&amp;body=Tanlas%20Modul%20%E2%80%94%20T%C6%B0%E1%BB%9Dng%20k%E1%BB%B9%20thu%E1%BA%ADt%20v%E1%BB%87%20sinh%20ti%E1%BB%81n%20ch%E1%BA%BF%2C%20s%E1%BA%A3n%20xu%E1%BA%A5t%20theo%20k%C3%ADch%20th%C6%B0%E1%BB%9Bc%0A%0Ahttps%3A%2F%2Ftanlas.ch%2Fvi%2F" dir="ltr" translate="no">Email</a>
     <button class="sb-btn" type="button" data-share-tiktok dir="ltr" translate="no">TikTok</button>
     <button class="sb-btn" type="button" data-share-sheet data-i18n="share.more" hidden>Thêm</button>
     <span class="sb-msg" role="status" aria-live="polite"></span>
@@ -253,12 +253,12 @@
   <a class="arrow" href="/vi/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span data-i18n="notfound.home">Về trang chủ</span></a>
   <p class="ftr__tm" data-i18n="footer.trademarks">Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 và AquaClean là nhãn hiệu của các chủ sở hữu tương ứng. Tanlas Modul là một công ty độc lập.</p>
   <p class="ftr__legal"><a href="/en/impressum/" data-i18n="footer.imprint">Thông tin pháp lý</a> · <a href="/en/datenschutz/" data-i18n="footer.privacy">Quyền riêng tư</a></p>
-    <p class="ftr__tm" data-i18n="footer.stats">Thống kê truy cập ẩn danh không dùng cookie: không lưu địa chỉ IP, chỉ ghi nhận quốc gia, các trang đã xem và lượt nhấp.</p>
+    <p class="ftr__tm" data-i18n="footer.stats">Thống kê truy cập ẩn danh, không dùng cookie: không lưu địa chỉ IP, chỉ lưu quốc gia, các trang đã xem và lượt nhấp.</p>
 </footer>
 
 <script src="/share.js?v=1"></script>
-<script src="/i18n.js?v=24"></script>
+<script src="/i18n.js?v=23"></script>
 <script src="/planner.js?v=20"></script>
-<script src="/t.js?v=2" defer></script>
+<script src="/t.js?v=3" defer></script>
 </body>
 </html>

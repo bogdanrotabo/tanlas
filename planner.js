@@ -133,6 +133,7 @@
       return unpack(JSON.parse(decodeURIComponent(escape(atob(b)))));
     } catch (e) { return null; }
   }
+  // The planner in the language it is open in: /planer/ or /fr/planer/.
   function shareLink() { return location.origin + location.pathname + "#p=" + encode(); }
 
   function save() {

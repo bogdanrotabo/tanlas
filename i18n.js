@@ -4,7 +4,7 @@
  * This is the mechanism rotabo.app uses, carried over as it is: one JSON
  * file per language under /locales, elements that name their string with
  * data-i18n, a menu with a search box that becomes a bottom sheet on a
- * phone, and Arabic and Urdu turning the whole document right-to-left.
+ * phone, and Arabic turning the whole document right-to-left.
  *
  * German is written into the markup -- it is the language every visit opens
  * in -- so the page reads correctly before any dictionary has arrived, still
@@ -29,15 +29,15 @@
     { code: "mt", name: "Malti",       flag: "mt" }, { code: "ga", name: "Gaeilge",     flag: "ie" },
     { code: "zh", name: "中文",         flag: "cn" }, { code: "ar", name: "العربية",     flag: "sa" },
     { code: "ja", name: "日本語",       flag: "jp" }, { code: "ko", name: "한국어",       flag: "kr" },
-    { code: "ru", name: "Русский",     flag: "ru" }, { code: "tr", name: "Türkçe",      flag: "tr" },
-    { code: "hi", name: "हिन्दी",        flag: "in" }, { code: "bn", name: "বাংলা",        flag: "bd" },
-    { code: "ur", name: "اردو",        flag: "pk" }, { code: "id", name: "Bahasa Indonesia", flag: "id" },
-    { code: "ms", name: "Bahasa Melayu", flag: "my" }, { code: "vi", name: "Tiếng Việt", flag: "vn" },
-    { code: "th", name: "ไทย",          flag: "th" }, { code: "sw", name: "Kiswahili",   flag: "ke" }
+    { code: "ru", name: "Русский",     flag: "ru" }, { code: "ms", name: "Bahasa Melayu", flag: "my" },
+    { code: "hi", name: "हिन्दी",        flag: "in" }, { code: "sw", name: "Kiswahili",   flag: "ke" },
+    { code: "vi", name: "Tiếng Việt",  flag: "vn" }, { code: "th", name: "ไทย",          flag: "th" },
+    { code: "id", name: "Bahasa Indonesia", flag: "id" }, { code: "tr", name: "Türkçe",  flag: "tr" },
+    { code: "bn", name: "বাংলা",         flag: "bd" }, { code: "ur", name: "اردو",         flag: "pk" }
   ];
   var RTL_LANGS = ["ar", "ur"];
   var DEFAULT = (window.TanlasLang && window.TanlasLang.DEFAULT) || "de";
-  var VERSION = "24";
+  var VERSION = "23";
   var cache = {};
 
   function getPath(obj, path) {
@@ -103,7 +103,6 @@
       btn.setAttribute("aria-current", on ? "true" : "false");
     });
     document.documentElement.setAttribute("lang", code);
-    if (document.documentElement.getAttribute("data-page") !== "notfound") relink(code);
     document.documentElement.setAttribute("dir", RTL_LANGS.indexOf(code) !== -1 ? "rtl" : "ltr");
   }
 
@@ -151,30 +150,19 @@
 
   // A pick from the menu applies to the page being read and is not stored:
   // the next visit opens in German again, as every visit does.
-  // The page switches in place, so nothing typed or drawn is lost, and the
-  // address becomes that language's own (/fr/, /fr/planer/), so a reload, a
-  // bookmark or a shared link stays in it.
+  // Every language has its own address (lang.js), so a pick from the menu
+  // goes there. The 404 page has no copies and switches in place.
   function selectLang(code) {
+    var notFound = document.documentElement.getAttribute("data-page") === "notfound";
+    if (!notFound && window.TanlasLang && window.TanlasLang.addressFor) {
+      var target = window.TanlasLang.addressFor(code);
+      if (target !== location.pathname + location.search + location.hash) {
+        location.assign(target);
+        return;
+      }
+    }
     loadLang(code);
     closePanel();
-    var path = window.TanlasLang && window.TanlasLang.path ? window.TanlasLang.path(code) : null;
-    if (!path) return;
-    try {
-      var search = location.search.replace(/([?&])lang=[^&]*&?/, "$1").replace(/[?&]$/, "");
-      history.replaceState(history.state, "", path + search + location.hash);
-    } catch (e) { /* the page is still in the new language */ }
-  }
-
-  // Links between the site's own pages follow the language being read.
-  function relink(code) {
-    var p = code === DEFAULT ? "/" : "/" + code + "/";
-    document.querySelectorAll("a[href^='/']").forEach(function (a) {
-      var m = /^\/(?:[a-z]{2}\/)?(planer\/.*|#.*|)$/.exec(a.getAttribute("href"));
-      if (m) a.setAttribute("href", p + m[1]);
-      // The Impressum and the privacy policy are in German and English only.
-      var legal = /^\/(?:en\/)?(impressum|datenschutz)\/$/.exec(a.getAttribute("href"));
-      if (legal) a.setAttribute("href", (code === DEFAULT ? "/" : "/en/") + legal[1] + "/");
-    });
   }
 
   function openPanel() {
