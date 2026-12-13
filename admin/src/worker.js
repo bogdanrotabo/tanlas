@@ -11,11 +11,14 @@
  *   GET  /api/admin/visit?id=…
  *   GET  /admin/app.js, /admin/app.css
  *
+ * Visits and events are also copied to Supabase (see supabase.js).
+ *
  * The allow list is checked on the server: when the link is requested, when
  * it is used, and on every admin call (removing an address from the secret
  * ends that person's sessions at once).
  */
 import { LOGIN_HTML, VERIFY_HTML, PANEL_HTML, APP_JS, APP_CSS } from "./ui.js";
+import { pruneSupabase, scheduleSupabaseSync, syncToSupabase } from "./supabase.js";
 
 const COOKIE = "__Host-tadm";
 const SESSION_DAYS = 30;
@@ -28,7 +31,11 @@ export default {
     const url = new URL(request.url);
     const p = url.pathname;
     try {
-      if (p === "/api/t" && request.method === "POST") return await track(request, env);
+      if (p === "/api/t" && request.method === "POST") {
+        const res = await track(request, env);
+        scheduleSupabaseSync(env, ctx);
+        return res;
+      }
       if (p === "/admin" || p === "/admin/") return await adminPage(request, env);
       if (p === "/admin/app.js") return asset(APP_JS, "text/javascript; charset=utf-8");
       if (p === "/admin/app.css") return asset(APP_CSS, "text/css; charset=utf-8");
@@ -47,7 +54,7 @@ export default {
     }
   },
 
-  async scheduled(event, env) {
+  async scheduled(event, env, ctx) {
     const days = parseInt(env.RETENTION_DAYS || "395", 10);
     const cut = Date.now() - days * 86400000;
     const now = Date.now();
@@ -58,6 +65,13 @@ export default {
       env.DB.prepare("DELETE FROM admin_sessions WHERE expires < ?").bind(now),
       env.DB.prepare("DELETE FROM salts WHERE day < ?").bind(dayOf(now - 2 * 86400000)),
     ]);
+    // The Supabase copy: bring it up to date, then apply the same retention.
+    try {
+      await syncToSupabase(env, { force: true });
+      await pruneSupabase(env, cut);
+    } catch (err) {
+      console.error("Supabase copy failed", err && err.message);
+    }
   },
 };
 

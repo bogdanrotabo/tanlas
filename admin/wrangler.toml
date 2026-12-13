@@ -15,6 +15,11 @@ compatibility_date = "2026-11-01"
 # so the addresses stay out of this public repository. Checked on every login and admin call.
 MAIL_FROM = "Tanlas Admin <admin@rotabo.app>"
 RETENTION_DAYS = "395"
+# Copy of visits and events in the Supabase project "tanlas" (see src/supabase.js
+# and supabase-mirror.sql). The publishable key is public by design. The secret
+# is set with: wrangler secret put SUPABASE_SYNC_SECRET
+SUPABASE_URL = "https://mtpshpzlgghmrrvcdcan.supabase.co"
+SUPABASE_PUBLISHABLE_KEY = "sb_publishable_3Py5hbODgApfauCEIcVkKA_hV6AdMWB"
 
 [[d1_databases]]
 binding = "DB"
