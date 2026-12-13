@@ -163,6 +163,13 @@
     "trademarks": "Is trádmharcanna dá n-úinéirí faoi seach iad Geberit, GIS, Duofix, Mepla, FlowFit, Silent-db20 agus AquaClean. Is cuideachta neamhspleách é Tanlas Modul.",
     "stats": "Staitisticí cuairteoirí gan ainm gan fianáin: ní stóráiltear seoltaí IP, ach an tír, na leathanaigh agus na cliceanna amháin."
   },
+  "share": {
+    "label": "Comhroinn Tanlas Modul",
+    "copy": "Cóipeáil an nasc",
+    "copied": "Cóipeáladh an nasc.",
+    "tiktok": "Cóipeáladh an nasc. Greamaigh é i do cheannteideal nó i do bheathaisnéis TikTok.",
+    "more": "Tuilleadh"
+  },
   "notfound": {
     "title": "Níor aimsíodh an leathanach",
     "text": "Níl an leathanach atá á lorg agat ann nó bogadh é.",
