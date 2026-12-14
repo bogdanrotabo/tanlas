@@ -357,6 +357,25 @@ html[dir="rtl"] .arrow:hover svg { transform: scaleX(-1) translateX(5px); }
 .ftr .swiss { margin: 18px 0 0; max-width: none; border-color: rgba(255, 255, 255, .22); color: rgba(255, 255, 255, .82); }
 .swiss--dark { margin: 0; white-space: nowrap; background: var(--ink); border-color: rgba(255, 255, 255, .45); color: #fff; font-weight: 600; }
 
+.topten-offer {
+  display: flex; justify-content: center; align-items: center; gap: 10px;
+  padding-inline: 12px; background: var(--tq-soft); color: var(--petrol);
+  font-size: clamp(.875rem, 1.3vw, 1rem); font-weight: 700; line-height: 1.3;
+}
+.topten-offer svg { flex: none; color: var(--tq-ink); }
+.topten-offer span {
+  padding-inline-end: 14px; border-inline-end: 1px solid var(--tq);
+  text-align: center; text-wrap: balance;
+}
+.topten-offer a {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 4px;
+  white-space: nowrap; text-underline-offset: 3px;
+}
+.topten-offer a:hover { color: var(--tq-ink); }
+@media (max-width: 375px) {
+  .topten-offer svg { display: none; }
+}
+
 /* ------------------------------------------------------------- hero -- */
 
 /* Two rows: the tagline across the top, then the drawing and the panel laid
