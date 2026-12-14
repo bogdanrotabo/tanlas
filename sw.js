@@ -11,16 +11,29 @@
  * and neither is /admin: those must always be live.
  */
 var SITE = "tanlas";
-var VERSION = "2";
+var VERSION = "3";
 var PAGES = SITE + "-pages-v" + VERSION;
 var ASSETS = SITE + "-assets"; // emptied daily by /pwa.js
 var TIMEOUT = 3000;
 
+// A Pages edge can return HTTP 200 with an empty body. Never replace a
+// working document, stylesheet or script with that response.
+async function fetchPage(request) {
+  for (var attempt = 0; attempt < 2; attempt++) {
+    var res = await fetch(request, attempt ? { cache: "reload" } : {});
+    if (res.status !== 200 || res.type !== "basic") return res;
+    if ((await res.clone().arrayBuffer()).byteLength > 0) return res;
+  }
+  throw new Error("Empty response");
+}
+
 self.addEventListener("install", function (event) {
   event.waitUntil(
-    caches.open(PAGES)
-      .then(function (cache) { return cache.add(new Request("/", { cache: "no-store" })); })
-      .catch(function () {})
+    fetchPage(new Request("/", { cache: "no-store" }))
+      .then(function (res) {
+        if (!res.ok) throw new Error("Home page unavailable");
+        return caches.open(PAGES).then(function (cache) { return cache.put("/", res); });
+      })
       .then(function () { return self.skipWaiting(); })
   );
 });
@@ -46,7 +59,7 @@ function networkFirst(request) {
       });
     }
     var timer = setTimeout(function () { fromCache().then(answer); }, TIMEOUT);
-    fetch(request).then(function (res) {
+    fetchPage(request).then(function (res) {
       if (res && res.status === 200 && res.type === "basic") {
         var copy = res.clone();
         // Stored without the query: a fallback copy per path is enough, and
