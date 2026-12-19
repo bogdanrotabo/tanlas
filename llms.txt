@@ -1,0 +1,14 @@
+# Tanlas Modul
+
+> Made-to-measure prefabricated sanitary installation walls from Schaffhausen, Switzerland.
+
+## Project information
+- [Sanitärwände nach Mass](https://tanlas.ch/) — Module, Planung und Kontakt auf Deutsch.
+- [Wandplaner](https://tanlas.ch/planer/) — Abmessungen und Positionen der Sanitärapparate für eine Anfrage festlegen.
+- [Prefabricated sanitary walls](https://tanlas.ch/en/) — Compare wall configurations and the planning process.
+- [Wall planner](https://tanlas.ch/en/planer/) — Prepare a project enquiry. Equipment and dimensions depend on the project.
+
+## Reference
+- [Legal notice](https://tanlas.ch/en/impressum/)
+- [Privacy](https://tanlas.ch/en/datenschutz/)
+- [Language versions](https://tanlas.ch/sitemap.xml)

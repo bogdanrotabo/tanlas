@@ -202,6 +202,18 @@ def sitemap(all_codes):
     return "\n".join(out) + "\n"
 
 
+def page_metadata(source, code, path):
+    # Rebuild from the localised head, preserving the existing Organization.
+    source = re.sub(r'<script type="application/ld\+json" id="page-data">.*?</script>\n', '', source)
+    data = {"@context": "https://schema.org", "@type": "WebPage",
+            "inLanguage": code, "url": address(code, path),
+            "name": html.unescape(re.search(r'<title>(.*?)</title>', source)[1]),
+            "description": html.unescape(re.search(r'name="description" content="(.*?)"', source)[1]),
+            "isPartOf": {"@type": "WebSite", "name": "Tanlas Modul", "url": SITE + "/"}}
+    payload = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
+    return source.replace("</head>", '<script type="application/ld+json" id="page-data">' + payload + '</script>\n</head>')
+
+
 def main():
     all_codes = codes()
     names = menu()
@@ -217,14 +229,14 @@ def main():
 
     for rel, path, group in PAGES:
         german = put_hreflang(read(rel), all_codes, path)
-        write(rel, german)
+        write(rel, page_metadata(german, DEFAULT, path))
         for code in all_codes:
             if code == DEFAULT:
                 continue
             d = json.loads(read("locales/%s.json" % code))
             name, flag = names[code]
             page = translate(german, d, code, path, group, name, flag)
-            write(os.path.join(code, rel), page)
+            write(os.path.join(code, rel), page_metadata(page, code, path))
     write("sitemap.xml", sitemap(all_codes))
     print("%d languages x %d pages, sitemap with %d addresses" % (len(all_codes), len(PAGES), len(all_codes) * len(PAGES)))
 
