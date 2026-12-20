@@ -2,6 +2,7 @@
  *
  * Routes (on tanlas.ch, in front of GitHub Pages):
  *   POST /api/t                 statistics from /t.js
+ *   GET  /api/visits            two public numbers for the page: visitors and online now
  *   GET  /admin                 login page, or the panel when signed in
  *   POST /api/admin/login       sends a sign-in link, only to ALLOWED_EMAILS
  *   GET  /admin/verify?t=…      page with a button that confirms the link
@@ -36,6 +37,7 @@ export default {
         scheduleSupabaseSync(env, ctx);
         return res;
       }
+      if (p === "/api/visits" && request.method === "GET") return await publicVisits(env);
       if (p === "/admin" || p === "/admin/") return await adminPage(request, env);
       if (p === "/admin/app.js") return asset(APP_JS, "text/javascript; charset=utf-8");
       if (p === "/admin/app.css") return asset(APP_CSS, "text/css; charset=utf-8");
@@ -162,6 +164,21 @@ function parseUA(ua) {
   let browser = /Edg\//.test(ua) ? "Edge" : /OPR\/|Opera/.test(ua) ? "Opera" : /SamsungBrowser/.test(ua) ? "Samsung"
     : /Firefox\//.test(ua) ? "Firefox" : /Chrome\//.test(ua) ? "Chrome" : /Safari\//.test(ua) ? "Safari" : "altul";
   return { device, os, browser };
+}
+
+/* The two numbers the site shows beside "Swiss made". Aggregates only: no
+   visitor id, country, page or time leaves the database. "Visitors" counts one
+   per person per day (the visitor hash changes daily), over the retention
+   window; "online" counts the visitors whose page reported in the last 60
+   seconds (t.js reports every 30 seconds while the page is visible). The
+   browsers that are not counted (Do Not Track, GPC, admins, bots) are not in
+   either number. */
+async function publicVisits(env) {
+  const row = await env.DB.prepare(
+    "SELECT COUNT(DISTINCT day || '|' || visitor) AS total, " +
+    "COUNT(DISTINCT CASE WHEN last_seen > ? THEN visitor END) AS online FROM visits"
+  ).bind(Date.now() - 60000).first();
+  return json({ total: Number(row && row.total) || 0, online: Number(row && row.online) || 0 });
 }
 
 async function track(request, env) {
