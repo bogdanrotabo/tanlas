@@ -365,11 +365,15 @@ html[dir="rtl"] .arrow:hover svg { transform: scaleX(-1) translateX(5px); }
 .topten-offer svg { flex: none; color: var(--tq-ink); }
 .topten-offer span {
   padding-inline-end: 14px; border-inline-end: 1px solid var(--tq);
-  text-align: center; text-wrap: balance;
+  text-align: center; text-wrap: balance; overflow-wrap: anywhere;
 }
 .topten-offer a {
-  display: inline-flex; align-items: center; min-height: 44px; padding: 4px;
+  display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 4px;
   white-space: nowrap; text-underline-offset: 3px;
+}
+.topten-offer a::before {
+  content: ""; flex: none; width: 24px; height: 24px;
+  background: url("/topten.svg") center / contain no-repeat;
 }
 .topten-offer a:hover { color: var(--tq-ink); }
 @media (max-width: 375px) {
